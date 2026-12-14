@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.900
+Unlimited depth is the forest's setting, so
+it's tempting to give gradient boosting
+
+2
+00:00:05.900 --> 00:00:06.786
+deep trees too.
+
+3
+00:00:07.236 --> 00:00:09.905
+To see what happens, think
+of tracing paper.
+
+4
+00:00:11.505 --> 00:00:17.040
+A forest is a stack of independent tracings of
+one picture, each by a deep tree that
+
+5
+00:00:17.040 --> 00:00:19.808
+copies every detail, stray marks included.
+
+6
+00:00:20.258 --> 00:00:25.225
+Each tree may overfit on its own, but
+averaging the sheets cancels much of that
+
+7
+00:00:25.225 --> 00:00:25.728
+scatter.
+
+8
+00:00:27.328 --> 00:00:32.617
+A boosted chain doesn't average: each tree is
+fit on what the trees before it still
+
+9
+00:00:32.617 --> 00:00:33.254
+get wrong.
+
+10
+00:00:33.704 --> 00:00:38.564
+So a deep tree fits the noise left over from
+the trees before it, and the following
+
+11
+00:00:38.564 --> 00:00:40.555
+tree fits what's left of that fit.
+
+12
+00:00:41.005 --> 00:00:45.576
+No average cancels the noise here, and the
+errors compound down the chain.
+
+13
+00:00:47.776 --> 00:00:50.906
+Now run the same chain at
+depth three, the default.
+
+14
+00:00:51.356 --> 00:00:56.465
+A depth-three tree can only make a few broad
+strokes, so it has little room to copy
+
+15
+00:00:56.465 --> 00:00:57.081
+the noise.
+
+16
+00:00:58.681 --> 00:01:03.170
+For the Health Department's review board,
+the depth-three cells score from zero
+
+17
+00:01:03.170 --> 00:01:06.750
+point nine seven eight seven to zero
+point nine nine three one.
+
+18
+00:01:07.200 --> 00:01:12.506
+The unlimited-depth cells score from zero point
+nine three eight three to zero point
+
+19
+00:01:12.506 --> 00:01:13.833
+nine eight nine zero.
+
+20
+00:01:14.283 --> 00:01:19.443
+The best deep-tree cell stays below the best
+shallow one, and the worst falls well
+
+21
+00:01:19.443 --> 00:01:19.884
+behind.
+
+22
+00:01:21.484 --> 00:01:26.595
+So when HomeValue's grid was too slow to run in
+full, the unlimited-depth cells were
+
+23
+00:01:26.595 --> 00:01:27.690
+the part given up.
+
+24
+00:01:28.140 --> 00:01:33.431
+It's a cheap, reversible judgment call: at
+worst you miss a nominee, you don't ship
+
+25
+00:01:33.431 --> 00:01:34.196
+a bad model.
+
+26
+00:01:34.646 --> 00:01:39.012
+Whatever the grid nominates still has to
+beat the default on the same folds.
+
+27
+00:01:40.612 --> 00:01:45.733
+That is the classic boosting recipe: shallow
+trees, many iterations and a moderate
+
+28
+00:01:45.733 --> 00:01:46.607
+learning rate.
+
+29
+00:01:47.057 --> 00:01:48.526
+See you in the next video.

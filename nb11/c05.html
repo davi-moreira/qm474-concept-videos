@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eight leaves, eight prices: a step function that cannot extrapolate · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 5 of 5</p>
+  <h1>Eight leaves, eight prices: a step function that cannot extrapolate</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s legal team wants a price it can defend in court.</p><p>A regression tree gives them this sentence: this property&#x27;s prediction is the</p><p>average of the comparable block groups that answered the same five questions.</p><p>Five is their limit, and the example tree here asks at most three questions per</p><p>path.</p><p>Three questions per path give eight leaves, and those eight leaves are the entire</p><p>prediction repertoire of this tree.</p><p>Each leaf carries one value: the mean house value of the training block groups that</p><p>followed that path.</p><p>Picture eight price tags, from about one hundred sixteen thousand dollars to about</p><p>four hundred sixty-eight thousand.</p><p>Three thousand six hundred four block groups stand behind the cheapest tag, and four</p><p>hundred fifty-two behind the most expensive.</p><p>Hand the tree any new property, and it traces one path of yes and no answers down to</p><p>one leaf.</p><p>These three made-up homes look quite different, yet two of them trace the same path</p><p>and get the same price.</p><p>This tree can quote exactly eight prices for any property you hand it.</p><p>Now slide median income across its training range, and hold every other feature at</p><p>its training median.</p><p>The price comes out as a step function, the visual signature of every regression</p><p>tree.</p><p>Inside each step the tree is constant, and at the step boundaries it jumps.</p><p>The chart shows only five horizontal levels, because with the other features held</p><p>fixed, this slice can reach only five of the eight leaves.</p><p>That has one important consequence: a regression tree cannot extrapolate.</p><p>Take a property with a median income higher than anything seen in training.</p><p>The tree clamps to the highest-leaf average, about four hundred sixty-eight thousand</p><p>dollars.</p><p>Linear models extrapolate cleanly along a regression line, and trees do not.</p><p>You might be wondering: if the tree only predicts step values, isn&#x27;t that always</p><p>worse than a linear model?</p><p>Not always: when the true relationship is non-monotonic, the tree captures that</p><p>bend, and a linear model cannot.</p><p>When the relationship is monotonic and smooth, the linear model has the advantage.</p><p>So a regression tree buys you interpretability and non-linearity, at the cost of</p><p>step-function predictions and zero extrapolation.</p><p>This one lands a cross-validated R squared of about zero point five two five, and a</p><p>cross-validated RMSE of about seventy-nine thousand dollars.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

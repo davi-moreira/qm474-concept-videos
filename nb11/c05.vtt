@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:04.716
+HomeValue's legal team wants a
+price it can defend in court.
+
+2
+00:00:05.166 --> 00:00:09.449
+A regression tree gives them this sentence:
+this property's prediction is the
+
+3
+00:00:09.449 --> 00:00:13.732
+average of the comparable block groups that
+answered the same five questions.
+
+4
+00:00:14.182 --> 00:00:19.152
+Five is their limit, and the example tree
+here asks at most three questions per
+
+5
+00:00:19.152 --> 00:00:19.552
+path.
+
+6
+00:00:21.067 --> 00:00:25.699
+Three questions per path give eight leaves,
+and those eight leaves are the entire
+
+7
+00:00:25.699 --> 00:00:27.700
+prediction repertoire of this tree.
+
+8
+00:00:28.150 --> 00:00:33.015
+Each leaf carries one value: the mean house
+value of the training block groups that
+
+9
+00:00:33.015 --> 00:00:34.129
+followed that path.
+
+10
+00:00:34.579 --> 00:00:39.653
+Picture eight price tags, from about one
+hundred sixteen thousand dollars to about
+
+11
+00:00:39.653 --> 00:00:41.757
+four hundred sixty-eight thousand.
+
+12
+00:00:42.207 --> 00:00:47.061
+Three thousand six hundred four block groups
+stand behind the cheapest tag, and four
+
+13
+00:00:47.061 --> 00:00:49.603
+hundred fifty-two behind
+the most expensive.
+
+14
+00:00:51.203 --> 00:00:56.789
+Hand the tree any new property, and it traces
+one path of yes and no answers down to
+
+15
+00:00:56.789 --> 00:00:57.388
+one leaf.
+
+16
+00:00:57.838 --> 00:01:02.765
+These three made-up homes look quite
+different, yet two of them trace the same path
+
+17
+00:01:02.765 --> 00:01:04.130
+and get the same price.
+
+18
+00:01:04.580 --> 00:01:08.934
+This tree can quote exactly eight prices
+for any property you hand it.
+
+19
+00:01:10.534 --> 00:01:15.275
+Now slide median income across its training
+range, and hold every other feature at
+
+20
+00:01:15.275 --> 00:01:16.431
+its training median.
+
+21
+00:01:16.881 --> 00:01:21.661
+The price comes out as a step function, the
+visual signature of every regression
+
+22
+00:01:21.661 --> 00:01:22.061
+tree.
+
+23
+00:01:22.410 --> 00:01:27.423
+Inside each step the tree is constant, and
+at the step boundaries it jumps.
+
+24
+00:01:27.873 --> 00:01:32.512
+The chart shows only five horizontal levels,
+because with the other features held
+
+25
+00:01:32.512 --> 00:01:35.834
+fixed, this slice can reach only
+five of the eight leaves.
+
+26
+00:01:37.834 --> 00:01:42.781
+That has one important consequence: a
+regression tree cannot extrapolate.
+
+27
+00:01:43.231 --> 00:01:47.711
+Take a property with a median income
+higher than anything seen in training.
+
+28
+00:01:48.161 --> 00:01:53.037
+The tree clamps to the highest-leaf average,
+about four hundred sixty-eight thousand
+
+29
+00:01:53.037 --> 00:01:53.501
+dollars.
+
+30
+00:01:53.951 --> 00:01:59.391
+Linear models extrapolate cleanly along a
+regression line, and trees do not.
+
+31
+00:02:01.591 --> 00:02:06.377
+You might be wondering: if the tree only
+predicts step values, isn't that always
+
+32
+00:02:06.377 --> 00:02:07.932
+worse than a linear model?
+
+33
+00:02:08.382 --> 00:02:13.671
+Not always: when the true relationship is
+non-monotonic, the tree captures that
+
+34
+00:02:13.671 --> 00:02:15.813
+bend, and a linear model cannot.
+
+35
+00:02:16.263 --> 00:02:21.251
+When the relationship is monotonic and smooth,
+the linear model has the advantage.
+
+36
+00:02:23.251 --> 00:02:28.210
+So a regression tree buys you
+interpretability and non-linearity, at the cost of
+
+37
+00:02:28.210 --> 00:02:31.247
+step-function predictions and
+zero extrapolation.
+
+38
+00:02:31.697 --> 00:02:37.101
+This one lands a cross-validated R squared of
+about zero point five two five, and a
+
+39
+00:02:37.101 --> 00:02:41.008
+cross-validated RMSE of about
+seventy-nine thousand dollars.
+
+40
+00:02:41.458 --> 00:02:42.927
+See you in the next video.

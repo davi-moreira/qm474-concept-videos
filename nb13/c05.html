@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why deep trees help a forest and hurt a boosted chain · Notebook 13</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 13 · concept video 5 of 5</p>
+  <h1>Why deep trees help a forest and hurt a boosted chain</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb13_gradient_boosting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Unlimited depth is the forest&#x27;s setting, so it&#x27;s tempting to give gradient boosting</p><p>deep trees too.</p><p>To see what happens, think of tracing paper.</p><p>A forest is a stack of independent tracings of one picture, each by a deep tree that</p><p>copies every detail, stray marks included.</p><p>Each tree may overfit on its own, but averaging the sheets cancels much of that</p><p>scatter.</p><p>A boosted chain doesn&#x27;t average: each tree is fit on what the trees before it still</p><p>get wrong.</p><p>So a deep tree fits the noise left over from the trees before it, and the following</p><p>tree fits what&#x27;s left of that fit.</p><p>No average cancels the noise here, and the errors compound down the chain.</p><p>Now run the same chain at depth three, the default.</p><p>A depth-three tree can only make a few broad strokes, so it has little room to copy</p><p>the noise.</p><p>For the Health Department&#x27;s review board, the depth-three cells score from zero</p><p>point nine seven eight seven to zero point nine nine three one.</p><p>The unlimited-depth cells score from zero point nine three eight three to zero point</p><p>nine eight nine zero.</p><p>The best deep-tree cell stays below the best shallow one, and the worst falls well</p><p>behind.</p><p>So when HomeValue&#x27;s grid was too slow to run in full, the unlimited-depth cells were</p><p>the part given up.</p><p>It&#x27;s a cheap, reversible judgment call: at worst you miss a nominee, you don&#x27;t ship</p><p>a bad model.</p><p>Whatever the grid nominates still has to beat the default on the same folds.</p><p>That is the classic boosting recipe: shallow trees, many iterations and a moderate</p><p>learning rate.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

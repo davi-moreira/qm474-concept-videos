@@ -647,6 +647,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c04_thumb.jpg"
  },
+ "11_decision_trees_c05": {
+  "nb": "nb11",
+  "title": "Eight leaves, eight prices: a step function that cannot extrapolate",
+  "length": "2:46",
+  "anchor": "5. Regression Tree Example",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c05_thumb.jpg"
+ },
  "12_random_forests_importance_c01": {
   "nb": "nb12",
   "title": "Bagging: many trees, each on its own bootstrap sample",
@@ -726,5 +734,13 @@
   "anchor": "6. Joint Tuning Grid",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c04_thumb.jpg"
+ },
+ "13_gradient_boosting_c05": {
+  "nb": "nb13",
+  "title": "Why deep trees help a forest and hurt a boosted chain",
+  "length": "1:52",
+  "anchor": "Why does unlimited depth help a forest but not a boosted model",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c05_thumb.jpg"
  }
 }
