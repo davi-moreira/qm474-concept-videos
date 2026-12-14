@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.264
+HomeValue's CEO asked for a model that
+predicts median house values, and now you're
+
+2
+00:00:06.264 --> 00:00:07.850
+reading its coefficients.
+
+3
+00:00:08.300 --> 00:00:13.408
+The two longest bars belong to latitude and
+longitude, both longer than the bar for
+
+4
+00:00:13.408 --> 00:00:14.270
+median income.
+
+5
+00:00:14.720 --> 00:00:19.882
+The advice is to read those two as one pair,
+and a claim like that is worth testing.
+
+6
+00:00:21.482 --> 00:00:26.380
+California runs from northwest to southeast,
+so the two coordinates move together:
+
+7
+00:00:26.380 --> 00:00:30.621
+the farther north a neighborhood sits,
+the farther west it tends to be.
+
+8
+00:00:31.071 --> 00:00:35.650
+On the training rows, their correlation is
+minus zero point nine two five.
+
+9
+00:00:37.250 --> 00:00:42.002
+The test is short: refit the same pipeline
+without longitude, and watch the
+
+10
+00:00:42.002 --> 00:00:43.586
+coordinate that stays in.
+
+11
+00:00:44.036 --> 00:00:49.395
+The latitude coefficient collapses from minus
+zero point nine zero to about minus
+
+12
+00:00:49.395 --> 00:00:50.718
+zero point zero six.
+
+13
+00:00:51.168 --> 00:00:56.632
+Median income picks up some of the slack,
+rising from zero point eight two to about
+
+14
+00:00:56.632 --> 00:00:57.032
+one.
+
+15
+00:00:57.345 --> 00:01:02.761
+And the validation R squared falls from zero
+point six one seven to zero point five
+
+16
+00:01:02.761 --> 00:01:03.348
+six four.
+
+17
+00:01:05.348 --> 00:01:09.016
+Now put longitude back, and
+leave latitude out instead.
+
+18
+00:01:09.466 --> 00:01:14.778
+The same thing happens: longitude collapses to
+about minus zero point zero four, and
+
+19
+00:01:14.778 --> 00:01:18.573
+the validation R squared lands at
+zero point five six three.
+
+20
+00:01:20.573 --> 00:01:23.246
+So neither coordinate says
+much on its own.
+
+21
+00:01:23.696 --> 00:01:28.789
+What predicts price is the combination: where
+a neighborhood sits relative to that
+
+22
+00:01:28.789 --> 00:01:33.696
+northwest-to-southeast line, which separates
+the coast from the inland valleys.
+
+23
+00:01:34.146 --> 00:01:39.382
+That's collinearity: the coefficients of
+strongly correlated features are unstable
+
+24
+00:01:39.382 --> 00:01:41.361
+and hard to read one at a time.
+
+25
+00:01:41.811 --> 00:01:44.884
+But their joint contribution to
+the predictions is real.
+
+26
+00:01:46.484 --> 00:01:50.865
+You might be wondering whether HomeValue
+should just drop one coordinate, since the
+
+27
+00:01:50.865 --> 00:01:52.501
+two are so strongly correlated.
+
+28
+00:01:52.951 --> 00:01:58.324
+You'd drop a feature only if the reduced model
+is better by a worthwhile amount, or
+
+29
+00:01:58.324 --> 00:02:01.431
+is practically the same and
+saves a stated cost.
+
+30
+00:02:03.031 --> 00:02:04.201
+Neither holds here.
+
+31
+00:02:04.651 --> 00:02:09.353
+On this split, the validation R squared
+falls by about zero point zero five,
+
+32
+00:02:09.353 --> 00:02:10.961
+whichever coordinate goes.
+
+33
+00:02:11.411 --> 00:02:16.476
+That's several times the zero point zero one
+that HomeValue's CFO treats as the
+
+34
+00:02:16.476 --> 00:02:18.399
+smallest gain worth acting on.
+
+35
+00:02:18.849 --> 00:02:23.717
+And dropping a coordinate saves nothing,
+because both come free with every address.
+
+36
+00:02:24.167 --> 00:02:26.191
+So HomeValue keeps both.
+
+37
+00:02:28.191 --> 00:02:33.001
+Collinearity is a reason to be careful when you
+interpret coefficients, not a reason
+
+38
+00:02:33.001 --> 00:02:35.578
+to delete features that
+help the predictions.
+
+39
+00:02:36.028 --> 00:02:37.497
+See you in the next video.

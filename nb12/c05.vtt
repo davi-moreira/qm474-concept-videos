@@ -1,0 +1,159 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.079
+HomeValue's CFO wants to hear how well the
+forest prices a block group it hasn't
+
+2
+00:00:06.079 --> 00:00:06.479
+seen.
+
+3
+00:00:06.846 --> 00:00:12.055
+The out-of-bag score and the five-fold score
+agree, at about zero point eight zero.
+
+4
+00:00:12.505 --> 00:00:16.126
+But both lean on the same assumption,
+and you can see it on a map.
+
+5
+00:00:17.726 --> 00:00:22.014
+Each dot is a training block group,
+placed where it sits in California.
+
+6
+00:00:22.464 --> 00:00:26.623
+Shuffled folds hold rows out like
+confetti, sprinkled everywhere.
+
+7
+00:00:27.073 --> 00:00:31.796
+So a held-out block group usually has training
+neighbors a few kilometers away, and
+
+8
+00:00:31.796 --> 00:00:33.503
+neighbors resemble each other.
+
+9
+00:00:35.103 --> 00:00:40.196
+Now cut the map into squares of one degree,
+roughly a hundred kilometers on a side.
+
+10
+00:00:40.646 --> 00:00:45.619
+The training rows fall into fifty-four
+squares, and each square stays together in
+
+11
+00:00:45.619 --> 00:00:46.172
+one fold.
+
+12
+00:00:46.622 --> 00:00:50.947
+Hold a fold out, and whole regions leave
+together, neighbors included.
+
+13
+00:00:53.047 --> 00:00:57.623
+It's the same forest and the same training
+rows, asked two different questions.
+
+14
+00:00:58.073 --> 00:01:02.480
+With shuffled folds, the five-fold R
+squared is zero point eight zero.
+
+15
+00:01:02.930 --> 00:01:08.812
+Held out square by square, it's zero point six
+four: about zero point one six lower.
+
+16
+00:01:09.262 --> 00:01:14.728
+And the spatial folds scatter far more, from
+zero point four six to zero point seven
+
+17
+00:01:14.728 --> 00:01:15.128
+two.
+
+18
+00:01:16.588 --> 00:01:19.866
+Neither number is wrong; they
+answer different questions.
+
+19
+00:01:20.316 --> 00:01:25.304
+Zero point eight zero is for a new block
+group in territory the forest already
+
+20
+00:01:25.304 --> 00:01:25.704
+knows.
+
+21
+00:01:26.138 --> 00:01:31.273
+Zero point six four is for a region it has
+never seen, and the gap is how much
+
+22
+00:01:31.273 --> 00:01:32.260
+neighbors help.
+
+23
+00:01:33.860 --> 00:01:36.312
+So which number should the CFO hear?
+
+24
+00:01:36.762 --> 00:01:41.832
+The rule settles only that the folds must
+match the question; what the question is,
+
+25
+00:01:41.832 --> 00:01:42.993
+is a business fact.
+
+26
+00:01:44.593 --> 00:01:49.486
+Today she prices homes inside the map her
+data cover, so report zero point eight
+
+27
+00:01:49.486 --> 00:01:51.076
+zero for today's decision.
+
+28
+00:01:51.526 --> 00:01:55.843
+Put zero point six four in the memo as
+the figure for any expansion.
+
+29
+00:01:56.293 --> 00:02:01.195
+There, zero point eight zero would oversell
+the model to the people who'd carry the
+
+30
+00:02:01.195 --> 00:02:02.317
+mispriced listings.
+
+31
+00:02:02.767 --> 00:02:07.332
+A decision to price outside today's footprint
+is the evidence that would change this
+
+32
+00:02:07.332 --> 00:02:07.732
+call.
+
+33
+00:02:09.204 --> 00:02:13.963
+When rows cluster in space, choose folds that
+match the question you'll be asked.
+
+34
+00:02:14.413 --> 00:02:15.881
+See you in the next video.

@@ -1,0 +1,140 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.139
+TechCorp's chief human resources officer is
+reading attrition manager by manager,
+
+2
+00:00:06.139 --> 00:00:07.598
+across eighty managers.
+
+3
+00:00:08.048 --> 00:00:13.063
+One manager lost seventy-one percent of the
+team, while another lost only fifteen
+
+4
+00:00:13.063 --> 00:00:13.558
+percent.
+
+5
+00:00:14.008 --> 00:00:16.940
+It looks like a story about
+good and bad managers.
+
+6
+00:00:18.540 --> 00:00:23.576
+Before you tell that story, try something
+with no managers in it at all: eighty
+
+7
+00:00:23.576 --> 00:00:23.976
+coins.
+
+8
+00:00:24.409 --> 00:00:27.479
+Toss each coin twenty times,
+and count the heads.
+
+9
+00:00:27.929 --> 00:00:33.616
+Most coins land near ten, but a few show
+fourteen heads, and a few show only six.
+
+10
+00:00:34.066 --> 00:00:39.399
+Nothing is different about those coins: with
+twenty tosses, luck alone spreads them
+
+11
+00:00:39.399 --> 00:00:40.041
+this wide.
+
+12
+00:00:41.641 --> 00:00:46.031
+Now weight the coin to match TechCorp, so it
+lands on leaving about thirty-eight
+
+13
+00:00:46.031 --> 00:00:48.116
+percent of the time, the overall rate.
+
+14
+00:00:48.566 --> 00:00:52.217
+Toss it once for every person on
+a team of ten to thirty.
+
+15
+00:00:52.667 --> 00:00:57.616
+Chance alone now gives a spread you can
+calculate, zero point one one two, and
+
+16
+00:00:57.616 --> 00:00:58.758
+that's your ruler.
+
+17
+00:01:00.358 --> 00:01:03.925
+Now drop the eighty real
+managers onto the same axis.
+
+18
+00:01:04.375 --> 00:01:09.394
+Their rates run from fifteen percent to
+seventy-one percent, with a spread of zero
+
+19
+00:01:09.394 --> 00:01:10.618
+point one one eight.
+
+20
+00:01:11.068 --> 00:01:16.491
+That's almost exactly the ruler: the
+managers scatter about as widely as coins
+
+21
+00:01:16.491 --> 00:01:16.908
+would.
+
+22
+00:01:17.358 --> 00:01:21.862
+A chi-square test of independence agrees:
+nothing in these rows suggests that
+
+23
+00:01:21.862 --> 00:01:23.792
+attrition depends on the manager.
+
+24
+00:01:25.792 --> 00:01:29.678
+So the manager column carries no real
+signal for a model to use.
+
+25
+00:01:30.128 --> 00:01:34.650
+That's why the lift of about four points you
+just saw had to be leaked answers.
+
+26
+00:01:35.100 --> 00:01:39.730
+And the manager at seventy-one percent was,
+on this evidence, simply unlucky.
+
+27
+00:01:41.330 --> 00:01:46.449
+Follow up on a manager only when the excess
+is larger than chance can explain, or
+
+28
+00:01:46.449 --> 00:01:48.787
+when it repeats over several periods.
+
+29
+00:01:49.237 --> 00:01:54.228
+Before you tell a story about a spread,
+compare it with what chance alone produces.
+
+30
+00:01:54.678 --> 00:01:56.146
+See you in the next video.

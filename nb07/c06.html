@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A good AUC is not good probabilities: the Brier score and the reliability curve · Notebook 07</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 07 · concept video 5 of 5</p>
+  <h1>A good AUC is not good probabilities: the Brier score and the reliability curve</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb07_classification_metrics_thresholding_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The State Health Department&#x27;s chief medical officer reads one patient&#x27;s number, zero</p><p>point eight five benign, and asks: does that number mean what it says?</p><p>The ranking can&#x27;t answer that: it only gives the order, so the probabilities get a</p><p>check of their own.</p><p>Put each validation patient on a rail at MedScreen&#x27;s probability of benign, from</p><p>zero on the left to one on the right.</p><p>Now tie each patient by a spring to what really happened: one for benign, zero for</p><p>malignant.</p><p>Square each spring&#x27;s stretch and average them: that&#x27;s the Brier score, and lower is</p><p>better.</p><p>MedScreen scores zero point zero two six.</p><p>For a reference, ignore every measurement and tell every patient zero point six two</p><p>eight, the training share of benign.</p><p>Every spring stretches, and the score rises to zero point two three five:</p><p>MedScreen&#x27;s probabilities carry real information.</p><p>Now a deliberate distortion, not a new model: raise every probability to the fourth</p><p>power.</p><p>Every patient slides toward zero, but nobody passes anybody, so the ROC AUC stays at</p><p>exactly zero point nine nine seven four.</p><p>The springs on benign patients stretch, though, and the Brier score nearly triples,</p><p>from zero point zero two six to zero point zero seven zero.</p><p>Same ranking, worse probabilities: a good AUC does not certify good probabilities.</p><p>Back to MedScreen&#x27;s own probabilities: sort the patients into five groups of about</p><p>twenty-three, from the lowest to the highest.</p><p>For each group, plot its average predicted probability against the share that really</p><p>was benign.</p><p>On the diagonal the two agree: among patients told zero point eight, about eighty</p><p>percent are benign.</p><p>Four of MedScreen&#x27;s groups sit close to the diagonal.</p><p>The middle group sits above it: its average prediction is zero point eight six one,</p><p>yet all twenty-two of its patients were benign.</p><p>There the model is underconfident, and with groups this small, that&#x27;s a pattern to</p><p>watch, not a precise correction.</p><p>You might wonder why this matters, if the ranking is what picks the model.</p><p>Decisions use the number itself: a clinician who reads zero point eight six benign</p><p>as a fourteen percent chance of cancer is acting on it.</p><p>AUC tells you the order; the Brier score and the reliability curve tell you whether</p><p>a printed probability can be read at face value.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

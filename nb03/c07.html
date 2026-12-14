@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A model with no floor, data with a ceiling · Notebook 03</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 7 of 8</p>
+  <h1>A model with no floor, data with a ceiling</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants a price for every neighborhood, so look at the two edges where</p><p>this model and this data can mislead you.</p><p>A linear model is a straight ramp: each extra unit of a feature moves the prediction</p><p>by the same amount.</p><p>A ramp never stops, so far enough along it runs through the floor, below any</p><p>possible price.</p><p>One validation block group has about one thousand two hundred forty-three people per</p><p>household.</p><p>That one value slides its prediction down to about minus three hundred three</p><p>thousand dollars.</p><p>Its recorded value is about one hundred thirty-seven thousand five hundred, and</p><p>twenty-four predictions in all fall below zero.</p><p>You might be wondering: why not just replace the negative predictions with zero?</p><p>Because clipping hides the symptom and leaves the cause in place.</p><p>The fix belongs in the pipeline, where it applies to every future record.</p><p>The other edge comes from the data: every value above five hundred thousand dollars</p><p>is recorded at a ceiling of about five.</p><p>So those block groups stack in one vertical column, like frosted glass with the true</p><p>values hidden behind it.</p><p>They could be six hundred or eight hundred thousand dollars, so even the errors</p><p>measured there are uncertain.</p><p>And the model has no cap: fifty-two of its validation predictions sit above that</p><p>ceiling.</p><p>So what should HomeValue do? No rule settles it: this is a judgment call.</p><p>The data can&#x27;t say what the capped neighborhoods are worth, or whether the extreme</p><p>record is a real place or a data error.</p><p>You could drop the capped rows, keep them as they are, or keep them and change what</p><p>you promise.</p><p>For the extreme record, you could delete it, cap the feature, or check it first.</p><p>HomeValue keeps every row, and reports a capped neighborhood as at least five</p><p>hundred thousand dollars, not a point price.</p><p>It investigates the extreme record before touching it.</p><p>The reason is who pays: a confident wrong price on an expensive home is the</p><p>costliest miss for clients.</p><p>An honest flag costs nothing, and a deleted row is a decision that&#x27;s easy to forget</p><p>you made.</p><p>What would change the call? Pricing only homes under five hundred thousand dollars,</p><p>where dropping the capped rows fits.</p><p>Or learning the record is a data-entry error, where removing it is a correction, not</p><p>a judgment.</p><p>A linear model has no floor and this data has a ceiling, so check both edges before</p><p>a price reaches a client.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

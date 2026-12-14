@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.307
+When MedScreen flags a tumor, the chief
+medical officer will want to know which
+
+2
+00:00:05.307 --> 00:00:06.561
+measurements tipped it.
+
+3
+00:00:07.011 --> 00:00:11.035
+The model's coefficients can tell her,
+once you read them as multipliers.
+
+4
+00:00:12.635 --> 00:00:16.921
+Picture a balance, with benign on one
+side and malignant on the other.
+
+5
+00:00:17.371 --> 00:00:22.381
+Its tilt is the odds: for this patient,
+four to one in favor of benign, a
+
+6
+00:00:22.381 --> 00:00:24.577
+probability of zero point eight.
+
+7
+00:00:26.177 --> 00:00:31.083
+Each coefficient is a lever on that balance:
+pushing it doesn't add weight, it
+
+8
+00:00:31.083 --> 00:00:32.593
+multiplies what's there.
+
+9
+00:00:33.043 --> 00:00:38.998
+Take the largest, worst texture, at minus one
+point one six: raise e to that power,
+
+10
+00:00:38.998 --> 00:00:42.083
+and its odds ratio is zero
+point three one.
+
+11
+00:00:42.533 --> 00:00:47.747
+So one standard deviation more worst texture,
+with the other features held fixed,
+
+12
+00:00:47.747 --> 00:00:51.223
+multiplies the odds of benign by
+zero point three one.
+
+13
+00:00:51.673 --> 00:00:54.844
+Four to one shrinks to about one
+and a quarter to one.
+
+14
+00:00:56.444 --> 00:01:00.912
+Careful: that multiplier acts on the
+odds, not on the probability.
+
+15
+00:01:01.362 --> 00:01:06.857
+The probability falls from zero point eight
+to about zero point five six, not to
+
+16
+00:01:06.857 --> 00:01:08.231
+zero point two five.
+
+17
+00:01:09.831 --> 00:01:14.625
+A coefficient of zero gives an odds ratio
+of one: the model is ignoring that
+
+18
+00:01:14.625 --> 00:01:15.382
+measurement.
+
+19
+00:01:15.832 --> 00:01:21.291
+Minus one cuts the odds by roughly two
+thirds, and plus one nearly triples them.
+
+20
+00:01:22.891 --> 00:01:27.688
+In the exploration, the correlation chart
+ranked worst concave points, worst
+
+21
+00:01:27.688 --> 00:01:30.529
+perimeter and worst radius
+among its leaders.
+
+22
+00:01:30.979 --> 00:01:35.825
+Rank by coefficient instead, and the order
+reshuffles: worst texture and radius
+
+23
+00:01:35.825 --> 00:01:39.321
+error take the lead, and those
+three slide down the list.
+
+24
+00:01:40.921 --> 00:01:46.737
+Why? Worst radius, worst perimeter and worst
+area are near-copies of one another, so
+
+25
+00:01:46.737 --> 00:01:49.783
+the model splits one size
+signal among them.
+
+26
+00:01:50.233 --> 00:01:55.228
+A coefficient measures what a measurement adds
+once the other twenty-nine are held
+
+27
+00:01:55.228 --> 00:01:55.628
+fixed.
+
+28
+00:01:56.043 --> 00:02:00.782
+So read the chart as how this model shares
+the signal, not as a ranking of the
+
+29
+00:02:00.782 --> 00:02:01.268
+biology.
+
+30
+00:02:01.718 --> 00:02:05.845
+And with measurements this entangled, the
+order in the middle is worth checking
+
+31
+00:02:05.845 --> 00:02:06.994
+before you lean on it.
+
+32
+00:02:08.594 --> 00:02:13.339
+A coefficient tells you how one measurement
+multiplies the odds, with the others
+
+33
+00:02:13.339 --> 00:02:15.119
+held fixed, inside this model.
+
+34
+00:02:15.569 --> 00:02:17.037
+See you in the next video.

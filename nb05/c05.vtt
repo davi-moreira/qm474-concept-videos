@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.341
+HomeValue's CFO might also want a shorter
+model: forty-four features is a lot to
+
+2
+00:00:06.341 --> 00:00:07.142
+sign off on.
+
+3
+00:00:07.592 --> 00:00:12.226
+Ridge can't give her that, because it shrinks
+every coefficient and removes none.
+
+4
+00:00:13.826 --> 00:00:19.063
+Lasso regression changes one thing in the
+penalty: it adds up the absolute values of
+
+5
+00:00:19.063 --> 00:00:21.308
+the coefficients, not their squares.
+
+6
+00:00:21.758 --> 00:00:26.525
+Alpha is still the price, but that small
+change has a dramatic consequence.
+
+7
+00:00:28.125 --> 00:00:33.546
+To see it, take just two coefficients, and
+picture the penalty as a fence around
+
+8
+00:00:33.546 --> 00:00:33.946
+zero.
+
+9
+00:00:34.335 --> 00:00:39.660
+The model wants the best fit on the training
+rows, out here, but it must stay inside
+
+10
+00:00:39.660 --> 00:00:40.294
+the fence.
+
+11
+00:00:40.744 --> 00:00:45.637
+With Ridge the fence is a circle, so it
+stops somewhere on the curve: both
+
+12
+00:00:45.637 --> 00:00:48.215
+coefficients smaller, neither one zero.
+
+13
+00:00:49.815 --> 00:00:54.506
+With Lasso the fence is a diamond, and
+its corners sit right on the axes.
+
+14
+00:00:54.956 --> 00:01:00.536
+The closest point is now often a corner, and
+at a corner one coefficient is exactly
+
+15
+00:01:00.536 --> 00:01:00.936
+zero.
+
+16
+00:01:01.322 --> 00:01:06.394
+That feature has left the model, so Lasso
+shrinks and selects at the same time.
+
+17
+00:01:06.844 --> 00:01:09.824
+On the smooth circle, that
+almost never happens.
+
+18
+00:01:11.824 --> 00:01:17.422
+Now the real thing: forty-four features as
+lamps, and four values of Lasso's alpha.
+
+19
+00:01:17.872 --> 00:01:23.717
+At zero point zero zero one, twenty-six stay
+on, and validation R squared is minus
+
+20
+00:01:23.717 --> 00:01:25.357
+zero point three eight.
+
+21
+00:01:25.807 --> 00:01:31.361
+At zero point zero one, eighteen stay on, and
+the score is still negative, at minus
+
+22
+00:01:31.361 --> 00:01:32.766
+zero point three one.
+
+23
+00:01:33.216 --> 00:01:38.311
+At zero point one, only three of the
+forty-four survive, and the score turns
+
+24
+00:01:38.311 --> 00:01:40.724
+positive: zero point five one eight.
+
+25
+00:01:42.324 --> 00:01:47.944
+Push alpha to one, and every lamp goes out:
+all forty-four coefficients are zero.
+
+26
+00:01:48.394 --> 00:01:53.413
+The model now predicts the training average
+for every block group, so validation R
+
+27
+00:01:53.413 --> 00:01:54.760
+squared is about zero.
+
+28
+00:01:55.210 --> 00:02:00.904
+So zero point one is Lasso's nominee: the best
+of this sweep, on this one validation
+
+29
+00:02:00.904 --> 00:02:01.304
+set.
+
+30
+00:02:03.175 --> 00:02:05.674
+Two cautions before this goes to the CFO.
+
+31
+00:02:06.124 --> 00:02:11.475
+Lasso's zero point one and Ridge's ten
+thousand sit on different scales, so never
+
+32
+00:02:11.475 --> 00:02:12.995
+compare the raw alphas.
+
+33
+00:02:13.445 --> 00:02:18.003
+And Lasso's nominee, with three features,
+scores a little above Ridge's on this
+
+34
+00:02:18.003 --> 00:02:21.292
+split, but still below the simple
+model she already runs.
+
+35
+00:02:23.292 --> 00:02:28.466
+So Lasso shrinks and selects at once: too much
+alpha leaves nothing, and the right
+
+36
+00:02:28.466 --> 00:02:30.170
+alpha leaves a short model.
+
+37
+00:02:30.620 --> 00:02:32.088
+See you in the next video.

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading standardized coefficients · Notebook 02</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 02 · concept video 8 of 9</p>
+  <h1>Reading standardized coefficients</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c09.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO has a model that predicts median house values, and now the pricing</p><p>team asks: which features drive those price estimates?</p><p>The answer sits inside the fitted pipeline: one number for each feature, called a</p><p>coefficient.</p><p>Eight features went into the pipeline, and eight came out, just rescaled.</p><p>Each one leaves with a name tag that starts with num, for the numeric lane, so every</p><p>coefficient traces back to a real housing measurement.</p><p>Strip that prefix, and draw each coefficient as a bar from a zero line: positive</p><p>bars point right, and negative bars point left.</p><p>Because every feature was standardized first, all eight bars share a common scale.</p><p>Here&#x27;s what a single one of those bars means.</p><p>Take median income, and move it up by one standard deviation, with the other seven</p><p>features held fixed.</p><p>The prediction rises by zero point eight two, and since prices are in hundreds of</p><p>thousands of dollars, that&#x27;s about eighty-two thousand dollars higher.</p><p>But look at the two longest bars: latitude and longitude, at about minus zero point</p><p>nine zero and minus zero point eight seven.</p><p>Both are negative: moving south, or west toward the coast, raises the predicted</p><p>price.</p><p>Those two coordinates move together across California, so their large coefficients</p><p>partly offset each other.</p><p>Read them as one pair that encodes location, not as two separate drivers that each</p><p>outrank income.</p><p>You might be wondering: bigger homes cost more, so how can the rooms coefficient be</p><p>negative?</p><p>Rooms and bedrooms rise and fall together, and more rooms with the same number of</p><p>bedrooms is a combination the data rarely shows.</p><p>So the model splits their shared signal between the two bars, and you read that pair</p><p>as a group too.</p><p>A coefficient tells you what one feature does with the others held fixed, so be</p><p>careful about calling the longest bar the most important feature.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

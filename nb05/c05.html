@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lasso: coefficients that land exactly on zero · Notebook 05</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 05 · concept video 5 of 6</p>
+  <h1>Lasso: coefficients that land exactly on zero</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO might also want a shorter model: forty-four features is a lot to</p><p>sign off on.</p><p>Ridge can&#x27;t give her that, because it shrinks every coefficient and removes none.</p><p>Lasso regression changes one thing in the penalty: it adds up the absolute values of</p><p>the coefficients, not their squares.</p><p>Alpha is still the price, but that small change has a dramatic consequence.</p><p>To see it, take just two coefficients, and picture the penalty as a fence around</p><p>zero.</p><p>The model wants the best fit on the training rows, out here, but it must stay inside</p><p>the fence.</p><p>With Ridge the fence is a circle, so it stops somewhere on the curve: both</p><p>coefficients smaller, neither one zero.</p><p>With Lasso the fence is a diamond, and its corners sit right on the axes.</p><p>The closest point is now often a corner, and at a corner one coefficient is exactly</p><p>zero.</p><p>That feature has left the model, so Lasso shrinks and selects at the same time.</p><p>On the smooth circle, that almost never happens.</p><p>Now the real thing: forty-four features as lamps, and four values of Lasso&#x27;s alpha.</p><p>At zero point zero zero one, twenty-six stay on, and validation R squared is minus</p><p>zero point three eight.</p><p>At zero point zero one, eighteen stay on, and the score is still negative, at minus</p><p>zero point three one.</p><p>At zero point one, only three of the forty-four survive, and the score turns</p><p>positive: zero point five one eight.</p><p>Push alpha to one, and every lamp goes out: all forty-four coefficients are zero.</p><p>The model now predicts the training average for every block group, so validation R</p><p>squared is about zero.</p><p>So zero point one is Lasso&#x27;s nominee: the best of this sweep, on this one validation</p><p>set.</p><p>Two cautions before this goes to the CFO.</p><p>Lasso&#x27;s zero point one and Ridge&#x27;s ten thousand sit on different scales, so never</p><p>compare the raw alphas.</p><p>And Lasso&#x27;s nominee, with three features, scores a little above Ridge&#x27;s on this</p><p>split, but still below the simple model she already runs.</p><p>So Lasso shrinks and selects at once: too much alpha leaves nothing, and the right</p><p>alpha leaves a short model.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

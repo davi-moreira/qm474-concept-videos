@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The spatial check: does the forest travel to a new region? · Notebook 12</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 12 · concept video 4 of 4</p>
+  <h1>The spatial check: does the forest travel to a new region?</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO wants to hear how well the forest prices a block group it hasn&#x27;t</p><p>seen.</p><p>The out-of-bag score and the five-fold score agree, at about zero point eight zero.</p><p>But both lean on the same assumption, and you can see it on a map.</p><p>Each dot is a training block group, placed where it sits in California.</p><p>Shuffled folds hold rows out like confetti, sprinkled everywhere.</p><p>So a held-out block group usually has training neighbors a few kilometers away, and</p><p>neighbors resemble each other.</p><p>Now cut the map into squares of one degree, roughly a hundred kilometers on a side.</p><p>The training rows fall into fifty-four squares, and each square stays together in</p><p>one fold.</p><p>Hold a fold out, and whole regions leave together, neighbors included.</p><p>It&#x27;s the same forest and the same training rows, asked two different questions.</p><p>With shuffled folds, the five-fold R squared is zero point eight zero.</p><p>Held out square by square, it&#x27;s zero point six four: about zero point one six lower.</p><p>And the spatial folds scatter far more, from zero point four six to zero point seven</p><p>two.</p><p>Neither number is wrong; they answer different questions.</p><p>Zero point eight zero is for a new block group in territory the forest already</p><p>knows.</p><p>Zero point six four is for a region it has never seen, and the gap is how much</p><p>neighbors help.</p><p>So which number should the CFO hear?</p><p>The rule settles only that the folds must match the question; what the question is,</p><p>is a business fact.</p><p>Today she prices homes inside the map her data cover, so report zero point eight</p><p>zero for today&#x27;s decision.</p><p>Put zero point six four in the memo as the figure for any expansion.</p><p>There, zero point eight zero would oversell the model to the people who&#x27;d carry the</p><p>mispriced listings.</p><p>A decision to price outside today&#x27;s footprint is the evidence that would change this</p><p>call.</p><p>When rows cluster in space, choose folds that match the question you&#x27;ll be asked.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

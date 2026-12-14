@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collinearity: leave one coordinate out · Notebook 02</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 02 · concept video 9 of 9</p>
+  <h1>Collinearity: leave one coordinate out</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts median house values, and now you&#x27;re</p><p>reading its coefficients.</p><p>The two longest bars belong to latitude and longitude, both longer than the bar for</p><p>median income.</p><p>The advice is to read those two as one pair, and a claim like that is worth testing.</p><p>California runs from northwest to southeast, so the two coordinates move together:</p><p>the farther north a neighborhood sits, the farther west it tends to be.</p><p>On the training rows, their correlation is minus zero point nine two five.</p><p>The test is short: refit the same pipeline without longitude, and watch the</p><p>coordinate that stays in.</p><p>The latitude coefficient collapses from minus zero point nine zero to about minus</p><p>zero point zero six.</p><p>Median income picks up some of the slack, rising from zero point eight two to about</p><p>one.</p><p>And the validation R squared falls from zero point six one seven to zero point five</p><p>six four.</p><p>Now put longitude back, and leave latitude out instead.</p><p>The same thing happens: longitude collapses to about minus zero point zero four, and</p><p>the validation R squared lands at zero point five six three.</p><p>So neither coordinate says much on its own.</p><p>What predicts price is the combination: where a neighborhood sits relative to that</p><p>northwest-to-southeast line, which separates the coast from the inland valleys.</p><p>That&#x27;s collinearity: the coefficients of strongly correlated features are unstable</p><p>and hard to read one at a time.</p><p>But their joint contribution to the predictions is real.</p><p>You might be wondering whether HomeValue should just drop one coordinate, since the</p><p>two are so strongly correlated.</p><p>You&#x27;d drop a feature only if the reduced model is better by a worthwhile amount, or</p><p>is practically the same and saves a stated cost.</p><p>Neither holds here.</p><p>On this split, the validation R squared falls by about zero point zero five,</p><p>whichever coordinate goes.</p><p>That&#x27;s several times the zero point zero one that HomeValue&#x27;s CFO treats as the</p><p>smallest gain worth acting on.</p><p>And dropping a coordinate saves nothing, because both come free with every address.</p><p>So HomeValue keeps both.</p><p>Collinearity is a reason to be careful when you interpret coefficients, not a reason</p><p>to delete features that help the predictions.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

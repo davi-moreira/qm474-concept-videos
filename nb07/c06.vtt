@@ -1,0 +1,184 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.130
+The State Health Department's chief medical
+officer reads one patient's number, zero
+
+2
+00:00:06.130 --> 00:00:10.405
+point eight five benign, and asks: does
+that number mean what it says?
+
+3
+00:00:10.855 --> 00:00:15.476
+The ranking can't answer that: it only gives
+the order, so the probabilities get a
+
+4
+00:00:15.476 --> 00:00:16.547
+check of their own.
+
+5
+00:00:18.147 --> 00:00:23.292
+Put each validation patient on a rail at
+MedScreen's probability of benign, from
+
+6
+00:00:23.292 --> 00:00:25.672
+zero on the left to one on the right.
+
+7
+00:00:26.122 --> 00:00:31.576
+Now tie each patient by a spring to what
+really happened: one for benign, zero for
+
+8
+00:00:31.576 --> 00:00:32.241
+malignant.
+
+9
+00:00:32.691 --> 00:00:38.104
+Square each spring's stretch and average them:
+that's the Brier score, and lower is
+
+10
+00:00:38.104 --> 00:00:38.560
+better.
+
+11
+00:00:40.160 --> 00:00:43.336
+MedScreen scores zero point zero two six.
+
+12
+00:00:43.786 --> 00:00:48.803
+For a reference, ignore every measurement and
+tell every patient zero point six two
+
+13
+00:00:48.803 --> 00:00:50.979
+eight, the training share of benign.
+
+14
+00:00:51.429 --> 00:00:56.157
+Every spring stretches, and the score
+rises to zero point two three five:
+
+15
+00:00:56.157 --> 00:00:59.330
+MedScreen's probabilities
+carry real information.
+
+16
+00:01:00.930 --> 00:01:06.540
+Now a deliberate distortion, not a new model:
+raise every probability to the fourth
+
+17
+00:01:06.540 --> 00:01:06.946
+power.
+
+18
+00:01:07.396 --> 00:01:13.745
+Every patient slides toward zero, but nobody
+passes anybody, so the ROC AUC stays at
+
+19
+00:01:13.745 --> 00:01:16.769
+exactly zero point nine nine seven four.
+
+20
+00:01:17.219 --> 00:01:22.511
+The springs on benign patients stretch,
+though, and the Brier score nearly triples,
+
+21
+00:01:22.511 --> 00:01:26.272
+from zero point zero two six to
+zero point zero seven zero.
+
+22
+00:01:26.722 --> 00:01:33.010
+Same ranking, worse probabilities: a good AUC
+does not certify good probabilities.
+
+23
+00:01:34.610 --> 00:01:39.724
+Back to MedScreen's own probabilities: sort
+the patients into five groups of about
+
+24
+00:01:39.724 --> 00:01:42.530
+twenty-three, from the
+lowest to the highest.
+
+25
+00:01:42.980 --> 00:01:47.914
+For each group, plot its average predicted
+probability against the share that really
+
+26
+00:01:47.914 --> 00:01:48.560
+was benign.
+
+27
+00:01:49.010 --> 00:01:54.439
+On the diagonal the two agree: among patients
+told zero point eight, about eighty
+
+28
+00:01:54.439 --> 00:01:55.712
+percent are benign.
+
+29
+00:01:57.312 --> 00:02:00.533
+Four of MedScreen's groups sit
+close to the diagonal.
+
+30
+00:02:00.983 --> 00:02:05.972
+The middle group sits above it: its average
+prediction is zero point eight six one,
+
+31
+00:02:05.972 --> 00:02:08.797
+yet all twenty-two of its
+patients were benign.
+
+32
+00:02:09.247 --> 00:02:14.112
+There the model is underconfident, and with
+groups this small, that's a pattern to
+
+33
+00:02:14.112 --> 00:02:16.010
+watch, not a precise correction.
+
+34
+00:02:17.610 --> 00:02:21.518
+You might wonder why this matters, if the
+ranking is what picks the model.
+
+35
+00:02:21.968 --> 00:02:27.171
+Decisions use the number itself: a clinician
+who reads zero point eight six benign
+
+36
+00:02:27.171 --> 00:02:30.660
+as a fourteen percent chance of
+cancer is acting on it.
+
+37
+00:02:32.260 --> 00:02:37.528
+AUC tells you the order; the Brier score and
+the reliability curve tell you whether
+
+38
+00:02:37.528 --> 00:02:40.575
+a printed probability can be
+read at face value.
+
+39
+00:02:41.025 --> 00:02:42.493
+See you in the next video.

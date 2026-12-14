@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.284
+HomeValue's CFO asked whether the bigger
+model can be made safe to use, and Lasso
+
+2
+00:00:06.284 --> 00:00:10.264
+answered by setting most of its
+coefficients to exactly zero.
+
+3
+00:00:10.714 --> 00:00:15.248
+That raises a tempting question: should
+HomeValue stop paying attention to the
+
+4
+00:00:15.248 --> 00:00:16.818
+features Lasso crossed out?
+
+5
+00:00:18.418 --> 00:00:23.257
+Here are Ridge and Lasso side by side, each
+at its nominee setting, showing the
+
+6
+00:00:23.257 --> 00:00:25.034
+fifteen largest coefficients.
+
+7
+00:00:25.484 --> 00:00:31.002
+Ridge keeps all forty-four coefficients
+non-zero: every bar is squeezed short, but
+
+8
+00:00:31.002 --> 00:00:31.810
+still alive.
+
+9
+00:00:32.260 --> 00:00:37.636
+Lasso keeps only three of forty-four, so twelve
+of these fifteen bars have no length
+
+10
+00:00:37.636 --> 00:00:38.084
+at all.
+
+11
+00:00:38.534 --> 00:00:42.926
+I've hidden the feature names, because
+finding the three survivors is your job in
+
+12
+00:00:42.926 --> 00:00:43.631
+the exercise.
+
+13
+00:00:45.231 --> 00:00:47.560
+Why would a useful feature get a zero?
+
+14
+00:00:48.010 --> 00:00:52.865
+Remember that many of these forty-four
+features carry overlapping information, like
+
+15
+00:00:52.865 --> 00:00:55.497
+look-alikes telling the
+model the same story.
+
+16
+00:00:55.947 --> 00:01:00.745
+When look-alikes arrive together, Lasso tends
+to keep one of them and zero out the
+
+17
+00:01:00.745 --> 00:01:01.155
+others.
+
+18
+00:01:03.155 --> 00:01:06.740
+And which one it keeps can change with
+a small change in the data.
+
+19
+00:01:07.190 --> 00:01:12.030
+Swap a few training rows in this sketch, fit
+again, and a different look-alike walks
+
+20
+00:01:12.030 --> 00:01:14.220
+through while the first drops to zero.
+
+21
+00:01:14.670 --> 00:01:18.183
+Nothing about the housing market
+changed; only the pick did.
+
+22
+00:01:19.783 --> 00:01:23.974
+So a zero means not needed, given
+the features Lasso kept.
+
+23
+00:01:24.424 --> 00:01:27.281
+It does not mean irrelevant
+to house prices.
+
+24
+00:01:27.731 --> 00:01:32.726
+A zero is a statement about the team that was
+picked, not about the player left out.
+
+25
+00:01:33.176 --> 00:01:38.256
+Treat the survivor list as a hypothesis to
+discuss with HomeValue's agents, not as a
+
+26
+00:01:38.256 --> 00:01:39.708
+verdict on each feature.
+
+27
+00:01:41.708 --> 00:01:44.169
+So which model suits the pricing team?
+
+28
+00:01:44.619 --> 00:01:49.488
+If they need a stable model where every
+feature contributes something, Ridge is the
+
+29
+00:01:49.488 --> 00:01:50.251
+right choice.
+
+30
+00:01:50.701 --> 00:01:55.577
+If they need a short, clear list of drivers,
+Lasso is the right choice, as long as
+
+31
+00:01:55.577 --> 00:01:57.242
+that list is read with care.
+
+32
+00:01:58.842 --> 00:02:03.171
+Lasso's zeros tell you who made the
+team this time, not who can play.
+
+33
+00:02:03.621 --> 00:02:05.089
+See you in the next video.

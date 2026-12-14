@@ -143,6 +143,22 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c07_thumb.jpg"
  },
+ "02_preprocessing_pipelines_c08": {
+  "nb": "nb02",
+  "title": "Reading standardized coefficients",
+  "length": "2:15",
+  "anchor": "4.4 Inspecting the Pipeline",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c08_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c09": {
+  "nb": "nb02",
+  "title": "Collinearity: leave one coordinate out",
+  "length": "2:41",
+  "anchor": "4.5 Collinearity in Action",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c09_thumb.jpg"
+ },
  "03_regression_metrics_baselines_c01": {
   "nb": "nb03",
   "title": "MAE and RMSE: two ways to average the same misses",
@@ -190,6 +206,22 @@
   "anchor": "6. Residual Analysis",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c06_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c07": {
+  "nb": "nb03",
+  "title": "A model with no floor, data with a ceiling",
+  "length": "2:51",
+  "anchor": "7. Predicted vs Actual Plot",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c07_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c08": {
+  "nb": "nb03",
+  "title": "The test-set lockbox: why a peek spoils the number",
+  "length": "2:02",
+  "anchor": "8. Test Set Lockbox Discipline",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c08_thumb.jpg"
  },
  "04_linear_features_diagnostics_c01": {
   "nb": "nb04",
@@ -271,6 +303,22 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04_thumb.jpg"
  },
+ "05_regularization_project_proposal_c05": {
+  "nb": "nb05",
+  "title": "Lasso: coefficients that land exactly on zero",
+  "length": "2:35",
+  "anchor": "4. Lasso Regression: L1 Penalty and Feature Selection",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c05_thumb.jpg"
+ },
+ "05_regularization_project_proposal_c06": {
+  "nb": "nb05",
+  "title": "Ridge keeps all, Lasso keeps few: a zero is not proof",
+  "length": "2:08",
+  "anchor": "Feature Importance: Ridge vs Lasso at Best Alpha",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c06_thumb.jpg"
+ },
  "06_logistic_pipelines_c01": {
   "nb": "nb06",
   "title": "Class balance and the do-nothing floor",
@@ -303,6 +351,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c04_thumb.jpg"
  },
+ "06_logistic_pipelines_c05": {
+  "nb": "nb06",
+  "title": "Coefficients as odds ratios",
+  "length": "2:20",
+  "anchor": "Feature Importance: Which Cell Measurements Drive the Diagnosis?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c05_thumb.jpg"
+ },
  "07_classification_metrics_thresholding_c01": {
   "nb": "nb07",
   "title": "What 95.6% accuracy hides",
@@ -334,6 +390,14 @@
   "anchor": "4. ROC Curve and AUC",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c06": {
+  "nb": "nb07",
+  "title": "A good AUC is not good probabilities: the Brier score and the reliability curve",
+  "length": "2:46",
+  "anchor": "6. Probability Quality: Brier Score and the Reliability Curve",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c06_thumb.jpg"
  },
  "08_cross_validation_model_comparison_c01": {
   "nb": "nb08",
@@ -423,6 +487,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04_thumb.jpg"
  },
+ "09_tuning_feature_engineering_project_baseline_c06": {
+  "nb": "nb09",
+  "title": "Signal or luck? A column's spread against chance",
+  "length": "1:59",
+  "anchor": "Is there any real signal in",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c06_thumb.jpg"
+ },
  "11_decision_trees_c01": {
   "nb": "nb11",
   "title": "A decision tree is a flowchart of yes/no questions",
@@ -454,6 +526,22 @@
   "anchor": "4. Single Tree vs Random Forest",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02_thumb.jpg"
+ },
+ "12_random_forests_importance_c03": {
+  "nb": "nb12",
+  "title": "Three knobs, one grid, and a nominee that faces the default forest",
+  "length": "2:27",
+  "anchor": "5. Tuning Random Forests",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c03_thumb.jpg"
+ },
+ "12_random_forests_importance_c05": {
+  "nb": "nb12",
+  "title": "The spatial check: does the forest travel to a new region?",
+  "length": "2:19",
+  "anchor": "6.1 A Spatial Check",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c05_thumb.jpg"
  },
  "13_gradient_boosting_c01": {
   "nb": "nb13",
