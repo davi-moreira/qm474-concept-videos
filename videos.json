@@ -87,6 +87,38 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11_thumb.jpg"
  },
+ "05_regularization_project_proposal_c01": {
+  "nb": "nb05",
+  "title": "A penalty on coefficient size",
+  "length": "1:58",
+  "anchor": "3. Ridge Regression: L2 Penalty on Coefficient Magnitudes",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c01_thumb.jpg"
+ },
+ "05_regularization_project_proposal_c02": {
+  "nb": "nb05",
+  "title": "Scale first, then penalize",
+  "length": "1:47",
+  "anchor": "3. Ridge Regression: L2 Penalty on Coefficient Magnitudes",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c02_thumb.jpg"
+ },
+ "05_regularization_project_proposal_c03": {
+  "nb": "nb05",
+  "title": "The Ridge alpha sweep: climb, peak, and the edge of the grid",
+  "length": "2:09",
+  "anchor": "The Ridge alpha sweep tells a clear story",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c03_thumb.jpg"
+ },
+ "05_regularization_project_proposal_c04": {
+  "nb": "nb05",
+  "title": "R\u00b2 and MAE nominate different settings",
+  "length": "2:17",
+  "anchor": "The Ridge alpha sweep tells a clear story",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04_thumb.jpg"
+ },
  "08_cross_validation_model_comparison_c01": {
   "nb": "nb08",
   "title": "One lucky split",

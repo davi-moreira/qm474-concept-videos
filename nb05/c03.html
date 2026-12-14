@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ridge alpha sweep: climb, peak, and the edge of the grid · Notebook 05</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 05 · concept video 3 of 4</p>
+  <h1>The Ridge alpha sweep: climb, peak, and the edge of the grid</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
+      <source src="c03.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
+      Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO asked whether the bigger model can be made safe to use.</p><p>Ridge&#x27;s penalty pulls every coefficient toward zero, so the real question is how</p><p>hard to pull.</p><p>Alpha sets that, and no formula gives you its value: you try a grid and score each</p><p>alpha on the validation rows.</p><p>Start at alpha equals one, then ten: validation R squared is minus thirteen point</p><p>seven, then minus two point zero six.</p><p>Anything below zero is worse than guessing the average house value for every block</p><p>group.</p><p>Each click multiplies alpha by ten, and the score climbs: minus zero point six at</p><p>one hundred, minus zero point two four at one thousand.</p><p>At ten thousand it finally climbs out of the pit, to zero point four nine seven.</p><p>Now watch the teal bars, the training score: it only goes down, from about zero</p><p>point six seven to zero point five three.</p><p>That&#x27;s the price of the penalty: you give up some fit on the training rows.</p><p>Now suppose the grid had stopped here, with the best score on the last click, at the</p><p>edge.</p><p>You couldn&#x27;t tell whether a larger alpha would do better still.</p><p>So a best value at the edge is a signal to extend the grid.</p><p>Take one more step, to one hundred thousand, and the score falls back to zero point</p><p>three four six.</p><p>Now there&#x27;s a lower score on each side of the best one: the grid brackets the peak.</p><p>So alpha equals ten thousand is Ridge&#x27;s nominee: the best of this sweep, on this one</p><p>validation set.</p><p>One honest caveat before you take this to the CFO.</p><p>The simple model she already runs scores zero point six one seven on the same</p><p>validation rows: Ridge&#x27;s nominee is still below it.</p><p>A penalty heavy enough to stop the blow-up also flattens useful signal.</p><p>Regularization is a tool, not magic.</p><p>So sweep alpha until the grid brackets the best validation score, and call that best</p><p>value a nominee.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

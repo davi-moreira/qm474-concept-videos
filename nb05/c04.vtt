@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.341
+HomeValue's CFO wants one setting of the Ridge
+penalty she can sign off on, and one
+
+2
+00:00:06.341 --> 00:00:07.676
+sweep just gave two.
+
+3
+00:00:07.926 --> 00:00:13.458
+By R squared, the nominee is alpha equals ten
+thousand, with zero point four nine
+
+4
+00:00:13.458 --> 00:00:13.868
+seven.
+
+5
+00:00:14.568 --> 00:00:20.174
+Mean absolute error, the typical miss, judges
+the same six settings and pins alpha
+
+6
+00:00:20.174 --> 00:00:23.319
+equals one hundred: zero
+point five one eight.
+
+7
+00:00:23.569 --> 00:00:29.035
+That's even slightly below the simple model she
+already runs, at zero point five two
+
+8
+00:00:29.035 --> 00:00:29.435
+six.
+
+9
+00:00:29.995 --> 00:00:35.007
+Why do they disagree? Picture each
+validation block group's miss as a stone.
+
+10
+00:00:35.257 --> 00:00:40.893
+Mean absolute error weighs each stone at its
+size, so four thousand ordinary pebbles
+
+11
+00:00:40.893 --> 00:00:42.101
+carry the reading.
+
+12
+00:00:42.351 --> 00:00:47.355
+R squared squares every miss first, and that
+turns two wild misses into boulders
+
+13
+00:00:47.355 --> 00:00:50.045
+that can outweigh all the
+pebbles together.
+
+14
+00:00:50.295 --> 00:00:55.002
+You've met those two: block groups with
+occupancy beyond anything in the training
+
+15
+00:00:55.002 --> 00:00:55.402
+rows.
+
+16
+00:00:55.993 --> 00:01:01.267
+A mild penalty, alpha one hundred, prices a
+typical block group best, but leaves the
+
+17
+00:01:01.267 --> 00:01:04.218
+boulders big enough to keep
+R squared negative.
+
+18
+00:01:04.468 --> 00:01:10.095
+Only a very heavy penalty reins them in, by
+shrinking every coefficient, which costs
+
+19
+00:01:10.095 --> 00:01:12.708
+accuracy on all the other block groups.
+
+20
+00:01:13.408 --> 00:01:18.089
+So which metric decides? No rule in
+this course picks it for you.
+
+21
+00:01:18.339 --> 00:01:23.415
+The only rule is about timing: you pick the
+deciding metric before you look at the
+
+22
+00:01:23.415 --> 00:01:23.910
+results.
+
+23
+00:01:24.610 --> 00:01:30.608
+Our call for HomeValue, and it is a judgment: R
+squared selects and compares models.
+
+24
+00:01:30.858 --> 00:01:35.333
+Picture the tool quoting about ninety-six
+million dollars for a block group worth
+
+25
+00:01:35.333 --> 00:01:38.372
+one hundred thirty-seven
+thousand five hundred dollars.
+
+26
+00:01:38.622 --> 00:01:44.223
+A price like that destroys the CEO's
+credibility with clients, so the metric most
+
+27
+00:01:44.223 --> 00:01:46.782
+sensitive to wild misses is the gate.
+
+28
+00:01:47.032 --> 00:01:51.643
+Mean absolute error stays beside it, because
+off by about fifty-three thousand
+
+29
+00:01:51.643 --> 00:01:55.367
+dollars on a typical block group is
+what clients actually hear.
+
+30
+00:01:55.617 --> 00:02:01.030
+What would change it? A bulk portfolio
+valuation, where no single price is shown and
+
+31
+00:02:01.030 --> 00:02:04.768
+errors average out: there, the
+typical miss should select.
+
+32
+00:02:05.868 --> 00:02:11.010
+Two metrics answer two different questions, so
+decide which one decides before the
+
+33
+00:02:11.010 --> 00:02:11.888
+scores arrive.
+
+34
+00:02:12.138 --> 00:02:13.606
+See you in the next video.

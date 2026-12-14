@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.142
+HomeValue's CFO asked whether the bigger
+model can be made safe to use, and the
+
+2
+00:00:06.142 --> 00:00:08.847
+penalty on coefficient size is our tool.
+
+3
+00:00:09.097 --> 00:00:14.461
+But that penalty has a blind spot: it reads the
+size of a coefficient, and never the
+
+4
+00:00:14.461 --> 00:00:15.483
+units behind it.
+
+5
+00:00:16.183 --> 00:00:21.270
+Take population, counted in people: the
+numbers run into the thousands, so its
+
+6
+00:00:21.270 --> 00:00:22.574
+coefficient is tiny.
+
+7
+00:00:22.824 --> 00:00:27.363
+Re-measure it in thousands of people, and
+every number shrinks a thousand times
+
+8
+00:00:27.363 --> 00:00:29.949
+while the coefficient grows
+a thousand times.
+
+9
+00:00:30.199 --> 00:00:35.552
+The prediction doesn't move, so plain linear
+regression never cared about scaling:
+
+10
+00:00:35.552 --> 00:00:38.228
+its coefficients simply absorb the units.
+
+11
+00:00:38.928 --> 00:00:43.994
+Now add the penalty, like a toll booth that
+charges each coefficient by its size.
+
+12
+00:00:44.244 --> 00:00:48.899
+Counted in people, population's tiny
+coefficient slips through almost free.
+
+13
+00:00:49.149 --> 00:00:54.082
+Counted in thousands, the very same feature
+carries a big coefficient and gets
+
+14
+00:00:54.082 --> 00:00:54.904
+charged hard.
+
+15
+00:00:55.154 --> 00:01:00.171
+So the shrinkage would depend on arbitrary
+units, not on how useful the feature is.
+
+16
+00:01:00.871 --> 00:01:06.422
+The fix is the standard scaler: it puts every
+feature on one ruler, where one step
+
+17
+00:01:06.422 --> 00:01:08.182
+is one standard deviation.
+
+18
+00:01:08.432 --> 00:01:13.378
+Now coefficients can be compared, and the toll
+falls on what a feature adds, not on
+
+19
+00:01:13.378 --> 00:01:14.570
+how it was measured.
+
+20
+00:01:14.820 --> 00:01:19.619
+As before, the scaler learns its means and
+standard deviations from the training
+
+21
+00:01:19.619 --> 00:01:20.219
+rows only.
+
+22
+00:01:20.919 --> 00:01:25.680
+In the notebook, that's the order inside the
+pipeline: polynomial features first,
+
+23
+00:01:25.680 --> 00:01:29.794
+then the standard scaler, then Ridge,
+the regression with the penalty.
+
+24
+00:01:30.044 --> 00:01:35.025
+Eight features expand to forty-four, and
+squares and products all reach the penalty
+
+25
+00:01:35.025 --> 00:01:36.105
+on the same ruler.
+
+26
+00:01:37.605 --> 00:01:41.829
+Once a penalty is involved, scale
+first, inside the pipeline.
+
+27
+00:01:42.079 --> 00:01:43.548
+See you in the next video.

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R² and MAE nominate different settings · Notebook 05</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 05 · concept video 4 of 4</p>
+  <h1>R² and MAE nominate different settings</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO wants one setting of the Ridge penalty she can sign off on, and one</p><p>sweep just gave two.</p><p>By R squared, the nominee is alpha equals ten thousand, with zero point four nine</p><p>seven.</p><p>Mean absolute error, the typical miss, judges the same six settings and pins alpha</p><p>equals one hundred: zero point five one eight.</p><p>That&#x27;s even slightly below the simple model she already runs, at zero point five two</p><p>six.</p><p>Why do they disagree? Picture each validation block group&#x27;s miss as a stone.</p><p>Mean absolute error weighs each stone at its size, so four thousand ordinary pebbles</p><p>carry the reading.</p><p>R squared squares every miss first, and that turns two wild misses into boulders</p><p>that can outweigh all the pebbles together.</p><p>You&#x27;ve met those two: block groups with occupancy beyond anything in the training</p><p>rows.</p><p>A mild penalty, alpha one hundred, prices a typical block group best, but leaves the</p><p>boulders big enough to keep R squared negative.</p><p>Only a very heavy penalty reins them in, by shrinking every coefficient, which costs</p><p>accuracy on all the other block groups.</p><p>So which metric decides? No rule in this course picks it for you.</p><p>The only rule is about timing: you pick the deciding metric before you look at the</p><p>results.</p><p>Our call for HomeValue, and it is a judgment: R squared selects and compares models.</p><p>Picture the tool quoting about ninety-six million dollars for a block group worth</p><p>one hundred thirty-seven thousand five hundred dollars.</p><p>A price like that destroys the CEO&#x27;s credibility with clients, so the metric most</p><p>sensitive to wild misses is the gate.</p><p>Mean absolute error stays beside it, because off by about fifty-three thousand</p><p>dollars on a typical block group is what clients actually hear.</p><p>What would change it? A bulk portfolio valuation, where no single price is shown and</p><p>errors average out: there, the typical miss should select.</p><p>Two metrics answer two different questions, so decide which one decides before the</p><p>scores arrive.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

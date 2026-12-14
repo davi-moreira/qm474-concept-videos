@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.566
+HomeValue's CFO asked whether the bigger
+model can be made safe to use.
+
+2
+00:00:05.816 --> 00:00:11.073
+Ridge's penalty pulls every coefficient
+toward zero, so the real question is how
+
+3
+00:00:11.073 --> 00:00:11.927
+hard to pull.
+
+4
+00:00:12.177 --> 00:00:17.404
+Alpha sets that, and no formula gives you its
+value: you try a grid and score each
+
+5
+00:00:17.404 --> 00:00:19.253
+alpha on the validation rows.
+
+6
+00:00:19.953 --> 00:00:26.026
+Start at alpha equals one, then ten:
+validation R squared is minus thirteen point
+
+7
+00:00:26.026 --> 00:00:28.800
+seven, then minus two point zero six.
+
+8
+00:00:29.050 --> 00:00:33.751
+Anything below zero is worse than guessing the
+average house value for every block
+
+9
+00:00:33.751 --> 00:00:34.151
+group.
+
+10
+00:00:34.345 --> 00:00:39.805
+Each click multiplies alpha by ten, and the
+score climbs: minus zero point six at
+
+11
+00:00:39.805 --> 00:00:43.513
+one hundred, minus zero point
+two four at one thousand.
+
+12
+00:00:44.213 --> 00:00:49.165
+At ten thousand it finally climbs out of the
+pit, to zero point four nine seven.
+
+13
+00:00:49.415 --> 00:00:54.751
+Now watch the teal bars, the training score:
+it only goes down, from about zero
+
+14
+00:00:54.751 --> 00:00:57.520
+point six seven to zero point five three.
+
+15
+00:00:57.770 --> 00:01:01.927
+That's the price of the penalty: you give
+up some fit on the training rows.
+
+16
+00:01:02.627 --> 00:01:07.373
+Now suppose the grid had stopped here, with the
+best score on the last click, at the
+
+17
+00:01:07.373 --> 00:01:07.773
+edge.
+
+18
+00:01:07.906 --> 00:01:11.328
+You couldn't tell whether a larger
+alpha would do better still.
+
+19
+00:01:11.578 --> 00:01:15.464
+So a best value at the edge is a
+signal to extend the grid.
+
+20
+00:01:16.564 --> 00:01:21.762
+Take one more step, to one hundred thousand,
+and the score falls back to zero point
+
+21
+00:01:21.762 --> 00:01:22.701
+three four six.
+
+22
+00:01:22.951 --> 00:01:28.029
+Now there's a lower score on each side of the
+best one: the grid brackets the peak.
+
+23
+00:01:28.279 --> 00:01:34.182
+So alpha equals ten thousand is Ridge's
+nominee: the best of this sweep, on this one
+
+24
+00:01:34.182 --> 00:01:35.236
+validation set.
+
+25
+00:01:36.336 --> 00:01:39.489
+One honest caveat before you
+take this to the CFO.
+
+26
+00:01:39.739 --> 00:01:44.887
+The simple model she already runs scores
+zero point six one seven on the same
+
+27
+00:01:44.887 --> 00:01:48.297
+validation rows: Ridge's
+nominee is still below it.
+
+28
+00:01:48.547 --> 00:01:53.017
+A penalty heavy enough to stop the
+blow-up also flattens useful signal.
+
+29
+00:01:53.267 --> 00:01:56.115
+Regularization is a tool, not magic.
+
+30
+00:01:57.315 --> 00:02:02.746
+So sweep alpha until the grid brackets the best
+validation score, and call that best
+
+31
+00:02:02.746 --> 00:02:03.781
+value a nominee.
+
+32
+00:02:04.031 --> 00:02:05.500
+See you in the next video.

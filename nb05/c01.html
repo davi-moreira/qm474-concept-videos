@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A penalty on coefficient size · Notebook 05</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 05 · concept video 1 of 4</p>
+  <h1>A penalty on coefficient size</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO signs off on every change to the pricing model, and the bigger model</p><p>worries her.</p><p>She asks: can you make it safe to use?</p><p>Here&#x27;s the trouble: going from eight features to forty-four gave plain linear</p><p>regression many features that carry overlapping information.</p><p>So its coefficients come out large and unstable, like these bars, which are only a</p><p>sketch.</p><p>On the training rows, R squared rose from about zero point six zero to zero point</p><p>six eight.</p><p>On the validation rows, it collapsed to about minus one hundred eighty-five.</p><p>Plain linear regression has a single goal: make the squared errors on the training</p><p>rows as small as possible.</p><p>Ridge regression adds a second term to that goal: the sum of the squared</p><p>coefficients, multiplied by a number called alpha.</p><p>Now a large coefficient costs something, so the model keeps it only when it buys</p><p>enough fit.</p><p>Picture an elastic band tying every coefficient to zero, with alpha as the dial that</p><p>sets how stiff the bands are.</p><p>At alpha zero the bands are slack, and you&#x27;re back to plain linear regression.</p><p>A small alpha shrinks the coefficients mildly.</p><p>A large alpha pulls all of them toward zero, though none lands exactly on zero.</p><p>Now look at two features that carry the same information.</p><p>Without a penalty they fight over the weight, and you can end up with two large</p><p>coefficients pushing in opposite directions.</p><p>With the penalty, that fight is expensive, so Ridge spreads the weight between them</p><p>at smaller sizes.</p><p>That&#x27;s how Ridge stabilizes the coefficients.</p><p>You might be wondering which alpha is right: the formula doesn&#x27;t say, so you try</p><p>several and compare them on the validation rows.</p><p>So the penalty makes large coefficients cost something, and alpha sets the price.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
