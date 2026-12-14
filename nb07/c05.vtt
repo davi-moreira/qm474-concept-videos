@@ -1,0 +1,200 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.044
+The State Health Department's chief medical
+officer asks: if we push MedScreen to
+
+2
+00:00:06.044 --> 00:00:10.340
+catch more and more patients, how
+quickly do its verdicts fall apart?
+
+3
+00:00:10.790 --> 00:00:14.654
+The precision-recall curve answers
+that for one class at a time.
+
+4
+00:00:16.254 --> 00:00:20.951
+Here are the one hundred fourteen validation
+patients in four rooms, cut at the
+
+5
+00:00:20.951 --> 00:00:22.021
+default threshold.
+
+6
+00:00:22.471 --> 00:00:28.317
+In scikit-learn's coding, positive means
+benign, so precision asks: of the patients
+
+7
+00:00:28.317 --> 00:00:30.993
+cleared as benign, how many truly are?
+
+8
+00:00:31.443 --> 00:00:36.295
+And recall asks: of the truly benign
+patients, how many did we clear?
+
+9
+00:00:36.745 --> 00:00:41.534
+Neither question looks into the fourth room,
+the cancers correctly caught: this
+
+10
+00:00:41.534 --> 00:00:42.746
+curve never sees it.
+
+11
+00:00:44.346 --> 00:00:49.696
+Now slide the cut from one down to zero and
+plot precision against recall at every
+
+12
+00:00:49.696 --> 00:00:50.096
+step.
+
+13
+00:00:50.472 --> 00:00:55.943
+MedScreen's curve hugs the top-right corner:
+precision stays high even as recall is
+
+14
+00:00:55.943 --> 00:00:57.129
+pushed toward one.
+
+15
+00:00:57.579 --> 00:01:02.428
+Its average precision, one number for the
+whole curve, is zero point nine nine
+
+16
+00:01:02.428 --> 00:01:02.828
+eight.
+
+17
+00:01:04.401 --> 00:01:09.331
+But read that against the water line, the
+share of the positive class: what random
+
+18
+00:01:09.331 --> 00:01:10.594
+guessing would score.
+
+19
+00:01:11.044 --> 00:01:16.337
+Benign patients are the majority, so the water
+already stands at zero point six two
+
+20
+00:01:16.337 --> 00:01:16.737
+three.
+
+21
+00:01:17.170 --> 00:01:22.446
+This is the easy test: a precision-recall
+curve is only as strict as the class it's
+
+22
+00:01:22.446 --> 00:01:23.082
+drawn for.
+
+23
+00:01:24.682 --> 00:01:29.950
+So flip it: positive now means malignant, the
+class a screening program acts on.
+
+24
+00:01:30.400 --> 00:01:35.316
+The score becomes one minus the probability
+of benign, and the questions change.
+
+25
+00:01:35.766 --> 00:01:41.469
+Of the patients flagged, how many truly have
+cancer, and of the cancers, how many
+
+26
+00:01:41.469 --> 00:01:42.314
+did we flag?
+
+27
+00:01:42.764 --> 00:01:47.886
+The room this curve ignores is now the
+biggest: the sixty-eight benign patients
+
+28
+00:01:47.886 --> 00:01:49.053
+correctly cleared.
+
+29
+00:01:50.653 --> 00:01:55.439
+The water drops to zero point three seven
+seven, the share of the forty-three
+
+30
+00:01:55.439 --> 00:01:56.620
+malignant patients.
+
+31
+00:01:57.070 --> 00:02:02.371
+Redraw the curve, and its average precision
+is zero point nine nine six: still
+
+32
+00:02:02.371 --> 00:02:03.051
+excellent.
+
+33
+00:02:03.501 --> 00:02:08.804
+On this sample both views agree: MedScreen
+ranks patients extremely well, whichever
+
+34
+00:02:08.804 --> 00:02:09.954
+class is positive.
+
+35
+00:02:11.554 --> 00:02:16.903
+Still, always check which class the curve is
+about: where cancer is rare, as in this
+
+36
+00:02:16.903 --> 00:02:21.933
+illustration, the water drains almost to the
+floor and the malignant curve sags
+
+37
+00:02:21.933 --> 00:02:22.333
+first.
+
+38
+00:02:22.765 --> 00:02:26.373
+The ROC curve, meanwhile, can
+still look reassuring.
+
+39
+00:02:27.973 --> 00:02:33.109
+Back to the real patients: at the default
+threshold, MedScreen flags forty-four,
+
+40
+00:02:33.109 --> 00:02:37.025
+forty-one of them malignant, and
+two cancers are not flagged.
+
+41
+00:02:37.475 --> 00:02:41.411
+Patients aren't treated by a curve;
+they're treated by one cut.
+
+42
+00:02:43.011 --> 00:02:48.219
+An excellent curve says a good cut exists,
+not where it is or what it costs.
+
+43
+00:02:48.669 --> 00:02:50.138
+See you in the next video.

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The evaluation record: metric, split, baseline, incumbent, margins, risks · Notebook 03</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 9 of 9</p>
+  <h1>The evaluation record: metric, split, baseline, incumbent, margins, risks</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Sooner or later, HomeValue&#x27;s CEO, a new teammate, or an auditor will ask how this</p><p>model was judged.</p><p>The answer belongs on one page: an evaluation record, a kind of flight recorder for</p><p>the model.</p><p>Most of its fields are filled by work you&#x27;ve already done.</p><p>The metric: mean absolute error in dollars is what the CEO hears, and model</p><p>comparisons use R squared.</p><p>The split: sixty percent of the block groups for fitting, twenty for selection, and</p><p>twenty locked away for the final evaluation.</p><p>Then the baseline, the floor every model has to clear, and the linear regression</p><p>that cleared it.</p><p>The next field names the incumbent: the model HomeValue runs right now, which every</p><p>new candidate has to beat.</p><p>Before any model existed, that was the constant baseline; from here on, it&#x27;s this</p><p>linear regression.</p><p>One field works differently from all the others: the decision margin.</p><p>It&#x27;s the smallest improvement in R squared that would justify replacing the</p><p>incumbent.</p><p>You declare three: a base margin of zero point zero one that decides, plus a smaller</p><p>and a larger one.</p><p>And you write them down before any comparison is scored.</p><p>You might be wondering why the margin has to be written so early.</p><p>Because it&#x27;s a business decision, not a statistic: it&#x27;s the gain that would make the</p><p>CFO pay the cost of switching.</p><p>Switching means re-validating the model, retraining staff, and explaining the change</p><p>to clients.</p><p>Wait until the scores are in, and the margin quietly bends toward the model you</p><p>already like.</p><p>So set it first, the way a hiring manager sets the bar before reading the résumés.</p><p>Don&#x27;t confuse the margin with the fifty-thousand-dollar error tolerance.</p><p>The tolerance says whether a model is good enough to use at all.</p><p>The margin says whether a new model is enough better than the current one to replace</p><p>it.</p><p>The record also names its risks: values capped at five hundred thousand dollars, and</p><p>larger errors for expensive block groups.</p><p>The target is a census median, not a sale price, and the linear model can predict</p><p>negative values.</p><p>Last comes the status: provisional, one validation split, with the test set still</p><p>locked.</p><p>A good evaluation record shows anyone what you measured, how, and why, with the bar</p><p>set before the scores came in.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

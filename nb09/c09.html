@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything learned from data lives inside the pipeline: the four moves · Notebook 09</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 09 · concept video 9 of 9</p>
+  <h1>Everything learned from data lives inside the pipeline: the four moves</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer, MedScreen&#x27;s review board, and TechCorp&#x27;s chief</p><p>human resources officer each asked a different question.</p><p>Every answer came out of the same loop: four moves, and one rule that keeps them</p><p>honest.</p><p>Start with the rule: cross-validation holds out one fold, and that boundary is a</p><p>glass wall.</p><p>A scaler, an encoder, a selector, a target encoder: each one learns something from</p><p>the data it is fit on.</p><p>Fit outside the pipeline, on all the rows, it reaches through the wall into the</p><p>held-out rows.</p><p>So pull each one inside the pipeline, where it is refit on each fold&#x27;s training rows</p><p>only.</p><p>Now, the four moves.</p><p>Move one: explore the data, then split once, eighty twenty, and lock the test set.</p><p>Move two: build the pipeline, a column transformer and then your model, in one</p><p>capsule.</p><p>Move three: evaluate honestly, by sending that capsule through the five folds you&#x27;ve</p><p>already seen rotate.</p><p>Report the five fold scores, their mean, and their standard deviation.</p><p>And no interval around a single model&#x27;s score, because the folds share training</p><p>rows.</p><p>Move four: the paired comparison, challenger against champion on the same five</p><p>folds, against a margin declared first.</p><p>A search&#x27;s best cell enters here as a nominee, and only better by a worthwhile</p><p>amount promotes it.</p><p>Both of your search nominees came out practically equivalent, so the incumbents</p><p>stayed.</p><p>That&#x27;s the whole loop, and you&#x27;ll run it once for every new model family.</p><p>But remember the leak that inflated a score by zero point zero three nine five: the</p><p>rule judges the numbers it is given.</p><p>So the pipeline has to be honest first.</p><p>If a step learns anything from the data, it lives inside the pipeline.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

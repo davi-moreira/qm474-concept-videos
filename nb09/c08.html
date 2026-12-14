@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choosing columns with the held-out labels · Notebook 09</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 09 · concept video 8 of 9</p>
+  <h1>Choosing columns with the held-out labels</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c09.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>TechCorp&#x27;s chief human resources officer needs scores to trust, and a careful</p><p>teammate has just sent you one that&#x27;s a bit higher than your baseline.</p><p>They&#x27;ve heard about leakage, so there&#x27;s no target encoding here: they only select</p><p>the most useful columns.</p><p>Here&#x27;s the table they start from: once every text column becomes on-off switches, it</p><p>has more than a hundred columns.</p><p>Thirty of them are engagement metrics that are pure noise, with nothing real to say</p><p>about who leaves.</p><p>Think of the selector as a talent scout who must pick the top eight players.</p><p>This scout watches the final match first: every row, answers included, and keeps the</p><p>eight columns that line up best with those answers.</p><p>With thirty noise columns in the running, a few can line up with these particular</p><p>answers by luck.</p><p>Only then does your teammate split the data and run five-fold cross-validation.</p><p>But the rows held out in each fold already helped choose the columns, so the picks</p><p>are tested on the very match they came from.</p><p>No answer is copied into any row; the selector has simply peeked.</p><p>Now put the same scout inside the pipeline, right after the column transformer.</p><p>In every fold, the scout sees only the practice rounds, that fold&#x27;s training rows,</p><p>and chooses again.</p><p>The held-out rows stay unseen until the moment they&#x27;re scored.</p><p>You might be wondering whether such a quiet leak even matters.</p><p>The margin here is zero point zero one, declared before any score.</p><p>Suppose a leak inflated a score by zero point zero zero five: that&#x27;s half the</p><p>margin, handed over for free.</p><p>It can be the entire reason a paired comparison appears to clear the margin.</p><p>The exercise asks you to find this leak, fix it, and measure it yourself.</p><p>So of any step that learns from data, ask: whose answers did it see when it was</p><p>fitted?</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

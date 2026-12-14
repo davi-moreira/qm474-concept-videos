@@ -1,0 +1,180 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.135
+HomeValue's CFO had a second question about
+the bigger model: is it worth more than
+
+2
+00:00:06.135 --> 00:00:08.238
+the simple model she already runs?
+
+3
+00:00:08.688 --> 00:00:14.345
+To answer her, put all five models side by
+side, each scored on the same validation
+
+4
+00:00:14.345 --> 00:00:14.745
+rows.
+
+5
+00:00:16.286 --> 00:00:21.465
+The simple model, with its eight features,
+sets the bar to clear: a validation R
+
+6
+00:00:21.465 --> 00:00:23.796
+squared of zero point six one seven.
+
+7
+00:00:24.246 --> 00:00:29.482
+The polynomial model, forty-four features and
+no penalty, drops through the floor,
+
+8
+00:00:29.482 --> 00:00:31.972
+to about minus one hundred eighty-five.
+
+9
+00:00:33.872 --> 00:00:39.175
+Ridge, which shrinks every coefficient, climbs
+back to zero point four nine seven.
+
+10
+00:00:39.625 --> 00:00:44.882
+Lasso, which keeps only three of the
+forty-four, reaches zero point five one eight.
+
+11
+00:00:45.332 --> 00:00:50.423
+The penalty turned an unusable model into a
+candidate, but both stop short of the
+
+12
+00:00:50.423 --> 00:00:50.823
+bar.
+
+13
+00:00:52.274 --> 00:00:56.893
+You might be wondering whether Lasso is the
+better penalty, since it leads Ridge by
+
+14
+00:00:56.893 --> 00:00:58.340
+about zero point zero two.
+
+15
+00:00:58.790 --> 00:01:03.777
+Not on this evidence: each was picked as the
+best of its own sweep on this same
+
+16
+00:01:03.777 --> 00:01:06.113
+split, so both scores are optimistic.
+
+17
+00:01:06.563 --> 00:01:11.586
+A gap that small, between two optimistic
+numbers from one split, can't settle which
+
+18
+00:01:11.586 --> 00:01:12.191
+is better.
+
+19
+00:01:12.641 --> 00:01:18.348
+And it isn't the CFO's question: both trail her
+simple model by about zero point one
+
+20
+00:01:18.348 --> 00:01:18.892
+or more.
+
+21
+00:01:20.492 --> 00:01:26.463
+Now the fifth model: take logs of the four
+heavy-tailed inputs first, then expand,
+
+22
+00:01:26.463 --> 00:01:28.138
+with no penalty at all.
+
+23
+00:01:28.588 --> 00:01:33.916
+It clears the bar, at zero point seven two
+five, about zero point one one ahead of
+
+24
+00:01:33.916 --> 00:01:35.020
+the simple model.
+
+25
+00:01:35.470 --> 00:01:39.228
+Its typical miss is also about ten
+thousand dollars smaller.
+
+26
+00:01:39.678 --> 00:01:42.476
+Fixing the inputs did what no alpha could.
+
+27
+00:01:44.376 --> 00:01:47.656
+So does the leader get the
+trophy? Not yet.
+
+28
+00:01:48.106 --> 00:01:50.718
+Its lead comes from one validation split.
+
+29
+00:01:51.168 --> 00:01:56.102
+And the log transform was tried after looking
+at the errors on those same validation
+
+30
+00:01:56.102 --> 00:01:58.863
+rows, so this score is a
+little optimistic too.
+
+31
+00:01:59.313 --> 00:02:04.574
+So zero point seven two five is a nominee's
+score, not a verdict, and a lead like
+
+32
+00:02:04.574 --> 00:02:07.367
+this deserves a fairer
+test than one split.
+
+33
+00:02:09.367 --> 00:02:14.548
+Here's the same picture as the notebook draws
+it: validation R squared, clipped at
+
+34
+00:02:14.548 --> 00:02:18.087
+minus two, with the polynomial
+bar marked off the chart.
+
+35
+00:02:18.537 --> 00:02:23.667
+Ridge and Lasso climb back to about zero point
+five, and the transformed model's bar
+
+36
+00:02:23.667 --> 00:02:24.583
+is the tallest.
+
+37
+00:02:26.183 --> 00:02:31.420
+Regularization is a safety net, not a
+feature-engineering substitute, and a leader
+
+38
+00:02:31.420 --> 00:02:33.081
+on one split is a nominee.
+
+39
+00:02:33.531 --> 00:02:34.999
+See you in the next video.

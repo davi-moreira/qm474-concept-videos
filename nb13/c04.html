@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The joint grid: the default is one of its cells, and the nominee has to beat it · Notebook 13</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 13 · concept video 4 of 4</p>
+  <h1>The joint grid: the default is one of its cells, and the nominee has to beat it</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb13_gradient_boosting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Gradient boosting has four settings worth tuning, and the notebook now tunes them</p><p>together.</p><p>The Health Department&#x27;s review board and HomeValue&#x27;s chief financial officer each</p><p>want to know whether tuning changes the boosted model they carry forward.</p><p>Picture a switchboard with one lamp for every combination: three tree counts, three</p><p>learning rates, three feature settings and two depths.</p><p>That&#x27;s fifty-four lamps for the review board, and each lamp is a full five-fold</p><p>cross-validation run.</p><p>For HomeValue&#x27;s sixteen and a half thousand rows, the slow unlimited-depth half is</p><p>left dark, which leaves twenty-seven lamps.</p><p>The search shrinks to fit the time you have; the folds never do.</p><p>Now look for one lamp with a tag on it: the factory setting.</p><p>A hundred trees, a learning rate of zero point one, all features, depth three:</p><p>scikit-learn&#x27;s default is one of the grid&#x27;s own cells.</p><p>It already holds gradient boosting&#x27;s place, so whatever the grid nominates has to</p><p>get past it first.</p><p>For the review board, the lamp with the largest mean scores zero point nine nine</p><p>three one.</p><p>As you&#x27;ve seen before, the best of fifty-four on the same folds is flattered, so</p><p>it&#x27;s only a nominee.</p><p>Against the default, its gain is positive on all five folds.</p><p>But the interval around the mean gain runs from minus zero point zero zero four to</p><p>plus zero point zero one six.</p><p>That&#x27;s unresolved at the base margin, and no margin in the band promotes it, so the</p><p>default goes forward.</p><p>For HomeValue, the nominee is the default with only two knobs raised: two hundred</p><p>trees and a learning rate of zero point two.</p><p>It scores zero point eight two one seven, optimistic again: the best of</p><p>twenty-seven.</p><p>This time the interval around the mean gain runs from plus zero point zero one seven</p><p>to plus zero point zero four seven.</p><p>All of it lies beyond her base margin of zero point zero one: better by a worthwhile</p><p>amount.</p><p>The tuned model goes forward, though at her large margin of zero point zero two the</p><p>same bar would be unresolved.</p><p>Passing the first gate isn&#x27;t a crown.</p><p>It earns the tuned model one thing: the right to face the random forest, HomeValue&#x27;s</p><p>actual champion.</p><p>That second gate is still closed.</p><p>A grid only nominates; its own default cell is the first model the nominee has to</p><p>beat.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

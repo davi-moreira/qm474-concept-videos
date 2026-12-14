@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.846
+The MedScreen review board has one condition
+for a decision tree: the flowchart must
+
+2
+00:00:06.846 --> 00:00:07.960
+fit on one page.
+
+3
+00:00:08.410 --> 00:00:12.090
+So every path may ask at
+most three questions.
+
+4
+00:00:13.690 --> 00:00:18.787
+Here is that tree, fit on four hundred
+fifty-five training biopsies: coral for
+
+5
+00:00:18.787 --> 00:00:20.552
+malignant, teal for benign.
+
+6
+00:00:21.002 --> 00:00:25.780
+The other one hundred fourteen patients are
+the test set, locked until the one time
+
+7
+00:00:25.780 --> 00:00:27.680
+it is opened later in the course.
+
+8
+00:00:28.130 --> 00:00:33.735
+The first question: is the worst radius, the
+radius of the largest cell nuclei, at
+
+9
+00:00:33.735 --> 00:00:35.854
+most about sixteen point eight?
+
+10
+00:00:36.304 --> 00:00:42.624
+Three hundred three say yes and go left; one
+hundred fifty-two say no and go right.
+
+11
+00:00:44.224 --> 00:00:45.751
+Follow the right-hand side.
+
+12
+00:00:46.201 --> 00:00:52.188
+Is the worst concavity at most about zero
+point two two? One hundred forty-two say
+
+13
+00:00:52.188 --> 00:00:52.588
+no.
+
+14
+00:00:52.857 --> 00:00:58.154
+Is the texture error at most about zero point
+four five? One hundred thirty-nine say
+
+15
+00:00:58.154 --> 00:01:00.613
+no, and every one of them is malignant.
+
+16
+00:01:02.713 --> 00:01:04.479
+Now read that path aloud.
+
+17
+00:01:04.929 --> 00:01:10.676
+If worst radius is above sixteen point eight,
+worst concavity above zero point two
+
+18
+00:01:10.676 --> 00:01:15.301
+two, and texture error above zero
+point four five, then malignant.
+
+19
+00:01:15.751 --> 00:01:18.893
+That's the decision logic the
+oncologists asked to see.
+
+20
+00:01:20.493 --> 00:01:25.624
+The left side works the same way: its
+largest leaf holds two hundred sixty-five
+
+21
+00:01:25.624 --> 00:01:28.676
+biopsies, two hundred
+sixty-two of them benign.
+
+22
+00:01:29.126 --> 00:01:33.364
+That makes eight leaves, and no path
+asks more than three questions.
+
+23
+00:01:34.964 --> 00:01:36.804
+So how well does it do?
+
+24
+00:01:37.254 --> 00:01:42.473
+On its own training rows, only a few biopsies
+sit in a leaf of the other colour: an
+
+25
+00:01:42.473 --> 00:01:44.988
+accuracy of zero point nine seven eight.
+
+26
+00:01:45.438 --> 00:01:51.205
+Across five-fold cross-validation, on rows each
+fit did not see, the average is zero
+
+27
+00:01:51.205 --> 00:01:52.372
+point nine three.
+
+28
+00:01:52.822 --> 00:01:56.622
+The fold standard deviation is
+zero point zero two four.
+
+29
+00:01:57.072 --> 00:02:02.853
+That gap, about zero point zero four eight,
+says the tree memorizes a little, even
+
+30
+00:02:02.853 --> 00:02:04.192
+at three questions.
+
+31
+00:02:05.792 --> 00:02:10.249
+These numbers describe one tree; they are
+not yet a comparison with anything.
+
+32
+00:02:10.699 --> 00:02:15.067
+What the tree offers first is that a
+pathologist can check every question against
+
+33
+00:02:15.067 --> 00:02:16.361
+the clinical literature.
+
+34
+00:02:16.811 --> 00:02:18.280
+See you in the next video.

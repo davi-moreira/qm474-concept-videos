@@ -223,6 +223,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c08_thumb.jpg"
  },
+ "03_regression_metrics_baselines_c09": {
+  "nb": "nb03",
+  "title": "The evaluation record: metric, split, baseline, incumbent, margins, risks",
+  "length": "2:43",
+  "anchor": "9. Evaluation Documentation Template",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c09_thumb.jpg"
+ },
  "04_linear_features_diagnostics_c01": {
   "nb": "nb04",
   "title": "What a scaled coefficient says",
@@ -270,6 +278,14 @@
   "anchor": "6.1 Where the Damage Actually Comes From",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c06_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c07": {
+  "nb": "nb04",
+  "title": "Out-of-range rows: a policy, not a delete key",
+  "length": "2:27",
+  "anchor": "what should HomeValue do with rows like these",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c07_thumb.jpg"
  },
  "05_regularization_project_proposal_c01": {
   "nb": "nb05",
@@ -319,6 +335,22 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c06_thumb.jpg"
  },
+ "05_regularization_project_proposal_c07": {
+  "nb": "nb05",
+  "title": "Transform, then expand: fix the inputs",
+  "length": "3:18",
+  "anchor": "5. Transform, Then Expand: Fixing the Inputs",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c07_thumb.jpg"
+ },
+ "05_regularization_project_proposal_c08": {
+  "nb": "nb05",
+  "title": "Five models, one split: the leader is a nominee",
+  "length": "2:38",
+  "anchor": "6. Final Comparison: All Five Models Side by Side",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c08_thumb.jpg"
+ },
  "06_logistic_pipelines_c01": {
   "nb": "nb06",
   "title": "Class balance and the do-nothing floor",
@@ -359,6 +391,30 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c05_thumb.jpg"
  },
+ "06_logistic_pipelines_c06": {
+  "nb": "nb06",
+  "title": "How stable is that ranking?",
+  "length": "2:22",
+  "anchor": "How Stable Is That Ranking?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c06_thumb.jpg"
+ },
+ "06_logistic_pipelines_c07": {
+  "nb": "nb06",
+  "title": "The threshold is a policy with a price",
+  "length": "2:43",
+  "anchor": "7. Thresholding Matters!",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c07_thumb.jpg"
+ },
+ "06_logistic_pipelines_c08": {
+  "nb": "nb06",
+  "title": "The confusion matrix, in this notebook's convention",
+  "length": "2:26",
+  "anchor": "8. Confusion Matrix",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c08_thumb.jpg"
+ },
  "07_classification_metrics_thresholding_c01": {
   "nb": "nb07",
   "title": "What 95.6% accuracy hides",
@@ -391,6 +447,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04_thumb.jpg"
  },
+ "07_classification_metrics_thresholding_c05": {
+  "nb": "nb07",
+  "title": "The precision-recall curve: only as strict as the class it is drawn for",
+  "length": "2:53",
+  "anchor": "5. Precision-Recall Curve",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c05_thumb.jpg"
+ },
  "07_classification_metrics_thresholding_c06": {
   "nb": "nb07",
   "title": "A good AUC is not good probabilities: the Brier score and the reliability curve",
@@ -398,6 +462,22 @@
   "anchor": "6. Probability Quality: Brier Score and the Reliability Curve",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c06_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c07": {
+  "nb": "nb07",
+  "title": "Choosing the threshold by cost: prices declared first",
+  "length": "2:11",
+  "anchor": "Build a threshold sweep and pick a threshold by business cost",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c07_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c08": {
+  "nb": "nb07",
+  "title": "Declaring the operating point: a cut chosen once, then held",
+  "length": "2:22",
+  "anchor": "7. Declaring MedScreen",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c08_thumb.jpg"
  },
  "08_cross_validation_model_comparison_c01": {
   "nb": "nb08",
@@ -487,6 +567,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04_thumb.jpg"
  },
+ "09_tuning_feature_engineering_project_baseline_c05": {
+  "nb": "nb09",
+  "title": "Target encoding on all rows: a leak that fools the decision rule",
+  "length": "2:26",
+  "anchor": "2.3 The intern's leaky pipeline",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c05_thumb.jpg"
+ },
  "09_tuning_feature_engineering_project_baseline_c06": {
   "nb": "nb09",
   "title": "Signal or luck? A column's spread against chance",
@@ -494,6 +582,30 @@
   "anchor": "Is there any real signal in",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c06_thumb.jpg"
+ },
+ "09_tuning_feature_engineering_project_baseline_c07": {
+  "nb": "nb09",
+  "title": "A new feature is a challenger",
+  "length": "2:44",
+  "anchor": "domain features without leakage",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c07_thumb.jpg"
+ },
+ "09_tuning_feature_engineering_project_baseline_c08": {
+  "nb": "nb09",
+  "title": "Choosing columns with the held-out labels",
+  "length": "2:08",
+  "anchor": "Find and fix a second leak",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c08_thumb.jpg"
+ },
+ "09_tuning_feature_engineering_project_baseline_c09": {
+  "nb": "nb09",
+  "title": "Everything learned from data lives inside the pipeline: the four moves",
+  "length": "2:07",
+  "anchor": "3.2 Workflow",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c09_thumb.jpg"
  },
  "11_decision_trees_c01": {
   "nb": "nb11",
@@ -510,6 +622,22 @@
   "anchor": "2. Decision Tree Intuition",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c02_thumb.jpg"
+ },
+ "11_decision_trees_c03": {
+  "nb": "nb11",
+  "title": "MedScreen's three-question tree, read aloud",
+  "length": "2:21",
+  "anchor": "4. Classification Tree Example",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c03_thumb.jpg"
+ },
+ "11_decision_trees_c04": {
+  "nb": "nb11",
+  "title": "How a tree chooses its question: the purest children",
+  "length": "2:26",
+  "anchor": "What does the gini number on each node mean",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c04_thumb.jpg"
  },
  "12_random_forests_importance_c01": {
   "nb": "nb12",
@@ -535,6 +663,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c03_thumb.jpg"
  },
+ "12_random_forests_importance_c04": {
+  "nb": "nb12",
+  "title": "The out-of-bag score: a free held-out estimate",
+  "length": "2:07",
+  "anchor": "6. Out-of-Bag (OOB) Score",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c04_thumb.jpg"
+ },
  "12_random_forests_importance_c05": {
   "nb": "nb12",
   "title": "The spatial check: does the forest travel to a new region?",
@@ -558,5 +694,21 @@
   "anchor": "4. Baseline Gradient Boosting",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c02_thumb.jpg"
+ },
+ "13_gradient_boosting_c03": {
+  "nb": "nb13",
+  "title": "Learning rate times number of trees: one budget",
+  "length": "2:39",
+  "anchor": "5. Learning Rate Trade-off",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c03_thumb.jpg"
+ },
+ "13_gradient_boosting_c04": {
+  "nb": "nb13",
+  "title": "The joint grid: the default is one of its cells, and the nominee has to beat it",
+  "length": "2:44",
+  "anchor": "6. Joint Tuning Grid",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c04_thumb.jpg"
  }
 }

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning rate times number of trees: one budget · Notebook 13</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 13 · concept video 3 of 4</p>
+  <h1>Learning rate times number of trees: one budget</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
+      <source src="c03.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb13_gradient_boosting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue wants to know how much accuracy it leaves on the table by accepting</p><p>gradient boosting&#x27;s default settings.</p><p>Two of those settings, the number of trees and the learning rate, turn out to be one</p><p>budget.</p><p>Picture the boosted model as a climber on a wall, where the top edge is the pattern</p><p>in the data.</p><p>Each tree is one step, and the learning rate is the height of that step: the share</p><p>of each tree&#x27;s correction that&#x27;s kept.</p><p>A hundred steps at a learning rate of zero point zero one add up to only about one</p><p>full tree&#x27;s worth of correction.</p><p>The climber is still far below the top: R squared is only zero point five zero five.</p><p>Keep the hundred steps and make each one taller: zero point zero five, zero point</p><p>one, zero point two, zero point five.</p><p>Each climb ends higher: zero point seven five five, zero point seven nine zero, zero</p><p>point eight zero nine, zero point eight one four.</p><p>This is the curve the notebook draws: about thirty-one points of R squared between</p><p>the slowest and the fastest setting.</p><p>The thin bars show the spread across the five folds, not a confidence interval.</p><p>For the Health Department&#x27;s review board, the same knob barely matters.</p><p>Its scores stay between zero point nine seven six and zero point nine nine zero,</p><p>nearly flat from zero point one upward.</p><p>That wall was almost climbed already, so there&#x27;s little left for any step size to</p><p>gain.</p><p>Back to HomeValue: steps times step height is one budget.</p><p>Fifty steps of zero point two, a hundred of zero point one, two hundred of zero</p><p>point zero five: the same product.</p><p>All three climbers finish on almost the same ledge, an R squared of about zero point</p><p>seven nine.</p><p>That&#x27;s the general rule: a smaller learning rate needs more trees to reach the same</p><p>accuracy.</p><p>Inside the notebook&#x27;s tuning grid, spending more budget raises the score.</p><p>At the grid&#x27;s largest budget, two hundred steps of zero point two, it reaches zero</p><p>point eight two two.</p><p>You might be wondering whether big steps overshoot.</p><p>They can, because one loud tree can swing the prediction by a lot; but at a hundred</p><p>trees, on this data, they haven&#x27;t started to.</p><p>So the learning rate and the number of trees come as a pair: never tune one without</p><p>the other.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

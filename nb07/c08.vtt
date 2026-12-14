@@ -1,0 +1,155 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.917
+The State Health Department's chief medical
+officer now has one cut from the cost
+
+2
+00:00:05.917 --> 00:00:08.103
+sweep, a number with three decimals.
+
+3
+00:00:08.553 --> 00:00:13.602
+Before any other model is scored, the review
+board has to decide what that number
+
+4
+00:00:13.602 --> 00:00:15.347
+is, and how far to trust it.
+
+5
+00:00:16.947 --> 00:00:20.951
+Zoom in on the validation set, around
+the cut your cost sweep found.
+
+6
+00:00:21.401 --> 00:00:27.152
+It sits in a gap only zero point zero one six
+wide, and the gap's two edges are two
+
+7
+00:00:27.152 --> 00:00:30.408
+individual patients: one
+malignant, one benign.
+
+8
+00:00:30.858 --> 00:00:35.776
+Only three of the one hundred fourteen
+patients are within zero point zero five of
+
+9
+00:00:35.776 --> 00:00:36.256
+the cut.
+
+10
+00:00:36.706 --> 00:00:42.222
+Any cut inside that gap sorts these patients
+the same way, so this sample can't say
+
+11
+00:00:42.222 --> 00:00:43.551
+where inside to cut.
+
+12
+00:00:45.151 --> 00:00:49.695
+And the gap itself may not be there for the
+next one hundred fourteen patients.
+
+13
+00:00:50.145 --> 00:00:54.780
+A threshold picked as the best of fifty on
+one sample looks better on that sample
+
+14
+00:00:54.780 --> 00:00:56.210
+than it will on the next.
+
+15
+00:00:57.810 --> 00:01:02.769
+A second question: does the cut hinge on
+pricing a missed cancer at fifty to one?
+
+16
+00:01:03.219 --> 00:01:06.211
+Rerun the sweep with five
+different cost ratios.
+
+17
+00:01:06.661 --> 00:01:12.787
+Two to one, ten to one, fifty to one and a
+hundred to one all select the same cut.
+
+18
+00:01:13.237 --> 00:01:18.550
+Only one to one moves it, to a lower cut
+with three missed cancers and zero
+
+19
+00:01:18.550 --> 00:01:20.037
+unnecessary biopsies.
+
+20
+00:01:20.487 --> 00:01:23.578
+So the decision doesn't hinge
+on the exact ratio.
+
+21
+00:01:25.178 --> 00:01:29.176
+What to do with the number is a judgment
+call, and there are three options.
+
+22
+00:01:29.626 --> 00:01:34.631
+You could re-optimize the threshold every
+time the data or the model changes, or
+
+23
+00:01:34.631 --> 00:01:36.257
+round it to a tidy number.
+
+24
+00:01:36.707 --> 00:01:40.259
+Or you could declare it once, and
+hold every model to it.
+
+25
+00:01:40.709 --> 00:01:45.961
+Our call is the last: declare it now as
+MedScreen's operating point, before any
+
+26
+00:01:45.961 --> 00:01:48.687
+challenger, a competing model, is scored.
+
+27
+00:01:49.137 --> 00:01:54.402
+That way no model can win by quietly moving
+the cut, and the board compares like
+
+28
+00:01:54.402 --> 00:01:55.060
+with like.
+
+29
+00:01:56.660 --> 00:02:00.933
+What would change the call is more
+patients, showing malignant and benign
+
+30
+00:02:00.933 --> 00:02:03.333
+probabilities overlapping around the cut.
+
+31
+00:02:03.783 --> 00:02:08.777
+Then the board declares a new operating
+point, once, before the next comparison.
+
+32
+00:02:10.377 --> 00:02:15.865
+The third decimal carries no information; what
+the declaration buys is consistency.
+
+33
+00:02:16.315 --> 00:02:17.784
+See you in the next video.

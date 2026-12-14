@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.322
+The chief medical officer's worry is the
+cancer that gets sent home, and one number
+
+2
+00:00:06.322 --> 00:00:09.400
+inside MedScreen decides how
+often that happens.
+
+3
+00:00:09.850 --> 00:00:11.708
+That number is the threshold.
+
+4
+00:00:13.308 --> 00:00:18.082
+Line up the one hundred fourteen validation
+patients along a rail, each standing at
+
+5
+00:00:18.082 --> 00:00:20.901
+the model's probability that
+the tumor is benign.
+
+6
+00:00:21.351 --> 00:00:25.521
+Benign patients stand above the rail,
+malignant patients below it.
+
+7
+00:00:25.971 --> 00:00:31.249
+The threshold is a gate: everyone at it or
+to its right is cleared as benign,
+
+8
+00:00:31.249 --> 00:00:33.991
+everyone to its left goes on for review.
+
+9
+00:00:34.441 --> 00:00:39.878
+The default gate sits at zero point five: a
+mathematical convenience, not a clinical
+
+10
+00:00:39.878 --> 00:00:40.461
+decision.
+
+11
+00:00:42.061 --> 00:00:47.345
+At zero point five, two malignant tumors
+are on the cleared side: two missed
+
+12
+00:00:47.345 --> 00:00:47.901
+cancers.
+
+13
+00:00:48.351 --> 00:00:52.809
+Three benign patients are held back:
+three unnecessary reviews.
+
+14
+00:00:53.259 --> 00:00:58.642
+Lower the gate to zero point three, and it
+clears more patients: three cancers slip
+
+15
+00:00:58.642 --> 00:01:01.041
+through, with one unnecessary review.
+
+16
+00:01:01.491 --> 00:01:06.678
+Raise it to zero point seven, and among these
+patients no cancer is missed, while
+
+17
+00:01:06.678 --> 00:01:08.791
+six benign patients go to review.
+
+18
+00:01:09.241 --> 00:01:14.431
+At zero point nine, still none is missed,
+but the unnecessary reviews climb to
+
+19
+00:01:14.431 --> 00:01:15.030
+fourteen.
+
+20
+00:01:16.630 --> 00:01:22.322
+Now watch accuracy: highest at zero point
+three, zero point nine six five, and down
+
+21
+00:01:22.322 --> 00:01:25.819
+to zero point eight seven
+seven at zero point nine.
+
+22
+00:01:26.269 --> 00:01:31.069
+So the most accurate of the four gates is
+the one that misses the most cancers.
+
+23
+00:01:31.519 --> 00:01:36.919
+Accuracy counts a missed cancer and an
+unnecessary review as the same mistake: the
+
+24
+00:01:36.919 --> 00:01:37.973
+wrong lens here.
+
+25
+00:01:39.573 --> 00:01:43.828
+You might be wondering: why not just pick
+zero point seven, since it missed none?
+
+26
+00:01:44.278 --> 00:01:49.021
+Because that zero comes from these one
+hundred fourteen patients, forty-three of
+
+27
+00:01:49.021 --> 00:01:49.910
+them malignant.
+
+28
+00:01:50.360 --> 00:01:55.797
+Zero versus one missed cancer is a single
+patient: an observation about this sample,
+
+29
+00:01:55.797 --> 00:01:58.256
+not a guarantee for the next patients.
+
+30
+00:01:59.856 --> 00:02:04.644
+So before you look at which gate wins,
+write down what each error costs.
+
+31
+00:02:05.094 --> 00:02:10.984
+Here, a missed cancer is priced at fifty
+thousand dollars, and an unnecessary review
+
+32
+00:02:10.984 --> 00:02:12.106
+at one thousand.
+
+33
+00:02:12.556 --> 00:02:16.252
+Written first, those prices can't
+be bent to fit a favourite.
+
+34
+00:02:16.702 --> 00:02:21.739
+On that scale, one missed cancer weighs as
+much as fifty unnecessary reviews.
+
+35
+00:02:22.189 --> 00:02:27.769
+Each gate then gets one number, every count
+times its price, added up, and that sum
+
+36
+00:02:27.769 --> 00:02:29.181
+is yours to work out.
+
+37
+00:02:30.781 --> 00:02:35.844
+The threshold isn't something the model hands
+you: it's a policy, set by clinicians
+
+38
+00:02:35.844 --> 00:02:38.345
+and the board, and it comes with a price.
+
+39
+00:02:38.795 --> 00:02:40.264
+See you in the next video.

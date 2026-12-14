@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How stable is that ranking? · Notebook 06</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 06 · concept video 6 of 8</p>
+  <h1>How stable is that ranking?</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb06_logistic_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>When the chief medical officer asks what MedScreen actually looks at, the</p><p>coefficient chart is your answer.</p><p>Each bar is a standardized coefficient, from one fit on one set of three hundred</p><p>forty-one training patients.</p><p>So how much of that ranking would survive a slightly different set of patients?</p><p>Picture those patients as cards in a hat: draw one, note it, and put it back.</p><p>Do that three hundred forty-one times, and some patients turn up twice, while others</p><p>never come out at all.</p><p>That&#x27;s a bootstrap resample: a new training set that looks like a slightly different</p><p>clinic.</p><p>Now do it twenty times, and refit the same pipeline on each resample.</p><p>Every refit gives each bar a new length, so the whole chart sways.</p><p>The two leaders hold: worst texture is among the five largest bars in eighty-five</p><p>percent of the refits, radius error in eighty percent.</p><p>And neither of them ever changes sign.</p><p>The band behind each bar is only the spread across the twenty refits, not a</p><p>confidence interval.</p><p>Below them the list churns: mean concavity makes the top five in sixty percent of</p><p>the refits, worst radius in forty-five percent.</p><p>In all, seventeen of the thirty measurements reach the top five at least once, and</p><p>fourteen change sign at least once.</p><p>Worst radius, worst perimeter and worst area carry almost the same information, so a</p><p>small change in the patients decides which one gets the weight.</p><p>One sign looked like a fluke: compactness error has a positive bar, though on its</p><p>own it correlates with malignant, not benign.</p><p>It sways from about zero point one two to one point zero five, yet it never crosses</p><p>zero.</p><p>So that sign is a stable feature of this fit, not noise.</p><p>So read the chart in two tiers: the top two or three bars are a fairly reliable</p><p>answer to what drives the model.</p><p>The middle of the ranking is a set of interchangeable siblings.</p><p>One fit gives you a ranking; refitting on resamples shows how much of it you can</p><p>trust.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

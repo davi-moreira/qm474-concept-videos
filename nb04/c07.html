@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Out-of-range rows: a policy, not a delete key · Notebook 04</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 04 · concept video 7 of 7</p>
+  <h1>Out-of-range rows: a policy, not a delete key</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb04_linear_features_diagnostics_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Two validation block groups sit far outside anything the model was trained on: what</p><p>should HomeValue do with rows like these?</p><p>The course&#x27;s rules tell you how to score a model, but nothing about rows outside the</p><p>training range: this call is yours to argue.</p><p>Picture a checkpoint in front of the model, where every block group shows its</p><p>inputs.</p><p>Most pass under the arch: every input sits inside the range the model saw in</p><p>training.</p><p>Five of the four thousand one hundred twenty-eight validation rows light the lamp,</p><p>with at least one input outside that range.</p><p>The tempting option is a delete key: drop the two worst rows, and the polynomial</p><p>model beats the baseline.</p><p>But that flatters the score with exactly the cases that would embarrass the model in</p><p>production.</p><p>The CEO&#x27;s client would still receive a price of about ninety-six million dollars,</p><p>for a block group worth a hundred thirty-seven thousand five hundred.</p><p>There are four realistic options.</p><p>One: keep the rows, and accept the worse score.</p><p>Two: cap each input at its training range before the model sees it.</p><p>Three: transform heavy-tailed inputs, such as average occupancy, so extreme values</p><p>are pulled in.</p><p>Four: flag any new block group outside the training range, for an appraiser to price</p><p>by hand.</p><p>Our call: keep both rows in every evaluation, so the score includes the cases the</p><p>CEO&#x27;s clients could meet.</p><p>In production, flag out-of-range inputs: five rows in four thousand one hundred</p><p>twenty-eight is a workload an appraiser can absorb.</p><p>And treat the inputs before expanding them into squares and products.</p><p>What evidence would change that call?</p><p>A population of seven thousand four hundred sixty, counted in about six households,</p><p>isn&#x27;t an ordinary neighborhood.</p><p>That suggests group housing, such as a dormitory, and it&#x27;s worth a check with the</p><p>data source.</p><p>If that check shows the two rows are recording errors, you correct or document them,</p><p>openly, rather than dropping them to improve a score.</p><p>Out-of-range rows need a policy, not a delete key: keep them, flag them, treat them,</p><p>and never delete them to improve a score.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The confusion matrix, in this notebook&#x27;s convention · Notebook 06</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 06 · concept video 8 of 8</p>
+  <h1>The confusion matrix, in this notebook&#x27;s convention</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb06_logistic_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>When MedScreen goes before the Health Department board, nobody there will ask for</p><p>its accuracy.</p><p>They&#x27;ll ask one thing: how many cancers did we miss?</p><p>One small table answers that directly: the confusion matrix.</p><p>Take the one hundred fourteen validation patients, scored at the default threshold</p><p>of zero point five.</p><p>A first door sorts them by what the tumor really is: forty-three malignant on the</p><p>top row, seventy-one benign on the bottom.</p><p>A second door sorts them by what MedScreen said: malignant on the left, benign on</p><p>the right.</p><p>So rows are the truth, and columns are the prediction.</p><p>Four rooms, four counts.</p><p>Forty-one malignant tumors were flagged for review, and sixty-eight benign tumors</p><p>were cleared: the correct calls.</p><p>Two malignant tumors were cleared as benign: two missed cancers.</p><p>And three benign tumors were flagged for a review they didn&#x27;t need.</p><p>They&#x27;re the same two and three the threshold table showed at zero point five.</p><p>Now hang the official names on the rooms, and watch where they land.</p><p>In this data, benign is coded as one, so benign is the positive class: positive</p><p>means MedScreen said benign.</p><p>So the two cancers that were cleared are the false positives.</p><p>The three unnecessary reviews are the false negatives.</p><p>The forty-one cancers caught are true negatives, and the sixty-eight cleared benign</p><p>tumors are true positives.</p><p>You might be wondering: wouldn&#x27;t this be simpler if malignant were the positive</p><p>class?</p><p>Yes, and in a real clinical report it usually is: there, a missed cancer would be</p><p>called a false negative.</p><p>Same rooms, same patients, opposite names.</p><p>This course keeps scikit-learn&#x27;s coding, benign as one, so every printed number</p><p>matches the library&#x27;s defaults.</p><p>So tell the chief medical officer there were two false positives, and it means</p><p>nothing to her.</p><p>Tell her two malignant tumors were cleared as benign, and it means exactly one</p><p>thing.</p><p>Whatever coding you use, say it before you quote a number, and name each error by</p><p>what happened to the patient.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

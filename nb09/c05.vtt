@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.380
+While you were away, an intern at TechCorp
+shipped a first cut of the attrition
+
+2
+00:00:05.380 --> 00:00:05.780
+model.
+
+3
+00:00:06.163 --> 00:00:10.593
+Its cross-validation score came out about four
+points higher than your baseline, and
+
+4
+00:00:10.593 --> 00:00:13.230
+the chief human resources
+officer wants to see it.
+
+5
+00:00:14.830 --> 00:00:17.622
+The intern used a trick
+called target encoding.
+
+6
+00:00:18.072 --> 00:00:23.494
+Instead of eighty on-off switches, each
+manager gets one number: the share of that
+
+7
+00:00:23.494 --> 00:00:25.081
+manager's team who left.
+
+8
+00:00:25.531 --> 00:00:29.101
+Eighty columns collapse into one,
+which is why it's tempting.
+
+9
+00:00:30.701 --> 00:00:35.778
+But the intern averaged over the full
+dataset, so every row's label is used.
+
+10
+00:00:36.228 --> 00:00:41.342
+A manager has about twenty-five employees, so
+one person's answer moves that number
+
+11
+00:00:41.342 --> 00:00:42.821
+by roughly four percent.
+
+12
+00:00:43.271 --> 00:00:47.731
+Every employee now carries a feature with a
+piece of their own answer folded in.
+
+13
+00:00:48.181 --> 00:00:52.488
+A department has about four hundred
+people, so there the leak is small.
+
+14
+00:00:54.088 --> 00:00:58.662
+Only then did the intern split the data
+and run five-fold cross-validation.
+
+15
+00:00:59.112 --> 00:01:04.237
+But when a fold is held out, its rows still
+wear a number tinted by their own
+
+16
+00:01:04.237 --> 00:01:04.769
+answers.
+
+17
+00:01:05.219 --> 00:01:09.464
+The model reads that tint, and the
+score climbs on borrowed labels.
+
+18
+00:01:11.064 --> 00:01:15.846
+Here are the same five folds, side by side:
+your leak-free baseline, and the
+
+19
+00:01:15.846 --> 00:01:16.664
+intern's run.
+
+20
+00:01:17.114 --> 00:01:22.707
+The leak-free mean is zero point seven six six
+three; the leaky mean is zero point
+
+21
+00:01:22.707 --> 00:01:24.207
+eight zero five seven.
+
+22
+00:01:24.657 --> 00:01:30.895
+Every fold is inflated, by zero point zero
+three nine five on average: that gap is
+
+23
+00:01:30.895 --> 00:01:32.417
+the size of the lie.
+
+24
+00:01:34.017 --> 00:01:39.523
+Now the twist: hand those scores to the paired
+comparison, with its margin of zero
+
+25
+00:01:39.523 --> 00:01:41.537
+point zero one declared first.
+
+26
+00:01:41.987 --> 00:01:47.631
+The interval corrected for fold overlap runs
+from zero point zero two four eight to
+
+27
+00:01:47.631 --> 00:01:51.507
+zero point zero five four two,
+entirely above the margin.
+
+28
+00:01:51.957 --> 00:01:56.377
+So it prints better by a worthwhile amount,
+and would promote the leaky pipeline.
+
+29
+00:01:56.827 --> 00:02:01.423
+The decision rule judges the numbers it is
+given, and a leak hands it fiction.
+
+30
+00:02:03.523 --> 00:02:09.351
+The fix: a step that reads the answers must
+sit inside the pipeline, refit on each
+
+31
+00:02:09.351 --> 00:02:10.844
+fold's training rows.
+
+32
+00:02:11.294 --> 00:02:15.742
+One-hot encoding never reads the answers,
+so it's the safe default here.
+
+33
+00:02:16.192 --> 00:02:21.110
+A leak can hide inside cross-validation, so
+the pipeline has to be honest first.
+
+34
+00:02:21.560 --> 00:02:23.028
+See you in the next video.

@@ -1,0 +1,151 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.223
+HomeValue's chief financial officer,
+MedScreen's review board, and TechCorp's chief
+
+2
+00:00:06.223 --> 00:00:09.747
+human resources officer each
+asked a different question.
+
+3
+00:00:10.197 --> 00:00:15.169
+Every answer came out of the same loop: four
+moves, and one rule that keeps them
+
+4
+00:00:15.169 --> 00:00:15.604
+honest.
+
+5
+00:00:17.204 --> 00:00:22.594
+Start with the rule: cross-validation holds
+out one fold, and that boundary is a
+
+6
+00:00:22.594 --> 00:00:23.335
+glass wall.
+
+7
+00:00:23.785 --> 00:00:29.247
+A scaler, an encoder, a selector, a target
+encoder: each one learns something from
+
+8
+00:00:29.247 --> 00:00:30.712
+the data it is fit on.
+
+9
+00:00:31.162 --> 00:00:36.164
+Fit outside the pipeline, on all the rows,
+it reaches through the wall into the
+
+10
+00:00:36.164 --> 00:00:37.050
+held-out rows.
+
+11
+00:00:37.500 --> 00:00:43.062
+So pull each one inside the pipeline, where it
+is refit on each fold's training rows
+
+12
+00:00:43.062 --> 00:00:43.462
+only.
+
+13
+00:00:44.993 --> 00:00:46.615
+Now, the four moves.
+
+14
+00:00:47.065 --> 00:00:52.941
+Move one: explore the data, then split once,
+eighty twenty, and lock the test set.
+
+15
+00:00:53.391 --> 00:00:58.534
+Move two: build the pipeline, a column
+transformer and then your model, in one
+
+16
+00:00:58.534 --> 00:00:59.062
+capsule.
+
+17
+00:01:00.662 --> 00:01:06.009
+Move three: evaluate honestly, by sending that
+capsule through the five folds you've
+
+18
+00:01:06.009 --> 00:01:07.282
+already seen rotate.
+
+19
+00:01:07.732 --> 00:01:12.072
+Report the five fold scores, their mean,
+and their standard deviation.
+
+20
+00:01:12.522 --> 00:01:17.367
+And no interval around a single model's
+score, because the folds share training
+
+21
+00:01:17.367 --> 00:01:17.767
+rows.
+
+22
+00:01:19.274 --> 00:01:24.538
+Move four: the paired comparison, challenger
+against champion on the same five
+
+23
+00:01:24.538 --> 00:01:27.170
+folds, against a margin declared first.
+
+24
+00:01:27.620 --> 00:01:32.411
+A search's best cell enters here as a
+nominee, and only better by a worthwhile
+
+25
+00:01:32.411 --> 00:01:33.578
+amount promotes it.
+
+26
+00:01:34.028 --> 00:01:38.375
+Both of your search nominees came out
+practically equivalent, so the incumbents
+
+27
+00:01:38.375 --> 00:01:38.775
+stayed.
+
+28
+00:01:40.360 --> 00:01:44.369
+That's the whole loop, and you'll run it
+once for every new model family.
+
+29
+00:01:44.819 --> 00:01:50.176
+But remember the leak that inflated a score by
+zero point zero three nine five: the
+
+30
+00:01:50.176 --> 00:01:52.499
+rule judges the numbers it is given.
+
+31
+00:01:52.949 --> 00:01:55.525
+So the pipeline has to be honest first.
+
+32
+00:01:57.125 --> 00:02:01.432
+If a step learns anything from the data,
+it lives inside the pipeline.
+
+33
+00:02:01.882 --> 00:02:03.350
+See you in the next video.

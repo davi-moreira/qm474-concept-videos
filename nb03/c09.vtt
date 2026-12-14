@@ -1,0 +1,194 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.906
+Sooner or later, HomeValue's CEO, a new
+teammate, or an auditor will ask how this
+
+2
+00:00:06.906 --> 00:00:08.146
+model was judged.
+
+3
+00:00:08.596 --> 00:00:13.996
+The answer belongs on one page: an evaluation
+record, a kind of flight recorder for
+
+4
+00:00:13.996 --> 00:00:14.647
+the model.
+
+5
+00:00:16.247 --> 00:00:19.395
+Most of its fields are filled by
+work you've already done.
+
+6
+00:00:19.845 --> 00:00:25.437
+The metric: mean absolute error in dollars
+is what the CEO hears, and model
+
+7
+00:00:25.437 --> 00:00:27.376
+comparisons use R squared.
+
+8
+00:00:27.826 --> 00:00:32.794
+The split: sixty percent of the block groups
+for fitting, twenty for selection, and
+
+9
+00:00:32.794 --> 00:00:35.428
+twenty locked away for the
+final evaluation.
+
+10
+00:00:35.878 --> 00:00:40.941
+Then the baseline, the floor every model has
+to clear, and the linear regression
+
+11
+00:00:40.941 --> 00:00:41.954
+that cleared it.
+
+12
+00:00:43.554 --> 00:00:48.873
+The next field names the incumbent: the model
+HomeValue runs right now, which every
+
+13
+00:00:48.873 --> 00:00:50.539
+new candidate has to beat.
+
+14
+00:00:50.989 --> 00:00:56.337
+Before any model existed, that was the
+constant baseline; from here on, it's this
+
+15
+00:00:56.337 --> 00:00:57.526
+linear regression.
+
+16
+00:00:59.126 --> 00:01:03.477
+One field works differently from all
+the others: the decision margin.
+
+17
+00:01:03.927 --> 00:01:08.441
+It's the smallest improvement in R squared
+that would justify replacing the
+
+18
+00:01:08.441 --> 00:01:09.043
+incumbent.
+
+19
+00:01:09.493 --> 00:01:15.309
+You declare three: a base margin of zero point
+zero one that decides, plus a smaller
+
+20
+00:01:15.309 --> 00:01:16.486
+and a larger one.
+
+21
+00:01:16.936 --> 00:01:19.982
+And you write them down before
+any comparison is scored.
+
+22
+00:01:21.582 --> 00:01:25.242
+You might be wondering why the margin
+has to be written so early.
+
+23
+00:01:25.692 --> 00:01:30.621
+Because it's a business decision, not a
+statistic: it's the gain that would make the
+
+24
+00:01:30.621 --> 00:01:32.382
+CFO pay the cost of switching.
+
+25
+00:01:32.832 --> 00:01:37.886
+Switching means re-validating the model,
+retraining staff, and explaining the change
+
+26
+00:01:37.886 --> 00:01:38.548
+to clients.
+
+27
+00:01:38.998 --> 00:01:43.439
+Wait until the scores are in, and the margin
+quietly bends toward the model you
+
+28
+00:01:43.439 --> 00:01:44.170
+already like.
+
+29
+00:01:44.620 --> 00:01:49.648
+So set it first, the way a hiring manager sets
+the bar before reading the résumés.
+
+30
+00:01:51.248 --> 00:01:55.253
+Don't confuse the margin with the
+fifty-thousand-dollar error tolerance.
+
+31
+00:01:55.703 --> 00:01:59.345
+The tolerance says whether a model is
+good enough to use at all.
+
+32
+00:01:59.795 --> 00:02:04.663
+The margin says whether a new model is enough
+better than the current one to replace
+
+33
+00:02:04.663 --> 00:02:05.063
+it.
+
+34
+00:02:06.437 --> 00:02:11.753
+The record also names its risks: values capped
+at five hundred thousand dollars, and
+
+35
+00:02:11.753 --> 00:02:14.347
+larger errors for expensive block groups.
+
+36
+00:02:14.797 --> 00:02:20.080
+The target is a census median, not a sale
+price, and the linear model can predict
+
+37
+00:02:20.080 --> 00:02:21.124
+negative values.
+
+38
+00:02:21.574 --> 00:02:27.318
+Last comes the status: provisional, one
+validation split, with the test set still
+
+39
+00:02:27.318 --> 00:02:27.814
+locked.
+
+40
+00:02:29.414 --> 00:02:34.998
+A good evaluation record shows anyone what you
+measured, how, and why, with the bar
+
+41
+00:02:34.998 --> 00:02:37.016
+set before the scores came in.
+
+42
+00:02:37.466 --> 00:02:38.934
+See you in the next video.

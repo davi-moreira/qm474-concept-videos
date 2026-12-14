@@ -4,7 +4,7 @@
 <link rel="stylesheet" href="../player.css"></head>
 <body>
 <main>
-  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 8 of 8</p>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 8 of 9</p>
   <h1>The test-set lockbox: why a peek spoils the number</h1>
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
@@ -16,7 +16,7 @@
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
   </div>
-  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c09.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>Sooner or later, a client asks HomeValue&#x27;s CEO: how accurate is your pricing tool?</p><p>The honest answer waits in a sealed envelope: four thousand one hundred twenty-eight</p><p>block groups the model has never touched.</p><p>Your everyday questions go to the validation rows instead.</p><p>Is the model better than the baseline, and which version should you keep?</p><p>The envelope holds a different, final question.</p><p>How well does the one model you already chose perform on data that played no part in</p><p>choosing it?</p><p>Then comes the temptation: let me just check the test score, real quick.</p><p>The envelope opens a crack, and a number slips out.</p><p>It&#x27;s lower than you hoped, so you adjust the model and peek again.</p><p>Each round, you keep the change that happened to score better on these particular</p><p>rows.</p><p>Without meaning to, you&#x27;re fitting the model to the test data.</p><p>The test set has quietly become a second validation set.</p><p>And the score you report drifts upward, away from what clients will really see: it&#x27;s</p><p>optimistically biased.</p><p>So learn the three warning signs of peeking.</p><p>A quick check of the test score; an adjustment because that score came out lower;</p><p>many experiments, each one checked against test.</p><p>You might be wondering how you&#x27;ll ever know whether the model really works.</p><p>You will look, exactly once, so rewind and do it properly.</p><p>The envelope stays shut while validation helps you choose one model, and then you</p><p>freeze it.</p><p>Only then do you break the seal, at the very end.</p><p>Whatever number comes out goes to the CEO, good or bad.</p><p>Peek and adjust, and the test score stops being an honest estimate; open it once,</p><p>and it means something.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
   Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>

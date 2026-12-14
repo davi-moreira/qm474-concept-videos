@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transform, then expand: fix the inputs · Notebook 05</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 05 · concept video 7 of 8</p>
+  <h1>Transform, then expand: fix the inputs</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO asked whether the bigger model can be worth more than the simple one</p><p>she already runs.</p><p>So far, the penalties treated a symptom: coefficients that grew too large.</p><p>The cause sits one step earlier, in the inputs themselves.</p><p>Take average occupancy: people per household in a block group.</p><p>In the training rows, the median is two point eight, and the maximum is five hundred</p><p>two point five.</p><p>Two validation block groups sit even further out, near six hundred and twelve</p><p>hundred forty-three.</p><p>You&#x27;ve seen the result: squared, one of them gets a prediction near nine hundred</p><p>sixty, for a true value of one point three seven five.</p><p>A logarithm pulls a long tail in, because it turns multiplication into addition.</p><p>Going from two to four people per household becomes the same step as fifty to one</p><p>hundred.</p><p>And ten times the occupancy is only about two point three units away.</p><p>So take the logarithm of the four long-tailed columns first, then expand, scale, and</p><p>fit plain least squares: no penalty at all.</p><p>Validation R squared rises to zero point seven two four seven, above the simple</p><p>model&#x27;s zero point six one six nine.</p><p>The mean absolute error, the typical miss, falls from zero point five two five seven</p><p>to zero point four two three five.</p><p>And training R squared sits right beside validation, so this model isn&#x27;t memorizing</p><p>its training rows.</p><p>You might be wondering whether a Ridge penalty on top would help even more.</p><p>It doesn&#x27;t: validation R squared steps down, to zero point seven two, then zero</p><p>point seven one five, then zero point seven zero four.</p><p>Once the inputs are tamed, the penalty has nothing left to rescue.</p><p>Now the honest part: the two extreme block groups are still mispredicted.</p><p>They now get about four point seven five and ten point eight six, while both true</p><p>values are below one point four.</p><p>The largest error fell from nine hundred fifty-eight point three to about ten point</p><p>two: no longer hundreds of times the price of a house.</p><p>But the transform contains the damage; it doesn&#x27;t make an out-of-range input safe,</p><p>so you still flag such inputs for an appraiser.</p><p>One judgment call remains: why take logs, when you could cap each column at a chosen</p><p>value?</p><p>A cap is easy to explain, but someone has to pick the cut-off, and everything beyond</p><p>it gets the same made-up input.</p><p>The log keeps every row and its order, and needs no cut-off.</p><p>So HomeValue&#x27;s call is the log: it removes a decision you&#x27;d otherwise have to defend</p><p>to the CFO.</p><p>A cut-off the business can justify, such as a legal occupancy limit, that scores as</p><p>well could change that call.</p><p>So before you reach for a penalty, look at the inputs: fixing the cause can beat</p><p>treating the symptom.</p><p>And remember, this lead comes from one validation split, so for now this model is a</p><p>nominee.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

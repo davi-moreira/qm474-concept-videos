@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.369
+HomeValue wants to know how much accuracy
+it leaves on the table by accepting
+
+2
+00:00:05.369 --> 00:00:07.469
+gradient boosting's default settings.
+
+3
+00:00:07.919 --> 00:00:12.806
+Two of those settings, the number of trees and
+the learning rate, turn out to be one
+
+4
+00:00:12.806 --> 00:00:13.213
+budget.
+
+5
+00:00:14.813 --> 00:00:19.583
+Picture the boosted model as a climber on a
+wall, where the top edge is the pattern
+
+6
+00:00:19.583 --> 00:00:20.273
+in the data.
+
+7
+00:00:20.723 --> 00:00:25.653
+Each tree is one step, and the learning rate
+is the height of that step: the share
+
+8
+00:00:25.653 --> 00:00:27.938
+of each tree's correction that's kept.
+
+9
+00:00:28.388 --> 00:00:33.361
+A hundred steps at a learning rate of zero
+point zero one add up to only about one
+
+10
+00:00:33.361 --> 00:00:35.301
+full tree's worth of correction.
+
+11
+00:00:35.751 --> 00:00:41.392
+The climber is still far below the top: R
+squared is only zero point five zero five.
+
+12
+00:00:42.992 --> 00:00:48.724
+Keep the hundred steps and make each one
+taller: zero point zero five, zero point
+
+13
+00:00:48.724 --> 00:00:51.343
+one, zero point two, zero point five.
+
+14
+00:00:51.793 --> 00:00:58.104
+Each climb ends higher: zero point seven five
+five, zero point seven nine zero, zero
+
+15
+00:00:58.104 --> 00:01:01.785
+point eight zero nine, zero
+point eight one four.
+
+16
+00:01:02.235 --> 00:01:06.893
+This is the curve the notebook draws: about
+thirty-one points of R squared between
+
+17
+00:01:06.893 --> 00:01:08.938
+the slowest and the fastest setting.
+
+18
+00:01:09.388 --> 00:01:14.344
+The thin bars show the spread across the
+five folds, not a confidence interval.
+
+19
+00:01:15.944 --> 00:01:20.024
+For the Health Department's review
+board, the same knob barely matters.
+
+20
+00:01:20.474 --> 00:01:25.796
+Its scores stay between zero point nine seven
+six and zero point nine nine zero,
+
+21
+00:01:25.796 --> 00:01:28.390
+nearly flat from zero point one upward.
+
+22
+00:01:28.840 --> 00:01:33.787
+That wall was almost climbed already, so
+there's little left for any step size to
+
+23
+00:01:33.787 --> 00:01:34.187
+gain.
+
+24
+00:01:35.692 --> 00:01:39.884
+Back to HomeValue: steps times
+step height is one budget.
+
+25
+00:01:40.334 --> 00:01:46.034
+Fifty steps of zero point two, a hundred of
+zero point one, two hundred of zero
+
+26
+00:01:46.034 --> 00:01:48.487
+point zero five: the same product.
+
+27
+00:01:48.937 --> 00:01:54.312
+All three climbers finish on almost the same
+ledge, an R squared of about zero point
+
+28
+00:01:54.312 --> 00:01:55.016
+seven nine.
+
+29
+00:01:55.466 --> 00:02:00.654
+That's the general rule: a smaller learning
+rate needs more trees to reach the same
+
+30
+00:02:00.654 --> 00:02:01.217
+accuracy.
+
+31
+00:02:02.817 --> 00:02:07.123
+Inside the notebook's tuning grid,
+spending more budget raises the score.
+
+32
+00:02:07.573 --> 00:02:12.537
+At the grid's largest budget, two hundred
+steps of zero point two, it reaches zero
+
+33
+00:02:12.537 --> 00:02:13.748
+point eight two two.
+
+34
+00:02:14.198 --> 00:02:17.092
+You might be wondering whether
+big steps overshoot.
+
+35
+00:02:17.542 --> 00:02:23.109
+They can, because one loud tree can swing the
+prediction by a lot; but at a hundred
+
+36
+00:02:23.109 --> 00:02:26.128
+trees, on this data, they
+haven't started to.
+
+37
+00:02:27.728 --> 00:02:33.083
+So the learning rate and the number of trees
+come as a pair: never tune one without
+
+38
+00:02:33.083 --> 00:02:33.728
+the other.
+
+39
+00:02:34.178 --> 00:02:35.646
+See you in the next video.

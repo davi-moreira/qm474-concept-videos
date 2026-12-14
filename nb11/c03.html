@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedScreen&#x27;s three-question tree, read aloud · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 3 of 4</p>
+  <h1>MedScreen&#x27;s three-question tree, read aloud</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
+      <source src="c03.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The MedScreen review board has one condition for a decision tree: the flowchart must</p><p>fit on one page.</p><p>So every path may ask at most three questions.</p><p>Here is that tree, fit on four hundred fifty-five training biopsies: coral for</p><p>malignant, teal for benign.</p><p>The other one hundred fourteen patients are the test set, locked until the one time</p><p>it is opened later in the course.</p><p>The first question: is the worst radius, the radius of the largest cell nuclei, at</p><p>most about sixteen point eight?</p><p>Three hundred three say yes and go left; one hundred fifty-two say no and go right.</p><p>Follow the right-hand side.</p><p>Is the worst concavity at most about zero point two two? One hundred forty-two say</p><p>no.</p><p>Is the texture error at most about zero point four five? One hundred thirty-nine say</p><p>no, and every one of them is malignant.</p><p>Now read that path aloud.</p><p>If worst radius is above sixteen point eight, worst concavity above zero point two</p><p>two, and texture error above zero point four five, then malignant.</p><p>That&#x27;s the decision logic the oncologists asked to see.</p><p>The left side works the same way: its largest leaf holds two hundred sixty-five</p><p>biopsies, two hundred sixty-two of them benign.</p><p>That makes eight leaves, and no path asks more than three questions.</p><p>So how well does it do?</p><p>On its own training rows, only a few biopsies sit in a leaf of the other colour: an</p><p>accuracy of zero point nine seven eight.</p><p>Across five-fold cross-validation, on rows each fit did not see, the average is zero</p><p>point nine three.</p><p>The fold standard deviation is zero point zero two four.</p><p>That gap, about zero point zero four eight, says the tree memorizes a little, even</p><p>at three questions.</p><p>These numbers describe one tree; they are not yet a comparison with anything.</p><p>What the tree offers first is that a pathologist can check every question against</p><p>the clinical literature.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

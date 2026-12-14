@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five models, one split: the leader is a nominee · Notebook 05</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 05 · concept video 8 of 8</p>
+  <h1>Five models, one split: the leader is a nominee</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO had a second question about the bigger model: is it worth more than</p><p>the simple model she already runs?</p><p>To answer her, put all five models side by side, each scored on the same validation</p><p>rows.</p><p>The simple model, with its eight features, sets the bar to clear: a validation R</p><p>squared of zero point six one seven.</p><p>The polynomial model, forty-four features and no penalty, drops through the floor,</p><p>to about minus one hundred eighty-five.</p><p>Ridge, which shrinks every coefficient, climbs back to zero point four nine seven.</p><p>Lasso, which keeps only three of the forty-four, reaches zero point five one eight.</p><p>The penalty turned an unusable model into a candidate, but both stop short of the</p><p>bar.</p><p>You might be wondering whether Lasso is the better penalty, since it leads Ridge by</p><p>about zero point zero two.</p><p>Not on this evidence: each was picked as the best of its own sweep on this same</p><p>split, so both scores are optimistic.</p><p>A gap that small, between two optimistic numbers from one split, can&#x27;t settle which</p><p>is better.</p><p>And it isn&#x27;t the CFO&#x27;s question: both trail her simple model by about zero point one</p><p>or more.</p><p>Now the fifth model: take logs of the four heavy-tailed inputs first, then expand,</p><p>with no penalty at all.</p><p>It clears the bar, at zero point seven two five, about zero point one one ahead of</p><p>the simple model.</p><p>Its typical miss is also about ten thousand dollars smaller.</p><p>Fixing the inputs did what no alpha could.</p><p>So does the leader get the trophy? Not yet.</p><p>Its lead comes from one validation split.</p><p>And the log transform was tried after looking at the errors on those same validation</p><p>rows, so this score is a little optimistic too.</p><p>So zero point seven two five is a nominee&#x27;s score, not a verdict, and a lead like</p><p>this deserves a fairer test than one split.</p><p>Here&#x27;s the same picture as the notebook draws it: validation R squared, clipped at</p><p>minus two, with the polynomial bar marked off the chart.</p><p>Ridge and Lasso climb back to about zero point five, and the transformed model&#x27;s bar</p><p>is the tallest.</p><p>Regularization is a safety net, not a feature-engineering substitute, and a leader</p><p>on one split is a nominee.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

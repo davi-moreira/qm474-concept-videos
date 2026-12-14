@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The out-of-bag score: a free held-out estimate · Notebook 12</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 12 · concept video 4 of 5</p>
+  <h1>The out-of-bag score: a free held-out estimate</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The review board at MedScreen wants to know how the forest scores on patients it</p><p>hasn&#x27;t seen.</p><p>A random forest can answer with rows it already has.</p><p>Each tree&#x27;s bootstrap sample leaves out about thirty-seven percent of the training</p><p>rows.</p><p>Those rows are out-of-bag for that tree: it has never seen them.</p><p>So walk one training row past every tree.</p><p>Each tree that drew it steps aside, and only the trees that never saw it predict it.</p><p>Do that for every row while the forest is fitted, and you get a held-out score on</p><p>the entire training set.</p><p>It costs zero extra fits: that&#x27;s the out-of-bag score.</p><p>Here&#x27;s HomeValue&#x27;s forest as trees are added, from twenty-five to three hundred.</p><p>The out-of-bag score climbs from about zero point seven nine to zero point eight</p><p>one, with the five-fold mean right beside it.</p><p>The bars show spread across folds, not a confidence interval, and from fifty trees</p><p>on, the lines agree within about half of it.</p><p>You might be wondering why the lines swap places.</p><p>At twenty-five trees, only the few trees that left a row out predict it, so</p><p>out-of-bag trails.</p><p>From fifty on it sits slightly above: its trees draw from all sixteen thousand five</p><p>hundred twelve rows, each fold&#x27;s model from four-fifths.</p><p>For MedScreen, scored by accuracy, the two numbers never differ by more than zero</p><p>point zero zero four.</p><p>That&#x27;s a reassuring sanity check rather than a proof, and it can&#x27;t rule out hidden</p><p>group or time structure.</p><p>So why not use it for everything?</p><p>It&#x27;s one number per forest, and the paired comparison is decided by per-fold gains.</p><p>Those exist only when both models ran the same five folds.</p><p>Use out-of-bag as your fast working estimate while you explore, and spend the five</p><p>folds when you compare models.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

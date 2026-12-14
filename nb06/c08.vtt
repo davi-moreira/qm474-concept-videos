@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.473
+When MedScreen goes before the Health
+Department board, nobody there will ask for
+
+2
+00:00:05.473 --> 00:00:06.191
+its accuracy.
+
+3
+00:00:06.641 --> 00:00:10.156
+They'll ask one thing: how many
+cancers did we miss?
+
+4
+00:00:10.606 --> 00:00:14.733
+One small table answers that
+directly: the confusion matrix.
+
+5
+00:00:16.333 --> 00:00:21.198
+Take the one hundred fourteen validation
+patients, scored at the default threshold
+
+6
+00:00:21.198 --> 00:00:22.325
+of zero point five.
+
+7
+00:00:22.775 --> 00:00:27.887
+A first door sorts them by what the tumor
+really is: forty-three malignant on the
+
+8
+00:00:27.887 --> 00:00:30.538
+top row, seventy-one benign on the bottom.
+
+9
+00:00:30.988 --> 00:00:36.400
+A second door sorts them by what MedScreen
+said: malignant on the left, benign on
+
+10
+00:00:36.400 --> 00:00:37.068
+the right.
+
+11
+00:00:37.518 --> 00:00:40.842
+So rows are the truth, and
+columns are the prediction.
+
+12
+00:00:42.442 --> 00:00:44.440
+Four rooms, four counts.
+
+13
+00:00:44.890 --> 00:00:49.610
+Forty-one malignant tumors were flagged for
+review, and sixty-eight benign tumors
+
+14
+00:00:49.610 --> 00:00:51.474
+were cleared: the correct calls.
+
+15
+00:00:51.924 --> 00:00:56.204
+Two malignant tumors were cleared as
+benign: two missed cancers.
+
+16
+00:00:56.654 --> 00:01:00.416
+And three benign tumors were flagged
+for a review they didn't need.
+
+17
+00:01:00.866 --> 00:01:05.084
+They're the same two and three the
+threshold table showed at zero point five.
+
+18
+00:01:06.684 --> 00:01:10.290
+Now hang the official names on the
+rooms, and watch where they land.
+
+19
+00:01:10.740 --> 00:01:16.674
+In this data, benign is coded as one, so
+benign is the positive class: positive
+
+20
+00:01:16.674 --> 00:01:18.777
+means MedScreen said benign.
+
+21
+00:01:19.227 --> 00:01:22.625
+So the two cancers that were
+cleared are the false positives.
+
+22
+00:01:23.075 --> 00:01:26.562
+The three unnecessary reviews
+are the false negatives.
+
+23
+00:01:27.012 --> 00:01:32.208
+The forty-one cancers caught are true
+negatives, and the sixty-eight cleared benign
+
+24
+00:01:32.208 --> 00:01:33.836
+tumors are true positives.
+
+25
+00:01:35.436 --> 00:01:40.046
+You might be wondering: wouldn't this be
+simpler if malignant were the positive
+
+26
+00:01:40.046 --> 00:01:40.446
+class?
+
+27
+00:01:40.846 --> 00:01:46.392
+Yes, and in a real clinical report it usually
+is: there, a missed cancer would be
+
+28
+00:01:46.392 --> 00:01:48.035
+called a false negative.
+
+29
+00:01:48.485 --> 00:01:51.672
+Same rooms, same patients, opposite names.
+
+30
+00:01:52.122 --> 00:01:56.952
+This course keeps scikit-learn's coding,
+benign as one, so every printed number
+
+31
+00:01:56.952 --> 00:01:58.848
+matches the library's defaults.
+
+32
+00:02:00.448 --> 00:02:04.629
+So tell the chief medical officer there were
+two false positives, and it means
+
+33
+00:02:04.629 --> 00:02:05.433
+nothing to her.
+
+34
+00:02:05.883 --> 00:02:10.742
+Tell her two malignant tumors were cleared
+as benign, and it means exactly one
+
+35
+00:02:10.742 --> 00:02:11.142
+thing.
+
+36
+00:02:13.316 --> 00:02:18.559
+Whatever coding you use, say it before you
+quote a number, and name each error by
+
+37
+00:02:18.559 --> 00:02:20.436
+what happened to the patient.
+
+38
+00:02:20.886 --> 00:02:22.354
+See you in the next video.

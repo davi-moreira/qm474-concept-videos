@@ -1,0 +1,195 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.598
+Gradient boosting has four settings worth
+tuning, and the notebook now tunes them
+
+2
+00:00:05.598 --> 00:00:06.109
+together.
+
+3
+00:00:06.559 --> 00:00:11.272
+The Health Department's review board and
+HomeValue's chief financial officer each
+
+4
+00:00:11.272 --> 00:00:15.519
+want to know whether tuning changes the
+boosted model they carry forward.
+
+5
+00:00:17.119 --> 00:00:22.024
+Picture a switchboard with one lamp for every
+combination: three tree counts, three
+
+6
+00:00:22.024 --> 00:00:25.215
+learning rates, three feature
+settings and two depths.
+
+7
+00:00:25.665 --> 00:00:30.473
+That's fifty-four lamps for the review
+board, and each lamp is a full five-fold
+
+8
+00:00:30.473 --> 00:00:31.751
+cross-validation run.
+
+9
+00:00:32.201 --> 00:00:37.480
+For HomeValue's sixteen and a half thousand
+rows, the slow unlimited-depth half is
+
+10
+00:00:37.480 --> 00:00:40.248
+left dark, which leaves
+twenty-seven lamps.
+
+11
+00:00:40.698 --> 00:00:45.063
+The search shrinks to fit the time
+you have; the folds never do.
+
+12
+00:00:46.663 --> 00:00:50.241
+Now look for one lamp with a tag on
+it: the factory setting.
+
+13
+00:00:50.691 --> 00:00:56.223
+A hundred trees, a learning rate of zero
+point one, all features, depth three:
+
+14
+00:00:56.223 --> 00:01:00.052
+scikit-learn's default is one of
+the grid's own cells.
+
+15
+00:01:00.502 --> 00:01:05.673
+It already holds gradient boosting's place,
+so whatever the grid nominates has to
+
+16
+00:01:05.673 --> 00:01:06.822
+get past it first.
+
+17
+00:01:08.422 --> 00:01:13.219
+For the review board, the lamp with the
+largest mean scores zero point nine nine
+
+18
+00:01:13.219 --> 00:01:13.819
+three one.
+
+19
+00:01:14.269 --> 00:01:19.124
+As you've seen before, the best of fifty-four
+on the same folds is flattered, so
+
+20
+00:01:19.124 --> 00:01:20.338
+it's only a nominee.
+
+21
+00:01:20.788 --> 00:01:24.884
+Against the default, its gain is
+positive on all five folds.
+
+22
+00:01:25.334 --> 00:01:30.782
+But the interval around the mean gain runs
+from minus zero point zero zero four to
+
+23
+00:01:30.782 --> 00:01:32.709
+plus zero point zero one six.
+
+24
+00:01:33.159 --> 00:01:38.586
+That's unresolved at the base margin, and no
+margin in the band promotes it, so the
+
+25
+00:01:38.586 --> 00:01:39.959
+default goes forward.
+
+26
+00:01:41.559 --> 00:01:46.536
+For HomeValue, the nominee is the default
+with only two knobs raised: two hundred
+
+27
+00:01:46.536 --> 00:01:49.239
+trees and a learning rate
+of zero point two.
+
+28
+00:01:49.689 --> 00:01:54.591
+It scores zero point eight two one
+seven, optimistic again: the best of
+
+29
+00:01:54.591 --> 00:01:55.489
+twenty-seven.
+
+30
+00:01:55.939 --> 00:02:01.551
+This time the interval around the mean gain
+runs from plus zero point zero one seven
+
+31
+00:02:01.551 --> 00:02:03.890
+to plus zero point zero four seven.
+
+32
+00:02:04.340 --> 00:02:09.921
+All of it lies beyond her base margin of zero
+point zero one: better by a worthwhile
+
+33
+00:02:09.921 --> 00:02:10.386
+amount.
+
+34
+00:02:10.836 --> 00:02:16.080
+The tuned model goes forward, though at her
+large margin of zero point zero two the
+
+35
+00:02:16.080 --> 00:02:17.912
+same bar would be unresolved.
+
+36
+00:02:19.512 --> 00:02:21.835
+Passing the first gate isn't a crown.
+
+37
+00:02:22.285 --> 00:02:27.852
+It earns the tuned model one thing: the right
+to face the random forest, HomeValue's
+
+38
+00:02:27.852 --> 00:02:28.912
+actual champion.
+
+39
+00:02:29.362 --> 00:02:31.842
+That second gate is still closed.
+
+40
+00:02:33.442 --> 00:02:38.654
+A grid only nominates; its own default cell
+is the first model the nominee has to
+
+41
+00:02:38.654 --> 00:02:39.054
+beat.
+
+42
+00:02:39.426 --> 00:02:40.894
+See you in the next video.

@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.680
+The review board at MedScreen wants to know
+how the forest scores on patients it
+
+2
+00:00:05.680 --> 00:00:06.382
+hasn't seen.
+
+3
+00:00:06.832 --> 00:00:10.282
+A random forest can answer with
+rows it already has.
+
+4
+00:00:11.882 --> 00:00:16.470
+Each tree's bootstrap sample leaves out about
+thirty-seven percent of the training
+
+5
+00:00:16.470 --> 00:00:16.870
+rows.
+
+6
+00:00:17.200 --> 00:00:21.076
+Those rows are out-of-bag for that
+tree: it has never seen them.
+
+7
+00:00:21.526 --> 00:00:24.458
+So walk one training row past every tree.
+
+8
+00:00:24.908 --> 00:00:30.166
+Each tree that drew it steps aside, and only
+the trees that never saw it predict it.
+
+9
+00:00:32.266 --> 00:00:37.141
+Do that for every row while the forest is
+fitted, and you get a held-out score on
+
+10
+00:00:37.141 --> 00:00:38.586
+the entire training set.
+
+11
+00:00:39.036 --> 00:00:42.942
+It costs zero extra fits: that's
+the out-of-bag score.
+
+12
+00:00:44.542 --> 00:00:49.306
+Here's HomeValue's forest as trees are added,
+from twenty-five to three hundred.
+
+13
+00:00:49.756 --> 00:00:54.348
+The out-of-bag score climbs from about zero
+point seven nine to zero point eight
+
+14
+00:00:54.348 --> 00:00:56.931
+one, with the five-fold
+mean right beside it.
+
+15
+00:00:57.381 --> 00:01:02.231
+The bars show spread across folds, not a
+confidence interval, and from fifty trees
+
+16
+00:01:02.231 --> 00:01:04.833
+on, the lines agree within
+about half of it.
+
+17
+00:01:06.433 --> 00:01:09.370
+You might be wondering why
+the lines swap places.
+
+18
+00:01:09.820 --> 00:01:14.675
+At twenty-five trees, only the few trees
+that left a row out predict it, so
+
+19
+00:01:14.675 --> 00:01:15.840
+out-of-bag trails.
+
+20
+00:01:16.290 --> 00:01:21.652
+From fifty on it sits slightly above: its
+trees draw from all sixteen thousand five
+
+21
+00:01:21.652 --> 00:01:25.270
+hundred twelve rows, each fold's
+model from four-fifths.
+
+22
+00:01:26.870 --> 00:01:32.162
+For MedScreen, scored by accuracy, the two
+numbers never differ by more than zero
+
+23
+00:01:32.162 --> 00:01:33.534
+point zero zero four.
+
+24
+00:01:33.984 --> 00:01:38.997
+That's a reassuring sanity check rather than a
+proof, and it can't rule out hidden
+
+25
+00:01:38.997 --> 00:01:40.464
+group or time structure.
+
+26
+00:01:42.064 --> 00:01:44.133
+So why not use it for everything?
+
+27
+00:01:44.583 --> 00:01:49.742
+It's one number per forest, and the paired
+comparison is decided by per-fold gains.
+
+28
+00:01:50.192 --> 00:01:54.095
+Those exist only when both models
+ran the same five folds.
+
+29
+00:01:55.695 --> 00:02:00.466
+Use out-of-bag as your fast working estimate
+while you explore, and spend the five
+
+30
+00:02:00.466 --> 00:02:02.212
+folds when you compare models.
+
+31
+00:02:02.662 --> 00:02:04.131
+See you in the next video.

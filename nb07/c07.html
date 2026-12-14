@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choosing the threshold by cost: prices declared first · Notebook 07</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 07 · concept video 7 of 8</p>
+  <h1>Choosing the threshold by cost: prices declared first</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb07_classification_metrics_thresholding_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The State Health Department&#x27;s chief medical officer asks how many malignant cases</p><p>MedScreen missed.</p><p>At the default cut of zero point five, a missed cancer and an unnecessary biopsy</p><p>count as the same mistake, and they are nothing alike.</p><p>You&#x27;ve already seen the two errors get prices before the gate moves.</p><p>Here, a missed cancer is priced at fifty thousand dollars, and an unnecessary biopsy</p><p>at one thousand.</p><p>Both prices are declared first, before a single cut is tried.</p><p>Start with the default cut, which is a mathematical convention, not a clinical</p><p>policy.</p><p>On the validation set, it clears two malignant patients as benign and sends three</p><p>benign patients to a biopsy.</p><p>Priced, that&#x27;s two heavy weights and three light ones: one bill instead of two</p><p>counts.</p><p>Now try fifty cuts instead of one.</p><p>The patients in this picture are illustrative, not the real ones, so the answer</p><p>stays yours to find.</p><p>Raise the cut and fewer cancers slip through, while more benign patients go to</p><p>biopsy.</p><p>At each cut, stack the two costs into one bill and mark its height.</p><p>Fifty marks trace a cost curve: a steep cliff where cancers get through, and a slow</p><p>climb where biopsies pile up.</p><p>The rule is to pick the cut with the lowest declared cost.</p><p>That&#x27;s not the cut with the best accuracy, and it&#x27;s not zero missed cancers at any</p><p>price.</p><p>You might be wondering who sets those prices.</p><p>The board does, before it sees any threshold table; here, a course decision stands</p><p>in for the board&#x27;s.</p><p>Prices come first so they can&#x27;t be bent to fit a favourite cut.</p><p>This curve is only a sketch: in the exercise, you&#x27;ll build the real one and find its</p><p>low point yourself.</p><p>A threshold is a decision about costs: declare what each error costs, then pick the</p><p>cut with the smallest bill.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

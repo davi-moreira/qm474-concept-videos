@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The precision-recall curve: only as strict as the class it is drawn for · Notebook 07</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 07 · concept video 5 of 8</p>
+  <h1>The precision-recall curve: only as strict as the class it is drawn for</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb07_classification_metrics_thresholding_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The State Health Department&#x27;s chief medical officer asks: if we push MedScreen to</p><p>catch more and more patients, how quickly do its verdicts fall apart?</p><p>The precision-recall curve answers that for one class at a time.</p><p>Here are the one hundred fourteen validation patients in four rooms, cut at the</p><p>default threshold.</p><p>In scikit-learn&#x27;s coding, positive means benign, so precision asks: of the patients</p><p>cleared as benign, how many truly are?</p><p>And recall asks: of the truly benign patients, how many did we clear?</p><p>Neither question looks into the fourth room, the cancers correctly caught: this</p><p>curve never sees it.</p><p>Now slide the cut from one down to zero and plot precision against recall at every</p><p>step.</p><p>MedScreen&#x27;s curve hugs the top-right corner: precision stays high even as recall is</p><p>pushed toward one.</p><p>Its average precision, one number for the whole curve, is zero point nine nine</p><p>eight.</p><p>But read that against the water line, the share of the positive class: what random</p><p>guessing would score.</p><p>Benign patients are the majority, so the water already stands at zero point six two</p><p>three.</p><p>This is the easy test: a precision-recall curve is only as strict as the class it&#x27;s</p><p>drawn for.</p><p>So flip it: positive now means malignant, the class a screening program acts on.</p><p>The score becomes one minus the probability of benign, and the questions change.</p><p>Of the patients flagged, how many truly have cancer, and of the cancers, how many</p><p>did we flag?</p><p>The room this curve ignores is now the biggest: the sixty-eight benign patients</p><p>correctly cleared.</p><p>The water drops to zero point three seven seven, the share of the forty-three</p><p>malignant patients.</p><p>Redraw the curve, and its average precision is zero point nine nine six: still</p><p>excellent.</p><p>On this sample both views agree: MedScreen ranks patients extremely well, whichever</p><p>class is positive.</p><p>Still, always check which class the curve is about: where cancer is rare, as in this</p><p>illustration, the water drains almost to the floor and the malignant curve sags</p><p>first.</p><p>The ROC curve, meanwhile, can still look reassuring.</p><p>Back to the real patients: at the default threshold, MedScreen flags forty-four,</p><p>forty-one of them malignant, and two cancers are not flagged.</p><p>Patients aren&#x27;t treated by a curve; they&#x27;re treated by one cut.</p><p>An excellent curve says a good cut exists, not where it is or what it costs.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

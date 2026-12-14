@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The threshold is a policy with a price · Notebook 06</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 06 · concept video 7 of 8</p>
+  <h1>The threshold is a policy with a price</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb06_logistic_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The chief medical officer&#x27;s worry is the cancer that gets sent home, and one number</p><p>inside MedScreen decides how often that happens.</p><p>That number is the threshold.</p><p>Line up the one hundred fourteen validation patients along a rail, each standing at</p><p>the model&#x27;s probability that the tumor is benign.</p><p>Benign patients stand above the rail, malignant patients below it.</p><p>The threshold is a gate: everyone at it or to its right is cleared as benign,</p><p>everyone to its left goes on for review.</p><p>The default gate sits at zero point five: a mathematical convenience, not a clinical</p><p>decision.</p><p>At zero point five, two malignant tumors are on the cleared side: two missed</p><p>cancers.</p><p>Three benign patients are held back: three unnecessary reviews.</p><p>Lower the gate to zero point three, and it clears more patients: three cancers slip</p><p>through, with one unnecessary review.</p><p>Raise it to zero point seven, and among these patients no cancer is missed, while</p><p>six benign patients go to review.</p><p>At zero point nine, still none is missed, but the unnecessary reviews climb to</p><p>fourteen.</p><p>Now watch accuracy: highest at zero point three, zero point nine six five, and down</p><p>to zero point eight seven seven at zero point nine.</p><p>So the most accurate of the four gates is the one that misses the most cancers.</p><p>Accuracy counts a missed cancer and an unnecessary review as the same mistake: the</p><p>wrong lens here.</p><p>You might be wondering: why not just pick zero point seven, since it missed none?</p><p>Because that zero comes from these one hundred fourteen patients, forty-three of</p><p>them malignant.</p><p>Zero versus one missed cancer is a single patient: an observation about this sample,</p><p>not a guarantee for the next patients.</p><p>So before you look at which gate wins, write down what each error costs.</p><p>Here, a missed cancer is priced at fifty thousand dollars, and an unnecessary review</p><p>at one thousand.</p><p>Written first, those prices can&#x27;t be bent to fit a favourite.</p><p>On that scale, one missed cancer weighs as much as fifty unnecessary reviews.</p><p>Each gate then gets one number, every count times its price, added up, and that sum</p><p>is yours to work out.</p><p>The threshold isn&#x27;t something the model hands you: it&#x27;s a policy, set by clinicians</p><p>and the board, and it comes with a price.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

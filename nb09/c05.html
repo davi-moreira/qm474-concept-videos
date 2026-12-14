@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Target encoding on all rows: a leak that fools the decision rule · Notebook 09</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 09 · concept video 5 of 9</p>
+  <h1>Target encoding on all rows: a leak that fools the decision rule</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>While you were away, an intern at TechCorp shipped a first cut of the attrition</p><p>model.</p><p>Its cross-validation score came out about four points higher than your baseline, and</p><p>the chief human resources officer wants to see it.</p><p>The intern used a trick called target encoding.</p><p>Instead of eighty on-off switches, each manager gets one number: the share of that</p><p>manager&#x27;s team who left.</p><p>Eighty columns collapse into one, which is why it&#x27;s tempting.</p><p>But the intern averaged over the full dataset, so every row&#x27;s label is used.</p><p>A manager has about twenty-five employees, so one person&#x27;s answer moves that number</p><p>by roughly four percent.</p><p>Every employee now carries a feature with a piece of their own answer folded in.</p><p>A department has about four hundred people, so there the leak is small.</p><p>Only then did the intern split the data and run five-fold cross-validation.</p><p>But when a fold is held out, its rows still wear a number tinted by their own</p><p>answers.</p><p>The model reads that tint, and the score climbs on borrowed labels.</p><p>Here are the same five folds, side by side: your leak-free baseline, and the</p><p>intern&#x27;s run.</p><p>The leak-free mean is zero point seven six six three; the leaky mean is zero point</p><p>eight zero five seven.</p><p>Every fold is inflated, by zero point zero three nine five on average: that gap is</p><p>the size of the lie.</p><p>Now the twist: hand those scores to the paired comparison, with its margin of zero</p><p>point zero one declared first.</p><p>The interval corrected for fold overlap runs from zero point zero two four eight to</p><p>zero point zero five four two, entirely above the margin.</p><p>So it prints better by a worthwhile amount, and would promote the leaky pipeline.</p><p>The decision rule judges the numbers it is given, and a leak hands it fiction.</p><p>The fix: a step that reads the answers must sit inside the pipeline, refit on each</p><p>fold&#x27;s training rows.</p><p>One-hot encoding never reads the answers, so it&#x27;s the safe default here.</p><p>A leak can hide inside cross-validation, so the pipeline has to be honest first.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.879
+The State Health Department's chief medical
+officer asks how many malignant cases
+
+2
+00:00:05.879 --> 00:00:06.903
+MedScreen missed.
+
+3
+00:00:07.353 --> 00:00:12.387
+At the default cut of zero point five, a
+missed cancer and an unnecessary biopsy
+
+4
+00:00:12.387 --> 00:00:15.785
+count as the same mistake, and
+they are nothing alike.
+
+5
+00:00:17.385 --> 00:00:21.545
+You've already seen the two errors get
+prices before the gate moves.
+
+6
+00:00:21.995 --> 00:00:27.952
+Here, a missed cancer is priced at fifty
+thousand dollars, and an unnecessary biopsy
+
+7
+00:00:27.952 --> 00:00:29.087
+at one thousand.
+
+8
+00:00:29.537 --> 00:00:33.626
+Both prices are declared first,
+before a single cut is tried.
+
+9
+00:00:35.226 --> 00:00:39.989
+Start with the default cut, which is a
+mathematical convention, not a clinical
+
+10
+00:00:39.989 --> 00:00:40.416
+policy.
+
+11
+00:00:40.866 --> 00:00:45.969
+On the validation set, it clears two
+malignant patients as benign and sends three
+
+12
+00:00:45.969 --> 00:00:47.733
+benign patients to a biopsy.
+
+13
+00:00:48.183 --> 00:00:53.447
+Priced, that's two heavy weights and three
+light ones: one bill instead of two
+
+14
+00:00:53.447 --> 00:00:53.919
+counts.
+
+15
+00:00:55.519 --> 00:00:57.810
+Now try fifty cuts instead of one.
+
+16
+00:00:58.260 --> 00:01:02.891
+The patients in this picture are
+illustrative, not the real ones, so the answer
+
+17
+00:01:02.891 --> 00:01:04.063
+stays yours to find.
+
+18
+00:01:05.663 --> 00:01:10.651
+Raise the cut and fewer cancers slip
+through, while more benign patients go to
+
+19
+00:01:10.651 --> 00:01:11.099
+biopsy.
+
+20
+00:01:11.549 --> 00:01:15.989
+At each cut, stack the two costs into
+one bill and mark its height.
+
+21
+00:01:16.439 --> 00:01:22.014
+Fifty marks trace a cost curve: a steep cliff
+where cancers get through, and a slow
+
+22
+00:01:22.014 --> 00:01:23.962
+climb where biopsies pile up.
+
+23
+00:01:25.562 --> 00:01:28.874
+The rule is to pick the cut with
+the lowest declared cost.
+
+24
+00:01:29.324 --> 00:01:34.402
+That's not the cut with the best accuracy, and
+it's not zero missed cancers at any
+
+25
+00:01:34.402 --> 00:01:34.802
+price.
+
+26
+00:01:36.374 --> 00:01:39.071
+You might be wondering who
+sets those prices.
+
+27
+00:01:39.521 --> 00:01:45.008
+The board does, before it sees any threshold
+table; here, a course decision stands
+
+28
+00:01:45.008 --> 00:01:46.279
+in for the board's.
+
+29
+00:01:46.729 --> 00:01:50.574
+Prices come first so they can't be
+bent to fit a favourite cut.
+
+30
+00:01:52.174 --> 00:01:57.274
+This curve is only a sketch: in the exercise,
+you'll build the real one and find its
+
+31
+00:01:57.274 --> 00:01:58.427
+low point yourself.
+
+32
+00:01:58.877 --> 00:02:04.046
+A threshold is a decision about costs: declare
+what each error costs, then pick the
+
+33
+00:02:04.046 --> 00:02:05.727
+cut with the smallest bill.
+
+34
+00:02:06.177 --> 00:02:07.646
+See you in the next video.

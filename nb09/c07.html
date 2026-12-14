@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A new feature is a challenger · Notebook 09</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 09 · concept video 7 of 9</p>
+  <h1>A new feature is a challenger</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>At TechCorp, the human resources business partner is convinced that ratios matter</p><p>more than raw counts.</p><p>Twenty manager interactions across three projects is more attention per project than</p><p>five interactions across ten.</p><p>So the ask is to add that ratio to the model as a new column.</p><p>The idea becomes a small machine: two columns go in and one comes out, manager</p><p>interactions divided by projects completed plus one.</p><p>That plus one is a guard: an employee with no projects would otherwise mean dividing</p><p>by zero.</p><p>The machine bolts onto the front of TechCorp&#x27;s pipeline, as its first step.</p><p>It works row by row and learns nothing from the data, so it has nothing to leak.</p><p>A feature built on a statistic is different: salary as a share of the department</p><p>median must learn that median from each fold&#x27;s training rows.</p><p>So every feature-engineering step is a pipeline step.</p><p>Now the idea has to earn its place: the pipeline with the ratio is the challenger,</p><p>and the one without it is the current champion.</p><p>On the same five folds, the champion averages zero point seven six six three, and</p><p>the challenger zero point seven six eight five.</p><p>Fold by fold, four gains are positive and one is negative, and the mean gain is zero</p><p>point zero zero two two.</p><p>Before any score existed, the chief human resources officer declared the margin that</p><p>matters: zero point zero one.</p><p>The interval around the mean gain, corrected for fold overlap, runs from minus zero</p><p>point zero zero five to plus zero point zero zero nine four, inside that margin.</p><p>So the outcome is practically equivalent: choose the simpler model.</p><p>At the small margin, the upper end reaches past the edge: unresolved, so the default</p><p>you declared applies and the simpler pipeline stays.</p><p>At the large margin, it&#x27;s practically equivalent again.</p><p>At all three margins, the pipeline without the ratio stays the champion.</p><p>And the business partner gets a sentence, not a shrug.</p><p>Your ratio is a reasonable idea, but on this sample it doesn&#x27;t move the ranking of</p><p>leavers by an amount that would matter.</p><p>So we keep the simpler pipeline, and a richer measure of manager attention would be</p><p>tested the same way.</p><p>Every new feature is a challenger: build it inside the pipeline, and make it beat</p><p>the champion by a margin declared first.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

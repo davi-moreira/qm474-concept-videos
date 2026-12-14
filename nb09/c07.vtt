@@ -1,0 +1,177 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.191
+At TechCorp, the human resources business
+partner is convinced that ratios matter
+
+2
+00:00:06.191 --> 00:00:07.537
+more than raw counts.
+
+3
+00:00:07.987 --> 00:00:13.577
+Twenty manager interactions across three
+projects is more attention per project than
+
+4
+00:00:13.577 --> 00:00:15.507
+five interactions across ten.
+
+5
+00:00:15.957 --> 00:00:19.953
+So the ask is to add that ratio to
+the model as a new column.
+
+6
+00:00:21.553 --> 00:00:26.964
+The idea becomes a small machine: two
+columns go in and one comes out, manager
+
+7
+00:00:26.964 --> 00:00:30.572
+interactions divided by
+projects completed plus one.
+
+8
+00:00:31.022 --> 00:00:36.594
+That plus one is a guard: an employee with no
+projects would otherwise mean dividing
+
+9
+00:00:36.594 --> 00:00:37.125
+by zero.
+
+10
+00:00:39.125 --> 00:00:43.468
+The machine bolts onto the front of
+TechCorp's pipeline, as its first step.
+
+11
+00:00:43.918 --> 00:00:48.893
+It works row by row and learns nothing from
+the data, so it has nothing to leak.
+
+12
+00:00:49.343 --> 00:00:54.162
+A feature built on a statistic is different:
+salary as a share of the department
+
+13
+00:00:54.162 --> 00:00:57.837
+median must learn that median from
+each fold's training rows.
+
+14
+00:00:58.287 --> 00:01:01.724
+So every feature-engineering
+step is a pipeline step.
+
+15
+00:01:03.324 --> 00:01:08.269
+Now the idea has to earn its place: the
+pipeline with the ratio is the challenger,
+
+16
+00:01:08.269 --> 00:01:11.104
+and the one without it is
+the current champion.
+
+17
+00:01:11.554 --> 00:01:16.875
+On the same five folds, the champion averages
+zero point seven six six three, and
+
+18
+00:01:16.875 --> 00:01:19.963
+the challenger zero point
+seven six eight five.
+
+19
+00:01:20.413 --> 00:01:26.205
+Fold by fold, four gains are positive and one
+is negative, and the mean gain is zero
+
+20
+00:01:26.205 --> 00:01:27.860
+point zero zero two two.
+
+21
+00:01:29.460 --> 00:01:35.049
+Before any score existed, the chief human
+resources officer declared the margin that
+
+22
+00:01:35.049 --> 00:01:36.979
+matters: zero point zero one.
+
+23
+00:01:37.429 --> 00:01:42.966
+The interval around the mean gain, corrected
+for fold overlap, runs from minus zero
+
+24
+00:01:42.966 --> 00:01:48.302
+point zero zero five to plus zero point zero
+zero nine four, inside that margin.
+
+25
+00:01:48.752 --> 00:01:52.961
+So the outcome is practically
+equivalent: choose the simpler model.
+
+26
+00:01:53.411 --> 00:01:58.962
+At the small margin, the upper end reaches past
+the edge: unresolved, so the default
+
+27
+00:01:58.962 --> 00:02:02.398
+you declared applies and the
+simpler pipeline stays.
+
+28
+00:02:02.848 --> 00:02:06.047
+At the large margin, it's
+practically equivalent again.
+
+29
+00:02:07.647 --> 00:02:12.164
+At all three margins, the pipeline
+without the ratio stays the champion.
+
+30
+00:02:12.614 --> 00:02:15.671
+And the business partner gets a
+sentence, not a shrug.
+
+31
+00:02:16.121 --> 00:02:20.941
+Your ratio is a reasonable idea, but on this
+sample it doesn't move the ranking of
+
+32
+00:02:20.941 --> 00:02:23.233
+leavers by an amount that would matter.
+
+33
+00:02:23.683 --> 00:02:28.583
+So we keep the simpler pipeline, and a richer
+measure of manager attention would be
+
+34
+00:02:28.583 --> 00:02:29.764
+tested the same way.
+
+35
+00:02:31.364 --> 00:02:36.221
+Every new feature is a challenger: build it
+inside the pipeline, and make it beat
+
+36
+00:02:36.221 --> 00:02:38.619
+the champion by a margin declared first.
+
+37
+00:02:39.069 --> 00:02:40.538
+See you in the next video.
