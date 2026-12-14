@@ -1,138 +1,138 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.933
+00:00:01.000 --> 00:00:06.133
 HomeValue's chief financial officer is still
 asking how much regularization is worth
 
 2
-00:00:05.933 --> 00:00:06.483
+00:00:06.133 --> 00:00:06.683
 carrying.
 
 3
-00:00:06.733 --> 00:00:12.169
+00:00:07.133 --> 00:00:12.569
 The search just handed you its table, and the
 top row is Ridge with alpha ten, at
 
 4
-00:00:12.169 --> 00:00:14.183
+00:00:12.569 --> 00:00:14.583
 zero point six zero four five.
 
 5
-00:00:14.433 --> 00:00:19.736
+00:00:15.033 --> 00:00:20.336
 Plain linear regression, the model HomeValue
 already runs, scores zero point six
 
 6
-00:00:19.736 --> 00:00:23.315
+00:00:20.336 --> 00:00:23.915
 zero four four, so it's tempting
 to crown the top row.
 
 7
-00:00:24.015 --> 00:00:29.102
+00:00:25.515 --> 00:00:30.602
 But look at how that row got there: it was
 picked because it scored highest on these
 
 8
-00:00:29.102 --> 00:00:30.071
+00:00:30.602 --> 00:00:31.571
 same five folds.
 
 9
-00:00:30.321 --> 00:00:35.788
+00:00:32.021 --> 00:00:37.488
 Among six nearly identical candidates, one of
 them had to come out on top, and the
 
 10
-00:00:35.788 --> 00:00:37.921
+00:00:37.488 --> 00:00:39.621
 one that did got a little lucky.
 
 11
-00:00:38.171 --> 00:00:43.457
+00:00:40.071 --> 00:00:45.357
 So its mean is a little optimistic, and the
 best cell is a nominee, not a champion.
 
 12
-00:00:44.157 --> 00:00:48.500
+00:00:46.957 --> 00:00:51.300
 A nominee has to face the setting in use
 on the same five folds: the paired
 
 13
-00:00:48.500 --> 00:00:50.295
+00:00:51.300 --> 00:00:53.095
 comparison you've already seen.
 
 14
-00:00:50.545 --> 00:00:55.327
+00:00:53.545 --> 00:00:58.327
 Fold by fold, the gains are so small that
 you have to zoom in a long way to see
 
 15
-00:00:55.327 --> 00:00:55.727
+00:00:58.327 --> 00:00:58.727
 them.
 
 16
-00:00:55.880 --> 00:01:00.992
+00:00:59.080 --> 00:01:04.192
 Three are slightly positive, two are
 slightly negative, and the mean gain is
 
 17
-00:01:00.992 --> 00:01:03.211
+00:01:04.192 --> 00:01:06.411
 eighteen millionths of R squared.
 
 18
-00:01:03.911 --> 00:01:09.050
+00:01:08.011 --> 00:01:13.150
 Now zoom back out to the margin the chief
 financial officer declared before any
 
 19
-00:01:09.050 --> 00:01:11.327
+00:01:13.150 --> 00:01:15.427
 score existed: zero point zero one.
 
 20
-00:01:11.577 --> 00:01:16.910
+00:01:15.877 --> 00:01:21.210
 The interval around that mean gain, corrected
 for fold overlap, is a sliver deep
 
 21
-00:01:16.910 --> 00:01:17.977
+00:01:21.210 --> 00:01:22.277
 inside the band.
 
 22
-00:01:18.227 --> 00:01:22.436
+00:01:22.727 --> 00:01:26.936
 So the outcome is practically
 equivalent: choose the simpler model.
 
 23
-00:01:23.136 --> 00:01:27.940
+00:01:28.536 --> 00:01:33.340
 Rerun it at the small margin and at the large
 one, and the outcome doesn't move.
 
 24
-00:01:28.190 --> 00:01:33.188
+00:01:33.790 --> 00:01:38.788
 It's robust across the three declared
 margins, so plain linear regression stays
 
 25
-00:01:33.188 --> 00:01:34.516
+00:01:38.788 --> 00:01:40.116
 HomeValue's champion.
 
 26
-00:01:34.766 --> 00:01:39.581
+00:01:40.566 --> 00:01:45.381
 And that's a positive finding: the evidence
 rules out a gain worth acting on, in
 
 27
-00:01:39.581 --> 00:01:40.604
+00:01:45.381 --> 00:01:46.404
 either direction.
 
 28
-00:01:41.304 --> 00:01:46.796
+00:01:48.004 --> 00:01:53.496
 A search's best cell is only a nominee, and
 only better by a worthwhile amount gives
 
 29
-00:01:46.796 --> 00:01:47.515
+00:01:53.496 --> 00:01:54.215
 it the job.
 
 30
-00:01:47.765 --> 00:01:49.233
+00:01:54.665 --> 00:01:56.133
 See you in the next video.

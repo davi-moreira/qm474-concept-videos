@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
       <source src="c03.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
       Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>MedScreen&#x27;s Health Department wants the setting on its screening model chosen on</p><p>principle, not by hand.</p><p>So picture a careful search over three knobs of that model, starting with the one</p><p>called C.</p><p>A grid search is a comb: every tooth is one combination, and every combination gets</p><p>its own five folds.</p><p>Ten values of C, two penalties and two solvers make forty combinations, so two</p><p>hundred model fits.</p><p>Add a fourth knob with five values and it&#x27;s a thousand fits; add a fifth and it&#x27;s</p><p>five thousand.</p><p>And the comb spends the same effort on every tooth, even the obviously bad ones.</p><p>Before you search over C, know what it is: the inverse of regularization strength.</p><p>Small C pulls the coefficients hard toward zero for a simpler model; large C lets</p><p>them grow and hug the training data.</p><p>What moves the model is each multiplication by ten, so the axis is a log scale, with</p><p>the default, one, in the middle.</p><p>Random search is a fishing net: instead of trying every combination, you cast twenty</p><p>times at random along that log scale.</p><p>Twenty casts times five folds is one hundred fits, and every power of ten gets an</p><p>equal chance.</p><p>The best catch lands at C about zero point zero seven eight nine, a value a grid of</p><p>round numbers would never have tried.</p><p>Its mean is zero point nine nine four five, a hair above the default&#x27;s zero point</p><p>nine nine four one.</p><p>But the best catch is only a nominee, so it faces the default on the same five</p><p>folds.</p><p>The mean gain is zero point zero zero zero four, and its interval, corrected for</p><p>fold overlap, sits inside the margin declared before any score.</p><p>That&#x27;s practically equivalent, at all three margins, so the default stays: the</p><p>review board keeps the model it already reviewed.</p><p>With fewer than about a hundred combinations, use the comb; beyond that, cast the</p><p>net; either way, the best row is a nominee.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

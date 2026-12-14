@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
       <source src="c05.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c05.vtt" default>
       Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts median house values.</p><p>Now suppose HomeValue&#x27;s next file adds a neighborhood name to every row, with</p><p>thousands of different names.</p><p>One-hot encoding would give every name its own column of zeros and ones.</p><p>With thousands of names, that means thousands of new columns, and the feature count</p><p>explodes.</p><p>A target encoder folds that whole fan back into just one numeric column.</p><p>It replaces each name with the average price of the homes in that neighborhood.</p><p>You might be wondering: that builds a feature from the target, so isn&#x27;t it exactly</p><p>the leakage I warned you about?</p><p>It would be, if each row&#x27;s own price went into its own code, or if the averages came</p><p>from all the rows before splitting.</p><p>Two safeguards cut both of those threads.</p><p>First, the encoder lives inside the pipeline, so it learns its averages from the</p><p>training rows only.</p><p>Validation and test rows are then coded with those training averages.</p><p>Second, while it fits, the encoder cuts the training rows into a few slices.</p><p>Each training row is coded using averages from the other slices, never its own</p><p>price.</p><p>Compute those averages by hand on the full dataset instead, and you&#x27;ve built one of</p><p>the most common leaks in practice.</p><p>A target encoder turns thousands of names into one numeric column, and it stays safe</p><p>as long as it lives inside the pipeline.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

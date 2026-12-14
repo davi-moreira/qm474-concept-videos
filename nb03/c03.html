@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
       <source src="c03.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
       Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>Before HomeValue pays for any model, the CEO asks: how well does a no-skill</p><p>prediction perform?</p><p>No skill means one guess, the same number for every block group, whatever its</p><p>income, location, or size.</p><p>Here are the training rows, lined up by home value, with a pile at the</p><p>five-hundred-thousand-dollar ceiling.</p><p>Drop one pin on that line: it&#x27;s your single guess, and each row&#x27;s miss is its</p><p>distance to the pin.</p><p>Which spot is best? That depends on how you add up the misses.</p><p>Slide the pin and add up the plain distances: that&#x27;s the total absolute error.</p><p>It bottoms out at the median, the value with half the rows on each side.</p><p>Now square each distance before adding, so the far rows count extra.</p><p>This total bottoms out a little to the right, at the mean, pulled by the expensive</p><p>rows.</p><p>So each one is the best possible constant for its own idea of cost.</p><p>In the notebook, the dummy regressor learns both constants from the training rows,</p><p>then you score them on the validation rows.</p><p>On mean absolute error, the median baseline wins: zero point eight eight seven</p><p>against zero point nine one four.</p><p>On root mean squared error, they trade places: the mean baseline wins, one point one</p><p>six against one point one nine.</p><p>That ordering shows up here, but on rows the constants never saw, it isn&#x27;t</p><p>guaranteed.</p><p>You might be wondering which one is the baseline.</p><p>It&#x27;s the one that matches your primary metric: the median for mean absolute error,</p><p>the mean for root mean squared error and R squared.</p><p>Compare against the weaker constant, and you flatter your model.</p><p>That&#x27;s the floor: if your model can&#x27;t beat the right constant, debug before you go</p><p>any further.</p><p>A baseline is one constant guess, and the fair one is the best constant for the</p><p>metric you chose.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

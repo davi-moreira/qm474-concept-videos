@@ -1,137 +1,137 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.165
+00:00:01.000 --> 00:00:06.365
 HomeValue's CEO asked for a model that
 predicts median house values, and a model
 
 2
-00:00:06.165 --> 00:00:09.719
+00:00:06.365 --> 00:00:09.919
 only does arithmetic: it takes
 numbers, nothing else.
 
 3
-00:00:09.969 --> 00:00:15.329
+00:00:10.369 --> 00:00:15.729
 The census table is all numbers, but if
 HomeValue's next file has words or dates,
 
 4
-00:00:15.329 --> 00:00:17.645
+00:00:15.729 --> 00:00:18.045
 each one needs a translation first.
 
 5
-00:00:18.345 --> 00:00:23.324
+00:00:19.645 --> 00:00:24.624
 You've met the first translation already:
 a property type, condo, house, or
 
 6
-00:00:23.324 --> 00:00:27.041
+00:00:24.624 --> 00:00:28.341
 townhome, fans out into three
 columns of zeros and ones.
 
 7
-00:00:27.291 --> 00:00:32.127
+00:00:28.791 --> 00:00:33.627
 That's one-hot encoding, and it fits a column
 with fewer than about twenty different
 
 8
-00:00:32.127 --> 00:00:32.530
+00:00:33.627 --> 00:00:34.030
 values.
 
 9
-00:00:32.780 --> 00:00:37.459
+00:00:34.480 --> 00:00:39.159
 If a brand-new property type shows up at
 prediction time, it gets all zeros instead
 
 10
-00:00:37.459 --> 00:00:39.094
+00:00:39.159 --> 00:00:40.794
 of crashing the pricing tool.
 
 11
-00:00:39.794 --> 00:00:44.938
+00:00:42.394 --> 00:00:47.538
 Some categories have a natural order, like a
 condition rating of low, medium, or
 
 12
-00:00:44.938 --> 00:00:45.338
+00:00:47.538 --> 00:00:47.938
 high.
 
 13
-00:00:45.510 --> 00:00:51.385
+00:00:48.310 --> 00:00:54.185
 There, one column is enough: an ordinal
 encoder keeps the ranking and writes zero,
 
 14
-00:00:51.385 --> 00:00:52.030
+00:00:54.185 --> 00:00:54.830
 one, two.
 
 15
-00:00:52.280 --> 00:00:57.371
+00:00:55.280 --> 00:01:00.371
 You spell out the order yourself, so low
 comes before medium, and medium before
 
 16
-00:00:57.371 --> 00:00:57.771
+00:01:00.371 --> 00:01:00.771
 high.
 
 17
-00:00:58.393 --> 00:01:02.810
+00:01:02.293 --> 00:01:06.710
 A listing date looks like a number, but to a
 model it's a string of characters.
 
 18
-00:01:03.060 --> 00:01:08.491
+00:01:07.160 --> 00:01:12.591
 So you take it apart into plain numbers: the
 year, the month, the day of the week, a
 
 19
-00:01:08.491 --> 00:01:10.431
+00:01:12.591 --> 00:01:14.531
 weekend flag, and the quarter.
 
 20
-00:01:10.681 --> 00:01:14.914
+00:01:14.981 --> 00:01:19.214
 Then you drop the original date column,
 because the pipeline can't process it.
 
 21
-00:01:15.164 --> 00:01:20.036
+00:01:19.664 --> 00:01:24.536
 You might be wondering where the new columns
 go: they're plain numbers now, so they
 
 22
-00:01:20.036 --> 00:01:23.265
+00:01:24.536 --> 00:01:27.765
 ride the numeric lane, like
 median income or house age.
 
 23
-00:01:23.965 --> 00:01:29.092
+00:01:29.365 --> 00:01:34.492
 So here's the rule of thumb: convert dates to
 numbers before you build the pipeline,
 
 24
-00:01:29.092 --> 00:01:30.923
+00:01:34.492 --> 00:01:36.323
 then drop the original column.
 
 25
-00:01:31.173 --> 00:01:36.511
+00:01:36.773 --> 00:01:42.111
 Short lists of words fan out into zeros and
 ones, ordered words become a ranking,
 
 26
-00:01:36.511 --> 00:01:39.543
+00:01:42.111 --> 00:01:45.143
 and free text has its own
 word-counting tools.
 
 27
-00:01:40.243 --> 00:01:44.961
+00:01:46.743 --> 00:01:51.461
 Every column has to become a number before the
 model can learn from it, and the kind
 
 28
-00:01:44.961 --> 00:01:47.488
+00:01:51.461 --> 00:01:53.988
 of column tells you which
 translation to use.
 
 29
-00:01:47.738 --> 00:01:49.207
+00:01:54.438 --> 00:01:55.907
 See you in the next video.

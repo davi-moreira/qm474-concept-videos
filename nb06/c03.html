@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
       <source src="c03.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
       Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb06_logistic_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>Before any software clears a patient, the Health Department&#x27;s chief medical officer</p><p>wants to know how often it would send a cancer home.</p><p>To answer her, MedScreen needs a probability that a tumor is benign: a number</p><p>between zero and one.</p><p>Think of that probability as a corridor, with a floor at zero and a ceiling at one.</p><p>Draw a straight line through it, the way you would for a price, and it bursts</p><p>through both walls.</p><p>It can say one point five, or minus zero point three, and neither one is a</p><p>probability.</p><p>So logistic regression doesn&#x27;t bend the line; it stretches the corridor.</p><p>First, switch to the odds: the probability of benign divided by the probability of</p><p>malignant.</p><p>Odds of four mean benign is four times as likely, and the ceiling lifts away toward</p><p>infinity.</p><p>Then take the logarithm of the odds, and the floor drops away too.</p><p>On this log-odds scale, a straight line built from the thirty cell measurements fits</p><p>anywhere.</p><p>Now release the stretch.</p><p>The corridor snaps back to zero and one, and the straight line bends into an</p><p>S-curve: the sigmoid.</p><p>A log-odds of zero lands at exactly zero point five, the point of maximum</p><p>uncertainty.</p><p>Far to the right, the probability nears one, a confident benign; far to the left, it</p><p>nears zero, a confident malignant.</p><p>With more than two classes, say four tumor stages, the same idea is called softmax.</p><p>Each stage gets its own score, and softmax shares one whole unit of probability</p><p>among them, never leaving a stage at zero.</p><p>With only two classes, softmax is exactly the sigmoid.</p><p>Logistic regression fits a straight line to the log-odds, and the sigmoid turns it</p><p>back into a probability you can act on.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

@@ -1,133 +1,133 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.075
+00:00:01.000 --> 00:00:06.275
 HomeValue's CEO will eventually hear one
 number: how far off the model is on
 
 2
-00:00:06.075 --> 00:00:08.296
+00:00:06.275 --> 00:00:08.496
 neighborhoods it has never seen.
 
 3
-00:00:08.546 --> 00:00:13.091
+00:00:08.946 --> 00:00:13.491
 To keep that number honest, the very first
 thing you do with the data is split it.
 
 4
-00:00:13.791 --> 00:00:18.297
+00:00:15.091 --> 00:00:19.597
 You start with twenty thousand six hundred
 forty block groups, one row each.
 
 5
-00:00:18.547 --> 00:00:23.584
+00:00:20.047 --> 00:00:25.084
 Sixty percent become the training set: twelve
 thousand three hundred eighty-four
 
 6
-00:00:23.584 --> 00:00:25.158
+00:00:25.084 --> 00:00:26.658
 rows, used to fit models.
 
 7
-00:00:25.408 --> 00:00:30.584
+00:00:27.108 --> 00:00:32.284
 Twenty percent become the validation set:
 four thousand one hundred twenty-eight
 
 8
-00:00:30.584 --> 00:00:33.042
+00:00:32.284 --> 00:00:34.742
 rows, used to tune and compare models.
 
 9
-00:00:33.292 --> 00:00:38.684
+00:00:35.192 --> 00:00:40.584
 The last twenty percent is the test set, a
 lockbox you touch only once, at the end.
 
 10
-00:00:39.384 --> 00:00:42.226
+00:00:42.184 --> 00:00:45.026
 You might be wondering why two
 sets aren't enough.
 
 11
-00:00:42.476 --> 00:00:47.150
+00:00:45.476 --> 00:00:50.150
 The validation rows help you choose between
 models, so they can't also give the
 
 12
-00:00:47.150 --> 00:00:47.978
+00:00:50.150 --> 00:00:50.978
 final verdict.
 
 13
-00:00:48.228 --> 00:00:52.097
+00:00:51.428 --> 00:00:55.297
 The lockbox can, because it never
 shaped a single choice.
 
 14
-00:00:52.797 --> 00:00:56.500
+00:00:56.897 --> 00:01:00.600
 And you split before you explore
 or preprocess anything.
 
 15
-00:00:56.750 --> 00:01:01.070
+00:01:01.050 --> 00:01:05.370
 The rows that will judge the model must
 never shape a decision about it.
 
 16
-00:01:01.320 --> 00:01:06.324
+00:01:05.820 --> 00:01:10.824
 Even a quick look at the extremes or the
 correlations can quietly shape a choice you
 
 17
-00:01:06.324 --> 00:01:06.979
+00:01:10.824 --> 00:01:11.479
 make later.
 
 18
-00:01:07.679 --> 00:01:13.131
+00:01:13.079 --> 00:01:18.531
 The split is random, so you fix the random
 seed: four seven four in this course.
 
 19
-00:01:13.381 --> 00:01:18.321
+00:01:18.981 --> 00:01:23.921
 Same seed, same shuffle, same rows in
 each set, every time you run it.
 
 20
-00:01:19.621 --> 00:01:24.913
+00:01:26.121 --> 00:01:31.413
 Then comes one sanity check, the only time you
 look at the validation and test rows.
 
 21
-00:01:25.163 --> 00:01:29.900
+00:01:31.863 --> 00:01:36.600
 You look only at the target's summary in each
 split, to confirm the three samples
 
 22
-00:01:29.900 --> 00:01:30.602
+00:01:36.600 --> 00:01:37.302
 are similar.
 
 23
-00:01:30.852 --> 00:01:35.728
+00:01:37.752 --> 00:01:42.628
 The mean house value is about two hundred six
 thousand dollars in training and in
 
 24
-00:01:35.728 --> 00:01:38.677
+00:01:42.628 --> 00:01:45.577
 validation, and two hundred
 ten thousand in test.
 
 25
-00:01:38.927 --> 00:01:44.117
+00:01:46.027 --> 00:01:51.217
 Three similar shapes: the random split did its
 job, and no modeling choice was made
 
 26
-00:01:44.117 --> 00:01:44.617
+00:01:51.217 --> 00:01:51.717
 from it.
 
 27
-00:01:45.317 --> 00:01:50.168
+00:01:53.317 --> 00:01:58.168
 Split first, fix the seed, check the
 split, and keep the lockbox closed.
 
 28
-00:01:50.418 --> 00:01:51.886
+00:01:58.618 --> 00:02:00.086
 See you in the next video.

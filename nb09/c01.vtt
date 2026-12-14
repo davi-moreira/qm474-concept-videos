@@ -1,138 +1,138 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.933
+00:00:01.000 --> 00:00:06.133
 HomeValue's chief financial officer is still
 asking how much regularization is worth
 
 2
-00:00:05.933 --> 00:00:06.483
+00:00:06.133 --> 00:00:06.683
 carrying.
 
 3
-00:00:06.733 --> 00:00:11.663
+00:00:07.133 --> 00:00:12.063
 Earlier, ordinary least squares kept its
 place against Ridge, but at only one
 
 4
-00:00:11.663 --> 00:00:12.944
+00:00:12.063 --> 00:00:13.344
 setting of the dial.
 
 5
-00:00:13.194 --> 00:00:15.994
+00:00:13.794 --> 00:00:16.594
 Could a different setting show
 a gain worth having?
 
 6
-00:00:16.694 --> 00:00:21.527
+00:00:18.194 --> 00:00:23.027
 The dial is called alpha: turn it up, and
 Ridge pulls the model's coefficients
 
 7
-00:00:21.527 --> 00:00:22.704
+00:00:23.027 --> 00:00:24.204
 harder toward zero.
 
 8
-00:00:22.954 --> 00:00:27.844
+00:00:24.654 --> 00:00:29.544
 A grid search tries a whole list of settings:
 here, six of them, from zero point
 
 9
-00:00:27.844 --> 00:00:29.555
+00:00:29.544 --> 00:00:31.255
 zero one up to one thousand.
 
 10
-00:00:29.805 --> 00:00:34.994
+00:00:31.705 --> 00:00:36.894
 You've already seen five folds rotate to score
 one model: one cross-validation run.
 
 11
-00:00:35.694 --> 00:00:39.636
+00:00:38.494 --> 00:00:42.436
 Grid search is that same run,
 repeated once for every setting.
 
 12
-00:00:39.886 --> 00:00:45.145
+00:00:42.886 --> 00:00:48.145
 Click the dial, send the five folds through,
 and a new row lands in the table: five
 
 13
-00:00:45.145 --> 00:00:47.806
+00:00:48.145 --> 00:00:50.806
 fold scores, their mean, and their spread.
 
 14
-00:00:48.056 --> 00:00:51.864
+00:00:51.256 --> 00:00:55.064
 Six settings times five folds
 makes thirty fitted models.
 
 15
-00:00:53.764 --> 00:00:59.400
+00:00:57.864 --> 00:01:03.500
 Then the model HomeValue already runs goes
 through the very same five folds: five
 
 16
-00:00:59.400 --> 00:01:01.418
+00:01:03.500 --> 00:01:05.518
 more fits, and a seventh row.
 
 17
-00:01:01.668 --> 00:01:06.662
+00:01:05.968 --> 00:01:10.962
 Because every candidate met the identical
 five folds, fold three holds the same
 
 18
-00:01:06.662 --> 00:01:08.305
+00:01:10.962 --> 00:01:12.605
 block groups in every row.
 
 19
-00:01:08.555 --> 00:01:11.295
+00:01:13.055 --> 00:01:15.795
 That's what lets you compare
 rows fold by fold.
 
 20
-00:01:11.995 --> 00:01:16.982
+00:01:17.395 --> 00:01:22.382
 Now turn the table into a picture: five
 small dots for the fold scores, and one
 
 21
-00:01:16.982 --> 00:01:18.434
+00:01:22.382 --> 00:01:23.834
 large dot for the mean.
 
 22
-00:01:18.684 --> 00:01:23.863
+00:01:24.284 --> 00:01:29.463
 Least squares averages zero point six zero
 four four, and four Ridge settings sit
 
 23
-00:01:23.863 --> 00:01:25.909
+00:01:29.463 --> 00:01:31.509
 within one ten-thousandth of it.
 
 24
-00:01:26.159 --> 00:01:31.509
+00:01:31.959 --> 00:01:37.309
 Only at alpha one thousand does the penalty
 start to cost accuracy: the mean drops
 
 25
-00:01:31.509 --> 00:01:33.727
+00:01:37.309 --> 00:01:39.527
 to zero point five seven nine two.
 
 26
-00:01:34.427 --> 00:01:39.066
+00:01:41.127 --> 00:01:45.766
 It's tempting to crown the top row, but that
 ranking is a ranking of differences in
 
 27
-00:01:39.066 --> 00:01:40.408
+00:01:45.766 --> 00:01:47.108
 the fifth decimal place.
 
 28
-00:01:40.658 --> 00:01:46.282
+00:01:47.558 --> 00:01:53.181
 Grid search is one cross-validation run per
 candidate, all on the same five folds: a
 
 29
-00:01:46.282 --> 00:01:48.156
+00:01:53.181 --> 00:01:55.056
 description, not a decision.
 
 30
-00:01:48.406 --> 00:01:49.874
+00:01:55.506 --> 00:01:56.974
 See you in the next video.

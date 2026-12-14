@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
       <source src="c03.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
       Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts house values, and sooner or later a</p><p>client file will arrive with holes in it.</p><p>Scikit-learn models crash on a missing value, so the pipeline has to fill every gap</p><p>with something.</p><p>The realistic options are the column&#x27;s mean, its median, a constant, or a fill</p><p>predicted by a model.</p><p>Here&#x27;s the catch: this data has zero missing values, so the imputer does nothing</p><p>yet.</p><p>No rule and no score can settle the choice today, and that makes it a judgment call.</p><p>So look at the shape of what you&#x27;d be filling, starting with people per household.</p><p>A typical neighborhood sits between two and four.</p><p>But one block group in the training rows reaches about five hundred two.</p><p>That single value drags the mean far from a typical neighborhood, while the median,</p><p>the middle value, stays put.</p><p>So HomeValue&#x27;s call is the median, decided now and written down.</p><p>The median is learned from the training rows only, then reused to fill a gap in any</p><p>row that arrives.</p><p>The cost of being wrong is small and reversible, because the imputer is one line</p><p>inside the pipeline.</p><p>What would change the call? Real client data with gaps, so the options can be</p><p>compared on evidence.</p><p>And if the gaps aren&#x27;t random, say values go missing more often for expensive homes,</p><p>no single fill is enough.</p><p>Then you&#x27;d add a flag that marks which values were missing, or use a better model.</p><p>Either way, a filled value is a guess that the model treats as if it had been</p><p>observed.</p><p>When no score can decide, read the shape of the data, write the call down, and know</p><p>what would change it.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

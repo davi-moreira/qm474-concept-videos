@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
       <source src="c01.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
       Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb06_logistic_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>Before any software clears a patient, the Health Department&#x27;s chief medical officer</p><p>wants to know how often it would send a cancer home.</p><p>One simple count starts to answer her, before MedScreen has any model at all.</p><p>Pour all five hundred sixty-nine patients into two columns, by diagnosis.</p><p>Three hundred fifty-seven are benign, and two hundred twelve are malignant.</p><p>That&#x27;s about sixty-three to thirty-seven: a mild imbalance, not a rare-event</p><p>problem.</p><p>Now picture a clinic with a single rubber stamp: benign.</p><p>It stamps every one of the one hundred fourteen validation patients and waves them</p><p>through.</p><p>Its accuracy is zero point six two three, because seventy-one of those patients</p><p>really are benign.</p><p>But all forty-three malignant patients walk out the door, every cancer sent home.</p><p>That&#x27;s the do-nothing floor: a real model has to clear it, and accuracy alone won&#x27;t</p><p>tell you who it misses.</p><p>The same mix decides how you split: deal the patients by luck, and a small</p><p>validation set could drift to fifty-fifty.</p><p>So the notebook deals each class separately, and training, validation and the locked</p><p>test set all keep about thirty-seven percent malignant.</p><p>You might be wondering whether to reweight the classes, so the malignant cases count</p><p>for more.</p><p>Here the call is no: the model trains on one hundred twenty-seven malignant cases,</p><p>plenty to learn the pattern.</p><p>Instead, the two errors get their different prices at the decision threshold, the</p><p>cutoff that turns a probability into a decision.</p><p>That call would change if malignant cases were far rarer, well under ten percent.</p><p>One count, the class balance, sets the floor, shapes the split, and warns you not to</p><p>trust accuracy alone.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

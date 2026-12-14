@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
       <source src="c06.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c06.vtt" default>
       Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asks a fair question: why not keep adding features until the price</p><p>estimate is as good as it can be?</p><p>It sounds right, and here&#x27;s why it often isn&#x27;t.</p><p>Picture one hundred neighborhoods spread evenly along a single feature, on a scale</p><p>from zero to one hundred.</p><p>To price a new home, a nearest-neighbor method averages the ten percent of</p><p>neighborhoods most similar to it.</p><p>With one feature that&#x27;s easy: reach five units to each side, and you&#x27;ve caught ten</p><p>of them.</p><p>Now add a second feature, and the line unfolds into a square.</p><p>The same hundred points have far more room, so that small reach now catches almost</p><p>nobody.</p><p>To hold ten percent again, the circle needs a radius of about eighteen units.</p><p>Keep adding features, and with ten of them the neighborhood has to reach about</p><p>seventy-two units in every direction.</p><p>That&#x27;s close to three quarters of each feature&#x27;s whole range.</p><p>Your nearest neighbors aren&#x27;t near at all, so you&#x27;d be pricing a home from places</p><p>that look nothing like it.</p><p>You might be wondering whether extra features always hurt. They don&#x27;t.</p><p>A linear model assumes a shape, so a hundred rows and ten features can be workable.</p><p>But methods that rely on nearby points need exponentially more data with every</p><p>feature you add.</p><p>So in this course, you&#x27;ll choose features on purpose, keeping the ones that carry</p><p>signal.</p><p>Every new feature opens more empty space to fill, so more features do not always</p><p>mean better predictions.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

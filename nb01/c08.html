@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
       <source src="c08.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c08.vtt" default>
       Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c09.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants to know how far off an estimate can be.</p><p>To answer, you need to know where a model&#x27;s error comes from, and it comes from</p><p>three places.</p><p>Think of every model you could train as a dart, and the bullseye as the true price.</p><p>A model that&#x27;s too rigid, like a straight line through a curved pattern, lands its</p><p>darts close together but off-center.</p><p>That systematic miss is bias, and it&#x27;s what underfitting looks like.</p><p>A model that&#x27;s too flexible chases the noise in whichever sample it was trained on.</p><p>Train it on a different sample and the dart lands somewhere else.</p><p>That scatter is variance, and it&#x27;s what overfitting looks like.</p><p>And even the best model faces some randomness: measurement error, and factors you</p><p>never recorded.</p><p>That&#x27;s irreducible error, a floor that no model&#x27;s test error can go below.</p><p>Now turn up the flexibility: bias falls, variance rises, and the floor stays where</p><p>it is.</p><p>Add the three together and test error traces a U.</p><p>Training error just keeps falling, so it can&#x27;t tell you where the bottom is.</p><p>The bottom of the U is the sweet spot, and you can&#x27;t read it off a formula.</p><p>You find it by measuring error on data the model was not fit on, which is the job of</p><p>the validation set.</p><p>And it moves: the same flexible model can generalize well on more than twelve</p><p>thousand rows, and overfit badly on two hundred.</p><p>Test error is bias plus variance plus noise, and only data the model hasn&#x27;t seen</p><p>shows you where the balance sits.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

@@ -1,93 +1,93 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.903
+00:00:01.000 --> 00:00:07.103
 The HomeValue CEO asks one thing of any
 model: how far off can it be on a home it
 
 2
-00:00:06.903 --> 00:00:08.033
+00:00:07.103 --> 00:00:08.233
 has never seen?
 
 3
-00:00:08.283 --> 00:00:12.480
+00:00:08.683 --> 00:00:12.880
 The tempting shortcut is to grade the model
 on the same rows it learned from.
 
 4
-00:00:13.180 --> 00:00:16.218
+00:00:14.480 --> 00:00:17.518
 That grade is the training
 error, and it flatters.
 
 5
-00:00:16.468 --> 00:00:20.968
+00:00:17.968 --> 00:00:22.468
 The model has already seen these answers,
 like taking a practice exam with the
 
 6
-00:00:20.968 --> 00:00:21.891
+00:00:22.468 --> 00:00:23.391
 answer key open.
 
 7
-00:00:22.591 --> 00:00:26.507
+00:00:24.991 --> 00:00:28.907
 Now give the model more
 flexibility, more freedom to bend.
 
 8
-00:00:26.757 --> 00:00:30.895
+00:00:29.357 --> 00:00:33.495
 The curve chases the training points, and
 the training error keeps falling.
 
 9
-00:00:31.145 --> 00:00:36.035
+00:00:33.945 --> 00:00:38.835
 Bend far enough and it threads every
 single point: training error, zero.
 
 10
-00:00:37.235 --> 00:00:41.439
+00:00:40.935 --> 00:00:45.139
 Now bring in fresh homes the model
 has never seen: the test data.
 
 11
-00:00:41.689 --> 00:00:44.004
+00:00:45.589 --> 00:00:47.904
 The wiggly curve misses them badly.
 
 12
-00:00:44.254 --> 00:00:48.329
+00:00:48.354 --> 00:00:52.429
 It memorized the noise in its training
 rows, not the pattern underneath.
 
 13
-00:00:48.579 --> 00:00:49.843
+00:00:52.879 --> 00:00:54.143
 That's overfitting.
 
 14
-00:00:50.543 --> 00:00:53.411
+00:00:55.743 --> 00:00:58.611
 Trace both errors as flexibility grows.
 
 15
-00:00:53.661 --> 00:00:55.853
+00:00:59.061 --> 00:01:01.253
 Training error only goes down.
 
 16
-00:00:56.103 --> 00:00:59.171
+00:01:01.703 --> 00:01:04.771
 Test error falls at first,
 then turns back up.
 
 17
-00:00:59.421 --> 00:01:03.107
+00:01:05.221 --> 00:01:08.907
 The widening gap is how much the
 training error was flattering you.
 
 18
-00:01:04.607 --> 00:01:09.472
+00:01:11.307 --> 00:01:16.172
 So the error to trust, and the one the CEO
 is asking about, comes from data the
 
 19
-00:01:09.472 --> 00:01:10.765
+00:01:16.172 --> 00:01:17.465
 model has never seen.
 
 20
-00:01:11.015 --> 00:01:12.483
+00:01:17.915 --> 00:01:19.383
 See you in the next video.

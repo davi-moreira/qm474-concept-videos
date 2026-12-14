@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
       <source src="c01.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
       Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb13_gradient_boosting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO already has a champion model, a random forest, and any challenger</p><p>has to earn its place.</p><p>Gradient boosting is a second way to combine trees, and it works very differently.</p><p>Picture the median home values of a row of neighborhoods as a skyline.</p><p>A forest is a panel of independent analysts: each sketches the whole skyline from</p><p>slightly different comparable sales, all at once.</p><p>The firm publishes the average, and the averaging cancels each analyst&#x27;s individual</p><p>noise.</p><p>That&#x27;s bagging: in the darts picture it steadies the scatter of the throws, which is</p><p>variance.</p><p>Boosting is a chain instead: the first analyst hands in one rough estimate for every</p><p>neighborhood.</p><p>What that estimate still gets wrong is the residual: the actual value minus the</p><p>prediction so far.</p><p>Those gaps lift off the skyline, and they become the second analyst&#x27;s entire</p><p>worksheet.</p><p>The second analyst doesn&#x27;t redraw the skyline; they just add a small correction on</p><p>top.</p><p>Then the gaps the two still leave, together, go to the third analyst, and so on down</p><p>the chain.</p><p>For a yes-or-no outcome the idea is the same: the gap is the actual answer minus the</p><p>predicted probability.</p><p>Each analyst is a deliberately shallow tree, depth three by default, and only a</p><p>tenth of its correction is added: that&#x27;s the learning rate.</p><p>Repeat that a hundred times, the default, and the fill creeps toward the outline.</p><p>Each step removes a mistake the team keeps making, so boosting reduces bias, the</p><p>systematic miss.</p><p>The price is time: each analyst waits for the one before, so the trees can&#x27;t be</p><p>trained in parallel.</p><p>Faster versions speed up the work inside each tree, for example by grouping each</p><p>feature&#x27;s values into at most two hundred fifty-five bins.</p><p>The trees still come one after another.</p><p>The notebook&#x27;s schematic shows both shapes: trees side by side feeding an average,</p><p>and a chain of trees fitting residuals.</p><p>A panel averages away noise; a chain corrects what&#x27;s still wrong.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

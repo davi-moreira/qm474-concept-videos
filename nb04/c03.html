@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
       <source src="c03.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
       Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb04_linear_features_diagnostics_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants to know what drives prices, and her agents know something the</p><p>raw features miss.</p><p>What income adds to a price depends on the homes: spacious suburban houses behave</p><p>differently from small urban condos.</p><p>A plain linear model can&#x27;t say that: it gives income one slope, the same everywhere.</p><p>Picture its predictions as a rigid, flat sheet stretched over income and rooms.</p><p>Walk from few rooms to many, and the income slope never changes.</p><p>An interaction term gives that sheet a hinge.</p><p>You build one new column, income times rooms, so the model goes from eight features</p><p>to nine.</p><p>Now the sheet can twist: the income slope is free to change along the rooms axis.</p><p>Every pair of features could get a column like this: with eight features, that&#x27;s</p><p>twenty-eight more.</p><p>So we start with one, hand-picked from what the agents know.</p><p>Their hunch is a premium: high income together with spacious homes should be</p><p>disproportionately expensive.</p><p>That would twist the sheet upward at the far corner, and show up as a positive</p><p>coefficient.</p><p>Now fit the model on the training rows, and read the interaction&#x27;s own coefficient.</p><p>It comes out negative, about minus zero point one one, so the sheet twists slightly</p><p>the other way.</p><p>If anything, the model&#x27;s income effect is a little weaker where homes have more</p><p>rooms.</p><p>And the validation rows barely notice: R squared moves from zero point six one six</p><p>nine to zero point six one eight four.</p><p>That&#x27;s a gain of zero point zero zero one six, and the mean absolute error is</p><p>essentially unchanged.</p><p>A plausible hypothesis still has to survive the data.</p><p>The honest summary for the CEO: we tested income times rooms, and on this split it</p><p>neither helps much nor points where the agents expected.</p><p>Should HomeValue keep the ninth feature anyway? Hold that question.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

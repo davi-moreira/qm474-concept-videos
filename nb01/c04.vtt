@@ -1,144 +1,144 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.146
+00:00:01.000 --> 00:00:06.346
 The HomeValue CEO wants an estimate in seconds,
 and wants to know how far off it can
 
 2
-00:00:06.146 --> 00:00:06.546
+00:00:06.346 --> 00:00:06.746
 be.
 
 3
-00:00:06.587 --> 00:00:11.552
+00:00:06.987 --> 00:00:11.952
 Data leakage quietly ruins that second answer:
 the model looks excellent while you
 
 4
-00:00:11.552 --> 00:00:14.034
+00:00:11.952 --> 00:00:14.434
 build it, then falls apart on real cases.
 
 5
-00:00:14.734 --> 00:00:19.433
+00:00:16.034 --> 00:00:20.733
 Leakage means the model learned from
 information it won't have at the moment it has
 
 6
-00:00:19.433 --> 00:00:20.056
+00:00:20.733 --> 00:00:21.356
 to predict.
 
 7
-00:00:20.306 --> 00:00:24.474
+00:00:21.806 --> 00:00:25.974
 Picture a hospital predicting which newly
 admitted patients have pneumonia.
 
 8
-00:00:24.724 --> 00:00:28.036
+00:00:26.424 --> 00:00:29.736
 One column records whether the
 patient got an antibiotic.
 
 9
-00:00:28.286 --> 00:00:33.046
+00:00:30.186 --> 00:00:34.946
 But antibiotics are prescribed after the
 diagnosis, so that column carries the
 
 10
-00:00:33.046 --> 00:00:34.755
+00:00:34.946 --> 00:00:36.655
 answer back from the future.
 
 11
-00:00:36.055 --> 00:00:40.135
+00:00:38.855 --> 00:00:42.935
 Or you predict which customers will
 close their accounts next month.
 
 12
-00:00:40.385 --> 00:00:45.037
+00:00:43.385 --> 00:00:48.037
 A column counts their service calls next
 month, and that number doesn't exist yet.
 
 13
-00:00:45.287 --> 00:00:46.935
+00:00:48.487 --> 00:00:50.135
 Both are target leakage.
 
 14
-00:00:47.635 --> 00:00:52.969
+00:00:51.735 --> 00:00:57.069
 So ask one question of every feature: at the
 moment I need this prediction, would
 
 15
-00:00:52.969 --> 00:00:54.615
+00:00:57.069 --> 00:00:58.715
 this value already exist?
 
 16
-00:00:54.865 --> 00:00:58.667
+00:00:59.165 --> 00:01:02.967
 You might be wondering how a future
 value ends up in your table at all.
 
 17
-00:00:58.917 --> 00:01:03.892
+00:01:03.417 --> 00:01:08.392
 A dataset is assembled after the fact, and
 nothing in it marks when each column was
 
 18
-00:01:03.892 --> 00:01:04.432
+00:01:08.392 --> 00:01:08.932
 recorded.
 
 19
-00:01:05.132 --> 00:01:09.779
+00:01:10.532 --> 00:01:15.179
 A correlation with the target above zero
 point nine five is a useful alarm.
 
 20
-00:01:10.029 --> 00:01:15.396
+00:01:15.629 --> 00:01:20.996
 In our housing data nothing trips it: the
 strongest feature, median income, sits at
 
 21
-00:01:15.396 --> 00:01:17.077
+00:01:20.996 --> 00:01:22.677
 zero point six eight five.
 
 22
-00:01:17.327 --> 00:01:22.600
+00:01:23.127 --> 00:01:28.400
 But a leaking feature can have a modest
 correlation too, so the alarm is not the
 
 23
-00:01:22.600 --> 00:01:24.511
+00:01:28.400 --> 00:01:30.311
 test: the timing question is.
 
 24
-00:01:25.211 --> 00:01:28.416
+00:01:31.911 --> 00:01:35.116
 The second kind of leak is
 train-test contamination.
 
 25
-00:01:28.666 --> 00:01:33.802
+00:01:35.566 --> 00:01:40.702
 Standardize every row before you split, and
 the mean and standard deviation carry a
 
 26
-00:01:33.802 --> 00:01:36.091
+00:01:40.702 --> 00:01:42.991
 trace of the test rows into training.
 
 27
-00:01:36.341 --> 00:01:41.601
+00:01:43.441 --> 00:01:48.701
 The fix is the order: split first,
 preprocess second, model third.
 
 28
-00:01:41.851 --> 00:01:46.065
+00:01:49.151 --> 00:01:53.365
 Fit the scaler on the training rows
 only, then apply it to the rest.
 
 29
-00:01:47.365 --> 00:01:52.352
+00:01:55.565 --> 00:02:00.552
 A leaking model makes a promise the real
 world can't keep, so check the clock on
 
 30
-00:01:52.352 --> 00:01:54.284
+00:02:00.552 --> 00:02:02.484
 every feature, and split first.
 
 31
-00:01:54.534 --> 00:01:56.002
+00:02:02.934 --> 00:02:04.402
 See you in the next video.

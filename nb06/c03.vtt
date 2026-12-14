@@ -1,143 +1,143 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.610
+00:00:01.000 --> 00:00:05.810
 Before any software clears a patient, the
 Health Department's chief medical officer
 
 2
-00:00:05.610 --> 00:00:08.624
+00:00:05.810 --> 00:00:08.824
 wants to know how often it
 would send a cancer home.
 
 3
-00:00:08.874 --> 00:00:14.079
+00:00:09.274 --> 00:00:14.479
 To answer her, MedScreen needs a
 probability that a tumor is benign: a number
 
 4
-00:00:14.079 --> 00:00:15.499
+00:00:14.479 --> 00:00:15.899
 between zero and one.
 
 5
-00:00:16.199 --> 00:00:21.302
+00:00:17.499 --> 00:00:22.602
 Think of that probability as a corridor, with
 a floor at zero and a ceiling at one.
 
 6
-00:00:21.552 --> 00:00:25.916
+00:00:23.052 --> 00:00:27.416
 Draw a straight line through it, the way
 you would for a price, and it bursts
 
 7
-00:00:25.916 --> 00:00:26.993
+00:00:27.416 --> 00:00:28.493
 through both walls.
 
 8
-00:00:27.243 --> 00:00:32.109
+00:00:28.943 --> 00:00:33.809
 It can say one point five, or minus zero
 point three, and neither one is a
 
 9
-00:00:32.109 --> 00:00:32.898
+00:00:33.809 --> 00:00:34.598
 probability.
 
 10
-00:00:33.598 --> 00:00:38.157
+00:00:36.198 --> 00:00:40.757
 So logistic regression doesn't bend the
 line; it stretches the corridor.
 
 11
-00:00:38.407 --> 00:00:43.847
+00:00:41.207 --> 00:00:46.647
 First, switch to the odds: the probability of
 benign divided by the probability of
 
 12
-00:00:43.847 --> 00:00:44.510
+00:00:46.647 --> 00:00:47.310
 malignant.
 
 13
-00:00:44.760 --> 00:00:50.374
+00:00:47.760 --> 00:00:53.374
 Odds of four mean benign is four times as
 likely, and the ceiling lifts away toward
 
 14
-00:00:50.374 --> 00:00:50.983
+00:00:53.374 --> 00:00:53.983
 infinity.
 
 15
-00:00:51.233 --> 00:00:55.041
+00:00:54.433 --> 00:00:58.241
 Then take the logarithm of the odds,
 and the floor drops away too.
 
 16
-00:00:55.291 --> 00:01:00.127
+00:00:58.691 --> 00:01:03.527
 On this log-odds scale, a straight line built
 from the thirty cell measurements fits
 
 17
-00:01:00.127 --> 00:01:00.645
+00:01:03.527 --> 00:01:04.045
 anywhere.
 
 18
-00:01:01.345 --> 00:01:02.760
+00:01:05.645 --> 00:01:07.060
 Now release the stretch.
 
 19
-00:01:03.010 --> 00:01:08.109
+00:01:07.510 --> 00:01:12.609
 The corridor snaps back to zero and one,
 and the straight line bends into an
 
 20
-00:01:08.109 --> 00:01:09.518
+00:01:12.609 --> 00:01:14.018
 S-curve: the sigmoid.
 
 21
-00:01:09.768 --> 00:01:14.972
+00:01:14.468 --> 00:01:19.672
 A log-odds of zero lands at exactly zero
 point five, the point of maximum
 
 22
-00:01:14.972 --> 00:01:15.828
+00:01:19.672 --> 00:01:20.528
 uncertainty.
 
 23
-00:01:16.078 --> 00:01:22.026
+00:01:20.978 --> 00:01:26.926
 Far to the right, the probability nears one, a
 confident benign; far to the left, it
 
 24
-00:01:22.026 --> 00:01:24.434
+00:01:26.926 --> 00:01:29.334
 nears zero, a confident malignant.
 
 25
-00:01:25.134 --> 00:01:30.792
+00:01:30.934 --> 00:01:36.592
 With more than two classes, say four tumor
 stages, the same idea is called softmax.
 
 26
-00:01:31.042 --> 00:01:36.084
+00:01:37.042 --> 00:01:42.084
 Each stage gets its own score, and softmax
 shares one whole unit of probability
 
 27
-00:01:36.084 --> 00:01:38.765
+00:01:42.084 --> 00:01:44.765
 among them, never leaving a stage at zero.
 
 28
-00:01:39.015 --> 00:01:42.881
+00:01:45.215 --> 00:01:49.081
 With only two classes, softmax
 is exactly the sigmoid.
 
 29
-00:01:44.381 --> 00:01:49.139
+00:01:51.481 --> 00:01:56.239
 Logistic regression fits a straight line to
 the log-odds, and the sigmoid turns it
 
 30
-00:01:49.139 --> 00:01:51.402
+00:01:56.239 --> 00:01:58.502
 back into a probability you can act on.
 
 31
-00:01:51.652 --> 00:01:53.120
+00:01:58.952 --> 00:02:00.420
 See you in the next video.

@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
       <source src="c04.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
       Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts median house values, and a model</p><p>only does arithmetic: it takes numbers, nothing else.</p><p>The census table is all numbers, but if HomeValue&#x27;s next file has words or dates,</p><p>each one needs a translation first.</p><p>You&#x27;ve met the first translation already: a property type, condo, house, or</p><p>townhome, fans out into three columns of zeros and ones.</p><p>That&#x27;s one-hot encoding, and it fits a column with fewer than about twenty different</p><p>values.</p><p>If a brand-new property type shows up at prediction time, it gets all zeros instead</p><p>of crashing the pricing tool.</p><p>Some categories have a natural order, like a condition rating of low, medium, or</p><p>high.</p><p>There, one column is enough: an ordinal encoder keeps the ranking and writes zero,</p><p>one, two.</p><p>You spell out the order yourself, so low comes before medium, and medium before</p><p>high.</p><p>A listing date looks like a number, but to a model it&#x27;s a string of characters.</p><p>So you take it apart into plain numbers: the year, the month, the day of the week, a</p><p>weekend flag, and the quarter.</p><p>Then you drop the original date column, because the pipeline can&#x27;t process it.</p><p>You might be wondering where the new columns go: they&#x27;re plain numbers now, so they</p><p>ride the numeric lane, like median income or house age.</p><p>So here&#x27;s the rule of thumb: convert dates to numbers before you build the pipeline,</p><p>then drop the original column.</p><p>Short lists of words fan out into zeros and ones, ordered words become a ranking,</p><p>and free text has its own word-counting tools.</p><p>Every column has to become a number before the model can learn from it, and the kind</p><p>of column tells you which translation to use.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

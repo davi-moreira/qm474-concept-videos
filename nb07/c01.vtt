@@ -1,115 +1,115 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.360
+00:00:01.000 --> 00:00:05.560
 Your screening model, MedScreen, gets
 ninety-five point six percent of its
 
 2
-00:00:05.360 --> 00:00:06.962
+00:00:05.560 --> 00:00:07.162
 validation patients right.
 
 3
-00:00:07.212 --> 00:00:12.218
+00:00:07.612 --> 00:00:12.618
 The State Health Department's chief medical
 officer asks a different question: how
 
 4
-00:00:12.218 --> 00:00:14.232
+00:00:12.618 --> 00:00:14.632
 many malignant cases did we miss?
 
 5
-00:00:14.932 --> 00:00:20.162
+00:00:16.232 --> 00:00:21.462
 Accuracy is one number sitting on top of a
 hundred and fourteen patients, so let's
 
 6
-00:00:20.162 --> 00:00:20.672
+00:00:21.462 --> 00:00:21.972
 lift it.
 
 7
-00:00:20.922 --> 00:00:23.683
+00:00:22.422 --> 00:00:25.183
 Most were called correctly,
 and five were not.
 
 8
-00:00:24.383 --> 00:00:29.136
+00:00:26.783 --> 00:00:31.536
 Three of the five are healthy patients
 sent for a biopsy they didn't need:
 
 9
-00:00:29.136 --> 00:00:31.256
+00:00:31.536 --> 00:00:33.656
 stressful, but they go home fine.
 
 10
-00:00:31.506 --> 00:00:36.771
+00:00:34.106 --> 00:00:39.371
 Two are malignant tumors that were cleared as
 benign, and a missed cancer can cost a
 
 11
-00:00:36.771 --> 00:00:37.171
+00:00:39.371 --> 00:00:39.771
 life.
 
 12
-00:00:37.334 --> 00:00:41.423
+00:00:40.134 --> 00:00:44.223
 Accuracy counts all five the
 same way: one error each.
 
 13
-00:00:42.623 --> 00:00:47.437
+00:00:46.323 --> 00:00:51.137
 Now picture a model that learns nothing: a
 rubber stamp that says benign for
 
 14
-00:00:47.437 --> 00:00:48.007
+00:00:51.137 --> 00:00:51.707
 everyone.
 
 15
-00:00:48.257 --> 00:00:52.772
+00:00:52.157 --> 00:00:56.672
 On data like ours it's still right about
 sixty-three percent of the time, because
 
 16
-00:00:52.772 --> 00:00:54.779
+00:00:56.672 --> 00:00:58.679
 that's the share of benign patients.
 
 17
-00:00:55.029 --> 00:00:57.458
+00:00:59.129 --> 00:01:01.558
 And it misses every single cancer.
 
 18
-00:00:58.158 --> 00:01:03.083
+00:01:03.158 --> 00:01:08.083
 Make cancer rarer, say five patients in
 a hundred, and watch the stamp.
 
 19
-00:01:03.333 --> 00:01:08.736
+00:01:08.533 --> 00:01:13.936
 Its accuracy climbs to about ninety-five
 percent, and it still catches no cancer at
 
 20
-00:01:08.736 --> 00:01:09.136
+00:01:13.936 --> 00:01:14.336
 all.
 
 21
-00:01:09.246 --> 00:01:14.335
+00:01:14.646 --> 00:01:19.735
 That's the accuracy paradox: the rarer the
 cases that matter, the better doing
 
 22
-00:01:14.335 --> 00:01:15.248
+00:01:19.735 --> 00:01:20.648
 nothing looks.
 
 23
-00:01:16.548 --> 00:01:22.014
+00:01:22.848 --> 00:01:28.314
 So never report accuracy on its own: put
 beside it a number about the errors that
 
 24
-00:01:22.014 --> 00:01:25.185
+00:01:28.314 --> 00:01:31.485
 matter, like two of
 forty-three cancers missed.
 
 25
-00:01:25.435 --> 00:01:26.904
+00:01:31.935 --> 00:01:33.404
 See you in the next video.

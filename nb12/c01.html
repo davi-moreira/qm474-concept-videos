@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
       <source src="c01.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
       Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO asked what happens to the single tree if you retrain it on next</p><p>month&#x27;s data.</p><p>The review board at MedScreen asked the same, and the honest answer is a different</p><p>tree.</p><p>Picture a HomeValue analyst asking ten colleagues to estimate one neighborhood&#x27;s</p><p>house value.</p><p>Each works from a different set of comparable sales, so every estimate is noisy.</p><p>Average all ten, and much of the noise cancels out.</p><p>That&#x27;s bagging, short for bootstrap aggregating: each colleague becomes a tree, and</p><p>the bootstrap deals each tree its own data.</p><p>Draw a row, copy it, and put it back, until the sample is as large as the original.</p><p>With three rows, one sample can hold row three twice and never see row two.</p><p>On a full training set, about sixty-three percent of the rows land in any one</p><p>sample, some more than once.</p><p>The other thirty-seven percent or so are left out of it: set them aside for now.</p><p>Earlier in the course the bootstrap showed how stable a ranking was; here it builds</p><p>different trees on purpose.</p><p>Fit one tree on each sample, and each tree draws its own wobbly answer.</p><p>Average the trees for a price, or take the majority vote for a diagnosis.</p><p>The trees share most of their rows, so averaging helps less than it would for</p><p>independent estimates, but more trees still means less wobble.</p><p>Here&#x27;s the real thing: one measurement from MedScreen&#x27;s four hundred fifty-five</p><p>training patients, bootstrapped five times.</p><p>The five curves hug the original, similar but not identical, so a different tree</p><p>fits each one.</p><p>The bootstrap creates the diversity, averaging turns it into stability, and the cost</p><p>is that no single flowchart is left to read.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

@@ -1,137 +1,137 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.780
+00:00:01.000 --> 00:00:06.980
 HomeValue's CEO asked what drives prices, and
 you've just tested one idea: a ninth
 
 2
-00:00:06.780 --> 00:00:08.822
+00:00:06.980 --> 00:00:09.022
 feature, income times rooms.
 
 3
-00:00:09.072 --> 00:00:12.881
+00:00:09.472 --> 00:00:13.281
 The validation score went up, so
 shouldn't HomeValue keep it?
 
 4
-00:00:13.581 --> 00:00:16.117
+00:00:14.881 --> 00:00:17.417
 Picture a photo finish between two models.
 
 5
-00:00:16.367 --> 00:00:22.043
+00:00:17.867 --> 00:00:23.543
 The eight-feature model HomeValue already runs
 scores zero point six one six nine;
 
 6
-00:00:22.043 --> 00:00:26.127
+00:00:23.543 --> 00:00:27.627
 the nine-feature challenger, zero
 point six one eight four.
 
 7
-00:00:26.377 --> 00:00:31.842
+00:00:28.077 --> 00:00:33.542
 The challenger is ahead by zero point zero
 zero one six of R squared: a hair.
 
 8
-00:00:32.542 --> 00:00:35.850
+00:00:35.142 --> 00:00:38.450
 Now pull the camera back, and look
 at the finish line itself.
 
 9
-00:00:36.100 --> 00:00:40.726
+00:00:38.900 --> 00:00:43.526
 It's one validation split: four thousand one
 hundred twenty-eight block groups that
 
 10
-00:00:40.726 --> 00:00:42.008
+00:00:43.526 --> 00:00:44.808
 happened to land there.
 
 11
-00:00:42.258 --> 00:00:46.441
+00:00:45.258 --> 00:00:49.441
 A different draw would lay down a different
 line, and one split can't tell you
 
 12
-00:00:46.441 --> 00:00:48.747
+00:00:49.441 --> 00:00:51.747
 whether a gain that small
 would survive it.
 
 13
-00:00:49.447 --> 00:00:54.420
+00:00:53.347 --> 00:00:58.320
 So the model that scores best on one split
 gets a careful name: the validation
 
 14
-00:00:54.420 --> 00:00:54.866
+00:00:58.320 --> 00:00:58.766
 leader.
 
 15
-00:00:55.116 --> 00:01:00.420
+00:00:59.216 --> 00:01:04.520
 That's a nomination, not a verdict: it earns a
 ribbon, and the trophy stays in its
 
 16
-00:01:00.420 --> 00:01:00.820
+00:01:04.520 --> 00:01:04.920
 case.
 
 17
-00:01:01.443 --> 00:01:06.776
+00:01:06.443 --> 00:01:11.776
 And a ninth feature isn't free: it's one more
 column to build, explain and monitor.
 
 18
-00:01:07.026 --> 00:01:11.819
+00:01:12.226 --> 00:01:17.019
 So the simpler model the business already
 runs, the incumbent, keeps its desk.
 
 19
-00:01:12.519 --> 00:01:17.101
+00:01:18.619 --> 00:01:23.201
 What opens the case is a fair comparison
 that shows a gain worth the switch.
 
 20
-00:01:17.351 --> 00:01:22.363
+00:01:23.651 --> 00:01:28.663
 That means cross-validation, on the same
 folds for both models, against a margin
 
 21
-00:01:22.363 --> 00:01:24.869
+00:01:28.663 --> 00:01:31.169
 declared in advance, and it comes later.
 
 22
-00:01:25.569 --> 00:01:28.809
+00:01:32.769 --> 00:01:36.009
 The same habit covers every
 strategy you'll compare here.
 
 23
-00:01:29.059 --> 00:01:34.037
+00:01:36.459 --> 00:01:41.437
 Eight features that trust the raw
 measurements, nine that add domain knowledge,
 
 24
-00:01:34.037 --> 00:01:38.951
+00:01:41.437 --> 00:01:46.351
 forty-four built by brute force: three
 stances on the bias-variance trade-off.
 
 25
-00:01:39.201 --> 00:01:44.227
+00:01:46.801 --> 00:01:51.827
 Whichever scores best on this one split is
 the validation leader: a nominee, and
 
 26
-00:01:44.227 --> 00:01:45.044
+00:01:51.827 --> 00:01:52.644
 nothing more.
 
 27
-00:01:45.744 --> 00:01:50.629
+00:01:54.244 --> 00:01:59.129
 Train R squared can lie; validation scores
 nominate candidates, and a fair
 
 28
-00:01:50.629 --> 00:01:51.883
+00:01:59.129 --> 00:02:00.383
 comparison decides.
 
 29
-00:01:52.133 --> 00:01:53.601
+00:02:00.833 --> 00:02:02.301
 See you in the next video.

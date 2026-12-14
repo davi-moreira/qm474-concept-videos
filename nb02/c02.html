@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
       <source src="c02.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
       Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c03.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts median house values, and the data</p><p>team wants preprocessing that survives every future file.</p><p>Different kinds of columns need different preparation, so one tool sorts them: the</p><p>column transformer.</p><p>First, the code reads each column&#x27;s type, so you never type a list of names by hand.</p><p>Numbers switch onto one lane, and text columns onto another.</p><p>Here, all eight housing features are numbers, so all of them take the numeric lane.</p><p>On the numeric lane, the first station fills any missing value, because scikit-learn</p><p>models crash on a gap.</p><p>The second station rescales.</p><p>Median income runs from zero to about fifteen, while population runs up to about</p><p>thirty-five thousand.</p><p>After standardizing, every feature has a mean near zero and a standard deviation</p><p>near one.</p><p>Now no feature can sway a model just because its numbers are bigger.</p><p>The categorical lane is idle for now, because this table has zero text columns.</p><p>But picture a future client file with a property type: condo, house, or townhome.</p><p>The first station fills a gap with the word missing.</p><p>Then one-hot encoding turns that one column into three columns of zeros and ones,</p><p>because models need numbers, not words.</p><p>One more path: any column you didn&#x27;t list falls through and is dropped.</p><p>That&#x27;s a safety net: it keeps the target, the house value itself, from slipping in</p><p>among the features.</p><p>Here&#x27;s the same junction as you&#x27;ll see it in the notebook.</p><p>The lane named num is an imputer, then a scaler; the lane named cat is an imputer,</p><p>then an encoder; and the remainder is dropped.</p><p>Eight numeric features and zero categorical: design for the messy file you&#x27;ll get,</p><p>and benefit from the clean one you have.</p><p>The column transformer gives every kind of column its own lane, inside one object</p><p>you can reuse.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

@@ -1,136 +1,136 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:04.969
+00:00:01.000 --> 00:00:05.169
 HomeValue's CEO wants one number for how
 much of the difference between
 
 2
-00:00:04.969 --> 00:00:06.907
+00:00:05.169 --> 00:00:07.107
 neighborhoods the model captures.
 
 3
-00:00:07.157 --> 00:00:11.317
+00:00:07.557 --> 00:00:11.717
 That number is R squared, and
 I read it as a tank.
 
 4
-00:00:12.017 --> 00:00:16.584
+00:00:13.317 --> 00:00:17.884
 Start with the laziest forecaster: one who
 says the same value for every block
 
 5
-00:00:16.584 --> 00:00:19.102
+00:00:17.884 --> 00:00:20.402
 group, the mean of the
 rows you're scoring.
 
 6
-00:00:19.352 --> 00:00:23.280
+00:00:20.852 --> 00:00:24.780
 Square each miss, pour the squares
 in, and the tank is full.
 
 7
-00:00:23.980 --> 00:00:28.343
+00:00:26.380 --> 00:00:30.743
 Now let the model predict instead, and
 its smaller misses drain the tank.
 
 8
-00:00:28.593 --> 00:00:31.475
+00:00:31.193 --> 00:00:34.075
 What's left is the model's
 own squared error.
 
 9
-00:00:31.725 --> 00:00:36.388
+00:00:34.525 --> 00:00:39.188
 R squared is the share that drained away:
 the share of the variation the model
 
 10
-00:00:36.388 --> 00:00:37.165
+00:00:39.188 --> 00:00:39.965
 accounts for.
 
 11
-00:00:37.865 --> 00:00:42.979
+00:00:41.565 --> 00:00:46.679
 On the validation rows, the linear model you'll
 fit scores zero point six one seven.
 
 12
-00:00:43.229 --> 00:00:47.853
+00:00:47.129 --> 00:00:51.753
 Its squared error is about sixty-two percent
 lower than predicting the validation
 
 13
-00:00:47.853 --> 00:00:49.394
+00:00:51.753 --> 00:00:53.294
 mean for every block group.
 
 14
-00:00:49.644 --> 00:00:53.581
+00:00:53.744 --> 00:00:57.681
 The other thirty-eight percent stays in
 the tank, and some of it may not be
 
 15
-00:00:53.581 --> 00:00:55.629
+00:00:57.681 --> 00:00:59.729
 predictable from these features at all.
 
 16
-00:00:56.329 --> 00:01:01.256
+00:01:01.329 --> 00:01:06.256
 An empty tank is one: perfect predictions,
 which never happens in practice.
 
 17
-00:01:01.506 --> 00:01:05.235
+00:01:06.706 --> 00:01:10.435
 A full tank is zero: no better
 than predicting that mean.
 
 18
-00:01:05.485 --> 00:01:10.828
+00:01:10.885 --> 00:01:16.228
 Predictions worse than that mean make the tank
 overflow, and R squared drops below
 
 19
-00:01:10.828 --> 00:01:11.228
+00:01:16.228 --> 00:01:16.628
 zero.
 
 20
-00:01:11.854 --> 00:01:15.371
+00:01:18.154 --> 00:01:21.671
 You might be wondering how something
 called squared can be negative.
 
 21
-00:01:15.621 --> 00:01:20.705
+00:01:22.121 --> 00:01:27.205
 It's one minus a ratio, and the ratio passes
 one when your squared error is bigger
 
 22
-00:01:20.705 --> 00:01:22.379
+00:01:27.205 --> 00:01:28.879
 than the lazy forecaster's.
 
 23
-00:01:22.629 --> 00:01:27.152
+00:01:29.329 --> 00:01:33.852
 It even happens to baselines built on the
 training data, because validation is
 
 24
-00:01:27.152 --> 00:01:28.776
+00:01:33.852 --> 00:01:35.476
 scored against its own mean.
 
 25
-00:01:29.026 --> 00:01:34.251
+00:01:35.926 --> 00:01:41.150
 The mean baseline lands a hair below zero,
 and the median baseline at about minus
 
 26
-00:01:34.251 --> 00:01:35.605
+00:01:41.150 --> 00:01:42.505
 zero point zero five.
 
 27
-00:01:36.305 --> 00:01:41.780
+00:01:44.105 --> 00:01:49.580
 So R squared is how much of the lazy forecast's
 squared error your model removed, on
 
 28
-00:01:41.780 --> 00:01:43.084
+00:01:49.580 --> 00:01:50.884
 the rows you scored.
 
 29
-00:01:43.334 --> 00:01:44.803
+00:01:51.334 --> 00:01:52.803
 See you in the next video.

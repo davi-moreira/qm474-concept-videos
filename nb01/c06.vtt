@@ -1,125 +1,125 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.224
+00:00:01.000 --> 00:00:06.424
 HomeValue's CEO asks a fair question: why not
 keep adding features until the price
 
 2
-00:00:06.224 --> 00:00:08.407
+00:00:06.424 --> 00:00:08.607
 estimate is as good as it can be?
 
 3
-00:00:08.657 --> 00:00:11.748
+00:00:09.057 --> 00:00:12.148
 It sounds right, and here's
 why it often isn't.
 
 4
-00:00:12.448 --> 00:00:17.347
+00:00:13.748 --> 00:00:18.647
 Picture one hundred neighborhoods spread
 evenly along a single feature, on a scale
 
 5
-00:00:17.347 --> 00:00:18.840
+00:00:18.647 --> 00:00:20.140
 from zero to one hundred.
 
 6
-00:00:19.090 --> 00:00:23.329
+00:00:20.590 --> 00:00:24.829
 To price a new home, a nearest-neighbor
 method averages the ten percent of
 
 7
-00:00:23.329 --> 00:00:25.219
+00:00:24.829 --> 00:00:26.719
 neighborhoods most similar to it.
 
 8
-00:00:25.469 --> 00:00:30.234
+00:00:27.169 --> 00:00:31.934
 With one feature that's easy: reach five units
 to each side, and you've caught ten
 
 9
-00:00:30.234 --> 00:00:30.699
+00:00:31.934 --> 00:00:32.399
 of them.
 
 10
-00:00:31.399 --> 00:00:35.206
+00:00:33.999 --> 00:00:37.806
 Now add a second feature, and the
 line unfolds into a square.
 
 11
-00:00:35.456 --> 00:00:40.586
+00:00:38.256 --> 00:00:43.386
 The same hundred points have far more room, so
 that small reach now catches almost
 
 12
-00:00:40.586 --> 00:00:41.024
+00:00:43.386 --> 00:00:43.824
 nobody.
 
 13
-00:00:41.274 --> 00:00:46.018
+00:00:44.274 --> 00:00:49.018
 To hold ten percent again, the circle needs
 a radius of about eighteen units.
 
 14
-00:00:46.718 --> 00:00:51.243
+00:00:50.618 --> 00:00:55.143
 Keep adding features, and with ten of them
 the neighborhood has to reach about
 
 15
-00:00:51.243 --> 00:00:53.390
+00:00:55.143 --> 00:00:57.290
 seventy-two units in every direction.
 
 16
-00:00:53.640 --> 00:00:57.105
+00:00:57.740 --> 00:01:01.205
 That's close to three quarters of
 each feature's whole range.
 
 17
-00:00:57.355 --> 00:01:01.650
+00:01:01.655 --> 00:01:05.950
 Your nearest neighbors aren't near at all, so
 you'd be pricing a home from places
 
 18
-00:01:01.650 --> 00:01:03.028
+00:01:05.950 --> 00:01:07.328
 that look nothing like it.
 
 19
-00:01:04.328 --> 00:01:08.588
+00:01:09.528 --> 00:01:13.788
 You might be wondering whether extra
 features always hurt. They don't.
 
 20
-00:01:08.838 --> 00:01:14.119
+00:01:14.238 --> 00:01:19.519
 A linear model assumes a shape, so a hundred
 rows and ten features can be workable.
 
 21
-00:01:14.369 --> 00:01:19.292
+00:01:19.969 --> 00:01:24.892
 But methods that rely on nearby points need
 exponentially more data with every
 
 22
-00:01:19.292 --> 00:01:20.302
+00:01:24.892 --> 00:01:25.902
 feature you add.
 
 23
-00:01:21.002 --> 00:01:25.960
+00:01:27.502 --> 00:01:32.460
 So in this course, you'll choose features on
 purpose, keeping the ones that carry
 
 24
-00:01:25.960 --> 00:01:26.389
+00:01:32.460 --> 00:01:32.889
 signal.
 
 25
-00:01:26.639 --> 00:01:31.901
+00:01:33.339 --> 00:01:38.601
 Every new feature opens more empty space to
 fill, so more features do not always
 
 26
-00:01:31.901 --> 00:01:33.480
+00:01:38.601 --> 00:01:40.180
 mean better predictions.
 
 27
-00:01:33.730 --> 00:01:35.198
+00:01:40.630 --> 00:01:42.098
 See you in the next video.

@@ -1,146 +1,146 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.648
+00:00:01.000 --> 00:00:05.848
 TechCorp's chief human resources officer wants
 employees at risk of leaving flagged
 
 2
-00:00:05.648 --> 00:00:08.159
+00:00:05.848 --> 00:00:08.359
 early, before they're
 already out the door.
 
 3
-00:00:08.409 --> 00:00:13.538
+00:00:08.809 --> 00:00:13.938
 The data on two thousand employees holds
 something you haven't handled yet: columns
 
 4
-00:00:13.538 --> 00:00:14.094
+00:00:13.938 --> 00:00:14.494
 of words.
 
 5
-00:00:14.794 --> 00:00:19.746
+00:00:16.094 --> 00:00:21.046
 A model only does arithmetic, so a word
 like Engineering stops it cold.
 
 6
-00:00:19.996 --> 00:00:24.964
+00:00:21.496 --> 00:00:26.464
 You've already built the fix: a sorting gate
 that sends number columns down one line
 
 7
-00:00:24.964 --> 00:00:28.513
+00:00:26.464 --> 00:00:30.013
 to be rescaled, and text columns
 down another to be encoded.
 
 8
-00:00:28.763 --> 00:00:31.557
+00:00:30.463 --> 00:00:33.257
 Until now, that second line sat idle.
 
 9
-00:00:32.257 --> 00:00:37.836
+00:00:34.857 --> 00:00:40.436
 Now it has real work: each text column
 unfolds into a row of on-off switches, one
 
 10
-00:00:37.836 --> 00:00:42.037
+00:00:40.436 --> 00:00:44.637
 per category, with exactly one
 switched on for each employee.
 
 11
-00:00:42.287 --> 00:00:47.311
+00:00:45.087 --> 00:00:50.111
 Department becomes five switches, job
 level five, and remote status three.
 
 12
-00:00:47.561 --> 00:00:50.512
+00:00:50.561 --> 00:00:53.512
 Manager ID alone unfolds into eighty.
 
 13
-00:00:50.762 --> 00:00:55.941
+00:00:53.962 --> 00:00:59.141
 The switches join thirty-five rescaled number
 columns on one wide belt, and that
 
 14
-00:00:55.941 --> 00:00:57.301
+00:00:59.141 --> 00:01:00.501
 belt feeds the model.
 
 15
-00:00:58.601 --> 00:01:01.336
+00:01:02.701 --> 00:01:05.436
 Here's the part that matters
 inside cross-validation.
 
 16
-00:01:01.586 --> 00:01:06.813
+00:01:05.886 --> 00:01:11.113
 The whole machine is rebuilt for every fold:
 the averages used for rescaling, and
 
 17
-00:01:06.813 --> 00:01:11.007
+00:01:11.113 --> 00:01:15.307
 the list of categories, come from
 that fold's training rows only.
 
 18
-00:01:11.257 --> 00:01:16.264
+00:01:15.757 --> 00:01:20.764
 The held-out rows just pass through, and a
 category the encoder never met gets every
 
 19
-00:01:16.264 --> 00:01:18.589
+00:01:20.764 --> 00:01:23.089
 switch off instead of jamming the line.
 
 20
-00:01:18.839 --> 00:01:22.701
+00:01:23.539 --> 00:01:27.401
 So nothing the pipeline learns is
 touched by the rows that score it.
 
 21
-00:01:23.401 --> 00:01:27.837
+00:01:29.001 --> 00:01:33.437
 Five folds give five scores, on the
 sixteen hundred training employees.
 
 22
-00:01:28.087 --> 00:01:33.565
+00:01:33.887 --> 00:01:39.365
 They average zero point seven six six three,
 with a standard deviation of zero point
 
 23
-00:01:33.565 --> 00:01:34.804
+00:01:39.365 --> 00:01:40.604
 zero two two three.
 
 24
-00:01:35.054 --> 00:01:40.023
+00:01:41.054 --> 00:01:46.023
 A guess that carries no information scores
 zero point five, so this is solidly
 
 25
-00:01:40.023 --> 00:01:41.934
+00:01:46.023 --> 00:01:47.934
 better than managers guessing.
 
 26
-00:01:42.184 --> 00:01:47.377
+00:01:48.384 --> 00:01:53.577
 That makes this pipeline TechCorp's current
 champion: every new idea has to beat it
 
 27
-00:01:47.377 --> 00:01:48.941
+00:01:53.577 --> 00:01:55.141
 on these same five folds.
 
 28
-00:01:50.041 --> 00:01:54.005
+00:01:57.141 --> 00:02:01.105
 Keep an eye on that eighty-switch column,
 because it's going to matter a lot.
 
 29
-00:01:54.255 --> 00:01:59.757
+00:02:01.555 --> 00:02:07.057
 Put scaling and encoding inside one pipeline,
 and every fold learns its own, so the
 
 30
-00:01:59.757 --> 00:02:01.547
+00:02:07.057 --> 00:02:08.847
 score is one you can trust.
 
 31
-00:02:01.797 --> 00:02:03.265
+00:02:09.297 --> 00:02:10.765
 See you in the next video.

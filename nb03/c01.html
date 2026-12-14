@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
       <source src="c01.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
       Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asks a simple question: how far off are our predictions?</p><p>There are two honest answers, and they average the very same misses in different</p><p>ways.</p><p>Picture every miss as a stick: the gap between the model&#x27;s estimate and the recorded</p><p>value.</p><p>Lay the sticks end to end, then cut that line into equal pieces, one for each</p><p>prediction.</p><p>One piece is the mean absolute error: on average, how far off is the estimate?</p><p>Every dollar counts the same: one forty-thousand-dollar miss adds exactly as much as</p><p>two twenty-thousand-dollar misses.</p><p>The root mean squared error asks a different question: how big are our misses when</p><p>the large ones count extra?</p><p>This time, build a square on every stick.</p><p>Now one forty-thousand-dollar miss adds as much as four twenty-thousand-dollar</p><p>misses.</p><p>Pool all that area and share it out equally, as if every miss were the same size.</p><p>The side of that average square is the root mean squared error, and taking the</p><p>square root brings you back to dollars.</p><p>Now the real numbers: the linear regression you&#x27;ll fit, scored on the validation</p><p>block groups.</p><p>The mean absolute error is about fifty-three thousand dollars, and the root mean</p><p>squared error is about seventy-two thousand.</p><p>The second is never smaller than the first, and they&#x27;re equal only when every miss</p><p>is the same size.</p><p>So the gap tells you the misses vary in size, but not which block groups are missed</p><p>badly.</p><p>You might be wondering: will a new estimate land within seventy-two thousand dollars</p><p>of the actual value?</p><p>No: it summarizes all the validation block groups, and it isn&#x27;t a range for any</p><p>single prediction.</p><p>So which one fits? Ask what a miss costs you.</p><p>If the cost grows in step with the miss, the mean absolute error fits.</p><p>If doubling the miss makes it four times as costly, the squared version fits.</p><p>Real costs rarely follow either exactly, so treat the squared version as a stand-in</p><p>for big misses deserving extra weight.</p><p>Same misses, two averages: one treats every dollar alike, the other lets big misses</p><p>count extra.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

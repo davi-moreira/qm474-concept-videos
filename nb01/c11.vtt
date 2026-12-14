@@ -1,156 +1,156 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.125
+00:00:01.000 --> 00:00:06.325
 Before HomeValue's CEO can trust any estimate,
 you need to know the data behind it.
 
 2
-00:00:06.375 --> 00:00:11.928
+00:00:06.775 --> 00:00:12.328
 That's exploratory data analysis: looking at
 the data, in tables and above all in
 
 3
-00:00:11.928 --> 00:00:14.053
+00:00:12.328 --> 00:00:14.453
 plots, before fitting anything.
 
 4
-00:00:14.753 --> 00:00:19.472
+00:00:16.053 --> 00:00:20.772
 You explore the training rows only: twelve
 thousand three hundred eighty-four of
 
 5
-00:00:19.472 --> 00:00:19.872
+00:00:20.772 --> 00:00:21.172
 them.
 
 6
-00:00:20.017 --> 00:00:24.516
+00:00:21.517 --> 00:00:26.016
 The validation and test rows stay in the
 dark, because they will judge the model
 
 7
-00:00:24.516 --> 00:00:24.916
+00:00:26.016 --> 00:00:26.416
 later.
 
 8
-00:00:25.103 --> 00:00:30.696
+00:00:26.803 --> 00:00:32.396
 That has a real price: the most extreme
 occupancy value in the whole table landed in
 
 9
-00:00:30.696 --> 00:00:32.826
+00:00:32.396 --> 00:00:34.526
 validation, so you never see it.
 
 10
-00:00:33.076 --> 00:00:38.259
+00:00:34.976 --> 00:00:40.159
 The answer is not to peek, but to build
 preprocessing that copes with values it has
 
 11
-00:00:38.259 --> 00:00:38.946
+00:00:40.159 --> 00:00:40.846
 never seen.
 
 12
-00:00:39.646 --> 00:00:45.170
+00:00:42.446 --> 00:00:47.970
 The audit makes four stops, and the first is
 types: all nine columns are numbers,
 
 13
-00:00:45.170 --> 00:00:46.397
+00:00:47.970 --> 00:00:49.197
 ready for a model.
 
 14
-00:00:46.647 --> 00:00:52.225
+00:00:49.647 --> 00:00:55.225
 Second, missing values: there are none, which
 is unusual for real business data.
 
 15
-00:00:52.925 --> 00:00:57.544
+00:00:56.825 --> 00:01:01.444
 Third, distributions: plot every
 column, starting with the target.
 
 16
-00:00:57.794 --> 00:01:02.649
+00:01:01.894 --> 00:01:06.749
 House values are right-skewed: the mean, two
 hundred six thousand dollars, sits
 
 17
-00:01:02.649 --> 00:01:05.844
+00:01:06.749 --> 00:01:09.944
 above the median, one hundred
 seventy-nine thousand.
 
 18
-00:01:06.094 --> 00:01:10.229
+00:01:10.394 --> 00:01:14.529
 And there's a spike at the far right,
 because the census capped values at five
 
 19
-00:01:10.229 --> 00:01:11.554
+00:01:14.529 --> 00:01:15.854
 hundred thousand dollars.
 
 20
-00:01:11.804 --> 00:01:15.115
+00:01:16.304 --> 00:01:19.615
 So expect the model to
 underpredict in wealthy areas.
 
 21
-00:01:15.815 --> 00:01:20.206
+00:01:21.215 --> 00:01:25.606
 Fourth, correlations: how each
 feature moves with the target.
 
 22
-00:01:20.456 --> 00:01:25.714
+00:01:26.056 --> 00:01:31.314
 Median income stands out at zero point six
 eight, far ahead of every other feature.
 
 23
-00:01:25.964 --> 00:01:30.150
+00:01:31.764 --> 00:01:35.950
 But a correlation only says two
 things move together, not why.
 
 24
-00:01:30.850 --> 00:01:36.019
+00:01:37.550 --> 00:01:42.719
 Last comes the leakage sniff test: is any
 feature secretly carrying the answer?
 
 25
-00:01:36.269 --> 00:01:41.342
+00:01:43.169 --> 00:01:48.242
 It flags a name that hints at the target,
 like price or value, and a correlation
 
 26
-00:01:41.342 --> 00:01:44.069
+00:01:48.242 --> 00:01:50.969
 with the target above zero
 point nine five.
 
 27
-00:01:44.319 --> 00:01:49.176
+00:01:51.419 --> 00:01:56.276
 It also flags a feature you wouldn't have at
 prediction time, and an I D column that
 
 28
-00:01:49.176 --> 00:01:50.332
+00:01:56.276 --> 00:01:57.432
 encodes the outcome.
 
 29
-00:01:50.582 --> 00:01:55.926
+00:01:57.882 --> 00:02:03.226
 Here the strongest correlation is income, at
 zero point six eight five, far below
 
 30
-00:01:55.926 --> 00:01:56.586
+00:02:03.226 --> 00:02:03.886
 that line.
 
 31
-00:01:56.836 --> 00:02:01.796
+00:02:04.336 --> 00:02:09.296
 The numbers raise no red flag, but you still
 read every feature name yourself.
 
 32
-00:02:02.496 --> 00:02:06.981
+00:02:10.896 --> 00:02:15.381
 Explore only the rows you train on, and
 sniff for leaks before you model.
 
 33
-00:02:07.231 --> 00:02:08.700
+00:02:15.831 --> 00:02:17.300
 See you in the next video.

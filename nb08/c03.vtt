@@ -1,125 +1,125 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.434
+00:00:01.000 --> 00:00:05.634
 MedScreen's chief medical officer wants every
 score you report to come from patients
 
 2
-00:00:05.434 --> 00:00:07.806
+00:00:05.634 --> 00:00:08.006
 who look like the ones the
 clinic will see.
 
 3
-00:00:08.056 --> 00:00:12.833
+00:00:08.456 --> 00:00:13.233
 The training set has three hundred forty-one
 patients: about sixty-three percent
 
 4
-00:00:12.833 --> 00:00:15.341
+00:00:13.233 --> 00:00:15.741
 benign and thirty-seven percent malignant.
 
 5
-00:00:16.041 --> 00:00:21.553
+00:00:17.341 --> 00:00:22.853
 Deal those patients into five folds completely
 at random, and luck can tilt the mix.
 
 6
-00:00:21.803 --> 00:00:26.003
+00:00:23.303 --> 00:00:27.503
 One fold could land at thirty percent
 malignant, and another at forty-five.
 
 7
-00:00:26.253 --> 00:00:31.267
+00:00:27.953 --> 00:00:32.967
 That's exactly the kind of noise
 cross-validation is supposed to average out, not
 
 8
-00:00:31.267 --> 00:00:31.667
+00:00:32.967 --> 00:00:33.367
 add.
 
 9
-00:00:31.765 --> 00:00:36.308
+00:00:33.665 --> 00:00:38.207
 In principle, a class could even vanish from
 a fold, and then the score can't be
 
 10
-00:00:36.308 --> 00:00:37.216
+00:00:38.207 --> 00:00:39.116
 computed at all.
 
 11
-00:00:37.916 --> 00:00:41.785
+00:00:40.716 --> 00:00:44.585
 Stratified folds fix this by
 dealing each class separately.
 
 12
-00:00:42.035 --> 00:00:46.937
+00:00:45.035 --> 00:00:49.937
 The benign patients are spread evenly across
 the five folds, and then the malignant
 
 13
-00:00:46.937 --> 00:00:48.296
+00:00:49.937 --> 00:00:51.296
 patients, the same way.
 
 14
-00:00:48.546 --> 00:00:52.306
+00:00:51.746 --> 00:00:55.506
 Now every fold keeps the same mix
 as the whole training set.
 
 15
-00:00:53.606 --> 00:00:58.483
+00:00:57.706 --> 00:01:02.583
 Take the five turns, and MedScreen's
 logistic model scores from zero point nine
 
 16
-00:00:58.483 --> 00:01:00.397
+00:01:02.583 --> 00:01:04.497
 eight five up to a perfect one.
 
 17
-00:01:00.647 --> 00:01:05.827
+00:01:04.947 --> 00:01:10.127
 The mean is zero point nine nine three five,
 and the standard deviation is zero
 
 18
-00:01:05.827 --> 00:01:07.466
+00:01:10.127 --> 00:01:11.766
 point zero zero six four.
 
 19
-00:01:07.716 --> 00:01:13.109
+00:01:12.216 --> 00:01:17.609
 The single split said zero point nine nine
 seven, so this time one split told about
 
 20
-00:01:13.109 --> 00:01:15.253
+00:01:17.609 --> 00:01:19.753
 the same story as the five folds.
 
 21
-00:01:15.953 --> 00:01:17.553
+00:01:21.353 --> 00:01:22.953
 So the rule is simple.
 
 22
-00:01:17.803 --> 00:01:22.940
+00:01:23.403 --> 00:01:28.540
 When the target is a number, like a home's
 value, there's no class mix to protect,
 
 23
-00:01:22.940 --> 00:01:24.820
+00:01:28.540 --> 00:01:30.420
 and plain k-fold does the job.
 
 24
-00:01:25.070 --> 00:01:30.764
+00:01:30.870 --> 00:01:36.564
 When the target is a category, like benign
 or malignant, use stratified k-fold.
 
 25
-00:01:31.014 --> 00:01:33.410
+00:01:37.014 --> 00:01:39.410
 Same recipe, one different splitter.
 
 26
-00:01:34.110 --> 00:01:38.866
+00:01:41.010 --> 00:01:45.766
 Stratifying makes every fold a fair miniature
 of the patients your model will meet.
 
 27
-00:01:39.116 --> 00:01:40.584
+00:01:46.216 --> 00:01:47.684
 See you in the next video.

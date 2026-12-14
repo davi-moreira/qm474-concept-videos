@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
       <source src="c02.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
       Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb05_regularization_project_proposal_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c03.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO asked whether the bigger model can be made safe to use, and the</p><p>penalty on coefficient size is our tool.</p><p>But that penalty has a blind spot: it reads the size of a coefficient, and never the</p><p>units behind it.</p><p>Take population, counted in people: the numbers run into the thousands, so its</p><p>coefficient is tiny.</p><p>Re-measure it in thousands of people, and every number shrinks a thousand times</p><p>while the coefficient grows a thousand times.</p><p>The prediction doesn&#x27;t move, so plain linear regression never cared about scaling:</p><p>its coefficients simply absorb the units.</p><p>Now add the penalty, like a toll booth that charges each coefficient by its size.</p><p>Counted in people, population&#x27;s tiny coefficient slips through almost free.</p><p>Counted in thousands, the very same feature carries a big coefficient and gets</p><p>charged hard.</p><p>So the shrinkage would depend on arbitrary units, not on how useful the feature is.</p><p>The fix is the standard scaler: it puts every feature on one ruler, where one step</p><p>is one standard deviation.</p><p>Now coefficients can be compared, and the toll falls on what a feature adds, not on</p><p>how it was measured.</p><p>As before, the scaler learns its means and standard deviations from the training</p><p>rows only.</p><p>In the notebook, that&#x27;s the order inside the pipeline: polynomial features first,</p><p>then the standard scaler, then Ridge, the regression with the penalty.</p><p>Eight features expand to forty-four, and squares and products all reach the penalty</p><p>on the same ruler.</p><p>Once a penalty is involved, scale first, inside the pipeline.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

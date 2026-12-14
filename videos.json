@@ -2,7 +2,7 @@
  "01_eda_splits_c01": {
   "nb": "nb01",
   "title": "Y = f(X) + \u03b5: a pattern plus noise",
-  "length": "1:41",
+  "length": "1:48",
   "anchor": "### 1.2 The Machine (Statistical) Learning Framework",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c01_thumb.jpg"
@@ -10,7 +10,7 @@
  "01_eda_splits_c02": {
   "nb": "nb01",
   "title": "Supervised or unsupervised, regression or classification",
-  "length": "1:29",
+  "length": "1:36",
   "anchor": "### 1.3 Supervised vs. Unsupervised Learning",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c02_thumb.jpg"
@@ -18,7 +18,7 @@
  "01_eda_splits_c03": {
   "nb": "nb01",
   "title": "The end-to-end predictive modeling workflow",
-  "length": "1:50",
+  "length": "1:58",
   "anchor": "### 1.4 End-to-End Predictive Modeling Workflow",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c03_thumb.jpg"
@@ -26,7 +26,7 @@
  "01_eda_splits_c04": {
   "nb": "nb01",
   "title": "Data leakage",
-  "length": "1:59",
+  "length": "2:08",
   "anchor": "### 1.5 Data Leakage",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c04_thumb.jpg"
@@ -34,7 +34,7 @@
  "01_eda_splits_c05": {
   "nb": "nb01",
   "title": "Training error flatters, test error tells",
-  "length": "1:16",
+  "length": "1:23",
   "anchor": "### 1.6 Assessing Model Accuracy",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c05_thumb.jpg"
@@ -42,7 +42,7 @@
  "01_eda_splits_c06": {
   "nb": "nb01",
   "title": "The curse of dimensionality",
-  "length": "1:38",
+  "length": "1:45",
   "anchor": "### 1.7 The Curse of Dimensionality",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c06_thumb.jpg"
@@ -50,7 +50,7 @@
  "01_eda_splits_c07": {
   "nb": "nb01",
   "title": "Flexibility vs. interpretability",
-  "length": "1:39",
+  "length": "1:45",
   "anchor": "### 1.8 Flexibility vs. Interpretability",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c07_thumb.jpg"
@@ -58,7 +58,7 @@
  "01_eda_splits_c08": {
   "nb": "nb01",
   "title": "The bias-variance trade-off",
-  "length": "1:42",
+  "length": "1:50",
   "anchor": "### 1.9 The Bias-Variance Trade-off",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c08_thumb.jpg"
@@ -66,7 +66,7 @@
  "01_eda_splits_c09": {
   "nb": "nb01",
   "title": "The number the CEO hears and the number that compares models",
-  "length": "2:07",
+  "length": "2:15",
   "anchor": "## 2. Hands-On Practice: California Housing",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c09.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c09_thumb.jpg"
@@ -74,7 +74,7 @@
  "01_eda_splits_c10": {
   "nb": "nb01",
   "title": "Split first: train, validation and test",
-  "length": "1:55",
+  "length": "2:03",
   "anchor": "## 3. Train/Validation/Test Splits: Split First",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c10.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c10_thumb.jpg"
@@ -82,7 +82,7 @@
  "01_eda_splits_c11": {
   "nb": "nb01",
   "title": "EDA on the training rows and the leakage sniff test",
-  "length": "2:12",
+  "length": "2:20",
   "anchor": "## 4. EDA on the Training Rows",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11_thumb.jpg"
@@ -90,7 +90,7 @@
  "02_preprocessing_pipelines_c01": {
   "nb": "nb02",
   "title": "The data audit: types, gaps and unique counts",
-  "length": "1:42",
+  "length": "1:49",
   "anchor": "3. Data Audit Report Function",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c01_thumb.jpg"
@@ -98,7 +98,7 @@
  "02_preprocessing_pipelines_c02": {
   "nb": "nb02",
   "title": "The ColumnTransformer: one lane for numbers, one for categories",
-  "length": "2:05",
+  "length": "2:13",
   "anchor": "4.2 Build Preprocessing Pipeline",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c02_thumb.jpg"
@@ -106,7 +106,7 @@
  "02_preprocessing_pipelines_c03": {
   "nb": "nb02",
   "title": "Filling the gaps: why HomeValue picks the median",
-  "length": "1:48",
+  "length": "1:55",
   "anchor": "4.2 Build Preprocessing Pipeline",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c03_thumb.jpg"
@@ -114,7 +114,7 @@
  "02_preprocessing_pipelines_c04": {
   "nb": "nb02",
   "title": "Turning categories and dates into numbers",
-  "length": "1:52",
+  "length": "1:59",
   "anchor": "4.2.1 Beyond This Dataset",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c04_thumb.jpg"
@@ -122,7 +122,7 @@
  "02_preprocessing_pipelines_c05": {
   "nb": "nb02",
   "title": "Thousands of categories: TargetEncoder without leakage",
-  "length": "1:35",
+  "length": "1:43",
   "anchor": "4.2.1 Beyond This Dataset",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c05_thumb.jpg"
@@ -130,7 +130,7 @@
  "02_preprocessing_pipelines_c06": {
   "nb": "nb02",
   "title": "The Pipeline: fit on training rows only, by construction",
-  "length": "1:46",
+  "length": "1:54",
   "anchor": "4.3 Full Pipeline: Preprocessing + Model",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c06_thumb.jpg"
@@ -138,7 +138,7 @@
  "02_preprocessing_pipelines_c07": {
   "nb": "nb02",
   "title": "R\u00b2 on training and validation rows",
-  "length": "2:03",
+  "length": "2:11",
   "anchor": "What Is R\u00b2 (R-Squared)?",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c07_thumb.jpg"
@@ -146,7 +146,7 @@
  "03_regression_metrics_baselines_c01": {
   "nb": "nb03",
   "title": "MAE and RMSE: two ways to average the same misses",
-  "length": "2:20",
+  "length": "2:29",
   "anchor": "3. Regression Metrics: MAE, RMSE, R\u00b2",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c01_thumb.jpg"
@@ -154,7 +154,7 @@
  "03_regression_metrics_baselines_c02": {
   "nb": "nb03",
   "title": "R\u00b2: how much better than predicting the mean",
-  "length": "1:49",
+  "length": "1:57",
   "anchor": "R\u00b2 (Coefficient of Determination)",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c02_thumb.jpg"
@@ -162,7 +162,7 @@
  "03_regression_metrics_baselines_c03": {
   "nb": "nb03",
   "title": "The baseline: the median for MAE, the mean for RMSE and R\u00b2",
-  "length": "2:01",
+  "length": "2:09",
   "anchor": "4.1 Why Baselines Matter",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c03_thumb.jpg"
@@ -170,7 +170,7 @@
  "03_regression_metrics_baselines_c04": {
   "nb": "nb03",
   "title": "From floor to incumbent: improvement over the baseline",
-  "length": "1:47",
+  "length": "1:55",
   "anchor": "5. Simple Linear Model",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c04_thumb.jpg"
@@ -178,7 +178,7 @@
  "03_regression_metrics_baselines_c05": {
   "nb": "nb03",
   "title": "Residuals: reading where the model misses",
-  "length": "2:04",
+  "length": "2:12",
   "anchor": "6. Residual Analysis",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c05_thumb.jpg"
@@ -186,7 +186,7 @@
  "03_regression_metrics_baselines_c06": {
   "nb": "nb03",
   "title": "A few large misses carry most of the squared error",
-  "length": "1:46",
+  "length": "1:54",
   "anchor": "6. Residual Analysis",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c06_thumb.jpg"
@@ -194,7 +194,7 @@
  "04_linear_features_diagnostics_c01": {
   "nb": "nb04",
   "title": "What a scaled coefficient says",
-  "length": "2:11",
+  "length": "2:19",
   "anchor": "3. Coefficient Interpretation",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c01_thumb.jpg"
@@ -202,7 +202,7 @@
  "04_linear_features_diagnostics_c02": {
   "nb": "nb04",
   "title": "Correlated features: read the pair, not the bar",
-  "length": "2:10",
+  "length": "2:18",
   "anchor": "Two smaller coefficients deserve a second look",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c02_thumb.jpg"
@@ -210,7 +210,7 @@
  "04_linear_features_diagnostics_c03": {
   "nb": "nb04",
   "title": "Interaction terms: when one effect depends on another",
-  "length": "2:05",
+  "length": "2:14",
   "anchor": "4. Feature Engineering: Interactions",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c03_thumb.jpg"
@@ -218,7 +218,7 @@
  "04_linear_features_diagnostics_c04": {
   "nb": "nb04",
   "title": "Degree-2 polynomial features: eight columns become forty-four",
-  "length": "2:14",
+  "length": "2:23",
   "anchor": "PAUSE-AND-DO Exercise 1",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c04_thumb.jpg"
@@ -226,7 +226,7 @@
  "04_linear_features_diagnostics_c05": {
   "nb": "nb04",
   "title": "The validation leader is a nominee, not a champion",
-  "length": "1:57",
+  "length": "2:06",
   "anchor": "5. Feature Engineering Reflection and Model Comparison",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c05_thumb.jpg"
@@ -234,7 +234,7 @@
  "04_linear_features_diagnostics_c06": {
   "nb": "nb04",
   "title": "A catastrophic R\u00b2 traced to two rows",
-  "length": "2:15",
+  "length": "2:22",
   "anchor": "6.1 Where the Damage Actually Comes From",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c06_thumb.jpg"
@@ -242,7 +242,7 @@
  "05_regularization_project_proposal_c01": {
   "nb": "nb05",
   "title": "A penalty on coefficient size",
-  "length": "1:58",
+  "length": "2:06",
   "anchor": "3. Ridge Regression: L2 Penalty on Coefficient Magnitudes",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c01_thumb.jpg"
@@ -250,7 +250,7 @@
  "05_regularization_project_proposal_c02": {
   "nb": "nb05",
   "title": "Scale first, then penalize",
-  "length": "1:47",
+  "length": "1:53",
   "anchor": "3. Ridge Regression: L2 Penalty on Coefficient Magnitudes",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c02_thumb.jpg"
@@ -258,7 +258,7 @@
  "05_regularization_project_proposal_c03": {
   "nb": "nb05",
   "title": "The Ridge alpha sweep: climb, peak, and the edge of the grid",
-  "length": "2:09",
+  "length": "2:17",
   "anchor": "The Ridge alpha sweep tells a clear story",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c03_thumb.jpg"
@@ -266,7 +266,7 @@
  "05_regularization_project_proposal_c04": {
   "nb": "nb05",
   "title": "R\u00b2 and MAE nominate different settings",
-  "length": "2:17",
+  "length": "2:25",
   "anchor": "The Ridge alpha sweep tells a clear story",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04_thumb.jpg"
@@ -274,7 +274,7 @@
  "06_logistic_pipelines_c01": {
   "nb": "nb06",
   "title": "Class balance and the do-nothing floor",
-  "length": "1:54",
+  "length": "2:01",
   "anchor": "2.4 Class Balance (Classification Target Distribution)",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c01_thumb.jpg"
@@ -282,7 +282,7 @@
  "06_logistic_pipelines_c02": {
   "nb": "nb06",
   "title": "Seeing the classes pull apart",
-  "length": "1:53",
+  "length": "2:01",
   "anchor": "2.5 Feature Distributions by Class",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c02_thumb.jpg"
@@ -290,7 +290,7 @@
  "06_logistic_pipelines_c03": {
   "nb": "nb06",
   "title": "From a straight line to a probability",
-  "length": "1:56",
+  "length": "2:04",
   "anchor": "5.1 The Transformation Chain",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c03_thumb.jpg"
@@ -298,7 +298,7 @@
  "06_logistic_pipelines_c04": {
   "nb": "nb06",
   "title": "A probability is more than a label",
-  "length": "2:13",
+  "length": "2:21",
   "anchor": "6. Your First Logistic Regression Model",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c04_thumb.jpg"
@@ -306,7 +306,7 @@
  "07_classification_metrics_thresholding_c01": {
   "nb": "nb07",
   "title": "What 95.6% accuracy hides",
-  "length": "1:30",
+  "length": "1:37",
   "anchor": "When 95% Accuracy",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c01_thumb.jpg"
@@ -314,7 +314,7 @@
  "07_classification_metrics_thresholding_c02": {
   "nb": "nb07",
   "title": "Precision, recall and specificity: whose recall it is",
-  "length": "2:13",
+  "length": "2:23",
   "anchor": "3. Core Classification Metrics",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c02_thumb.jpg"
@@ -322,7 +322,7 @@
  "07_classification_metrics_thresholding_c03": {
   "nb": "nb07",
   "title": "F1: one number that won't let a weak side hide",
-  "length": "1:24",
+  "length": "1:30",
   "anchor": "3. Core Classification Metrics",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c03_thumb.jpg"
@@ -330,7 +330,7 @@
  "07_classification_metrics_thresholding_c04": {
   "nb": "nb07",
   "title": "The ROC curve and AUC: every threshold at once, and a score for the ranking",
-  "length": "2:16",
+  "length": "2:25",
   "anchor": "4. ROC Curve and AUC",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04_thumb.jpg"
@@ -338,7 +338,7 @@
  "08_cross_validation_model_comparison_c01": {
   "nb": "nb08",
   "title": "One lucky split",
-  "length": "1:47",
+  "length": "1:55",
   "anchor": "## 1. Why Cross-Validation Exists",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c01_thumb.jpg"
@@ -346,7 +346,7 @@
  "08_cross_validation_model_comparison_c02": {
   "nb": "nb08",
   "title": "k-fold cross-validation",
-  "length": "1:42",
+  "length": "1:49",
   "anchor": "CV for Regression \u2014 California Housing",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c02_thumb.jpg"
@@ -354,7 +354,7 @@
  "08_cross_validation_model_comparison_c03": {
   "nb": "nb08",
   "title": "Stratified folds for classification",
-  "length": "1:44",
+  "length": "1:51",
   "anchor": "CV for Classification \u2014 Breast Cancer",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c03_thumb.jpg"
@@ -362,7 +362,7 @@
  "08_cross_validation_model_comparison_c04": {
   "nb": "nb08",
   "title": "One validation score against the cross-validation mean: INSIDE, ABOVE or BELOW",
-  "length": "1:51",
+  "length": "1:59",
   "anchor": "The **five dots on the left** are the logistic model's ROC-AUC",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c04_thumb.jpg"
@@ -370,7 +370,7 @@
  "08_cross_validation_model_comparison_c05": {
   "nb": "nb08",
   "title": "The paired comparison: same folds, per-fold gains, an interval corrected for fold overlap",
-  "length": "1:56",
+  "length": "2:04",
   "anchor": "## 4. Comparing Two Models \u2014 Paired Gains",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c05_thumb.jpg"
@@ -378,7 +378,7 @@
  "08_cross_validation_model_comparison_c06": {
   "nb": "nb08",
   "title": "Four outcomes against a margin band declared first, and the champion statement",
-  "length": "1:58",
+  "length": "2:07",
   "anchor": "The four rows of the table and the four lines of the figure",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c06_thumb.jpg"
@@ -386,7 +386,7 @@
  "08_cross_validation_model_comparison_c07": {
   "nb": "nb08",
   "title": "The pattern from here on: one 80/20 split, five folds, a locked test set",
-  "length": "1:41",
+  "length": "1:48",
   "anchor": "## 5. The Pattern From nb09 On",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07_thumb.jpg"
@@ -394,7 +394,7 @@
  "09_tuning_feature_engineering_project_baseline_c01": {
   "nb": "nb09",
   "title": "Grid search: one cross-validation run per candidate",
-  "length": "1:53",
+  "length": "2:00",
   "anchor": "1.1 GridSearchCV on Ridge",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c01_thumb.jpg"
@@ -402,7 +402,7 @@
  "09_tuning_feature_engineering_project_baseline_c02": {
   "nb": "nb09",
   "title": "The best cell is a nominee, not a champion",
-  "length": "1:52",
+  "length": "1:59",
   "anchor": "The grid's best cell is a nominee, not a champion",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c02_thumb.jpg"
@@ -410,7 +410,7 @@
  "09_tuning_feature_engineering_project_baseline_c03": {
   "nb": "nb09",
   "title": "Random search: when the grid is too big",
-  "length": "2:09",
+  "length": "2:16",
   "anchor": "1.2 RandomizedSearchCV on MedScreen",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c03_thumb.jpg"
@@ -418,7 +418,7 @@
  "09_tuning_feature_engineering_project_baseline_c04": {
   "nb": "nb09",
   "title": "ColumnTransformer: two assembly lines, one pipeline",
-  "length": "2:06",
+  "length": "2:14",
   "anchor": "2.2 ColumnTransformer",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04_thumb.jpg"
@@ -426,7 +426,7 @@
  "11_decision_trees_c01": {
   "nb": "nb11",
   "title": "A decision tree is a flowchart of yes/no questions",
-  "length": "1:52",
+  "length": "2:00",
   "anchor": "2. Decision Tree Intuition",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c01_thumb.jpg"
@@ -434,7 +434,7 @@
  "11_decision_trees_c02": {
   "nb": "nb11",
   "title": "One feature per question: the plane cut into rectangles",
-  "length": "1:57",
+  "length": "2:04",
   "anchor": "2. Decision Tree Intuition",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c02_thumb.jpg"
@@ -442,7 +442,7 @@
  "12_random_forests_importance_c01": {
   "nb": "nb12",
   "title": "Bagging: many trees, each on its own bootstrap sample",
-  "length": "1:55",
+  "length": "2:03",
   "anchor": "3. From Single Tree to Forest",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c01_thumb.jpg"
@@ -450,7 +450,7 @@
  "12_random_forests_importance_c02": {
   "nb": "nb12",
   "title": "One tree against fifty: what winning every fold can and cannot show",
-  "length": "2:01",
+  "length": "2:08",
   "anchor": "4. Single Tree vs Random Forest",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02_thumb.jpg"
@@ -458,7 +458,7 @@
  "13_gradient_boosting_c01": {
   "nb": "nb13",
   "title": "Boosting: a chain of small corrections, not a panel of independent trees",
-  "length": "2:17",
+  "length": "2:25",
   "anchor": "3. Boosting vs Bagging",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c01.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c01_thumb.jpg"
@@ -466,7 +466,7 @@
  "13_gradient_boosting_c02": {
   "nb": "nb13",
   "title": "The default GBM against the champions: behind on every fold, still unresolved",
-  "length": "2:09",
+  "length": "2:17",
   "anchor": "4. Baseline Gradient Boosting",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c02_thumb.jpg"

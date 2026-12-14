@@ -1,131 +1,131 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.131
+00:00:01.000 --> 00:00:05.331
 The oncologists at the State Health
 Department can't explain to a patient why the
 
 2
-00:00:05.131 --> 00:00:06.682
+00:00:05.331 --> 00:00:06.882
 screening model flagged them.
 
 3
-00:00:06.932 --> 00:00:10.651
+00:00:07.332 --> 00:00:11.051
 Their request is simple: I need to
 see the decision logic.
 
 4
-00:00:11.351 --> 00:00:14.889
+00:00:12.651 --> 00:00:16.189
 A decision tree opens that
 sealed box into a flowchart.
 
 5
-00:00:15.139 --> 00:00:19.586
+00:00:16.639 --> 00:00:21.086
 At every step it asks one yes-or-no
 question about a single feature.
 
 6
-00:00:19.836 --> 00:00:24.392
+00:00:21.536 --> 00:00:26.092
 A yes sends the row down the left branch,
 and a no sends it down the right.
 
 7
-00:00:25.092 --> 00:00:29.259
+00:00:27.692 --> 00:00:31.859
 Here is the small tree from your
 notebook, fit on two hundred toy points.
 
 8
-00:00:29.509 --> 00:00:33.281
+00:00:32.309 --> 00:00:36.081
 The top box is the root, and every
 training row enters there.
 
 9
-00:00:33.531 --> 00:00:38.034
+00:00:36.531 --> 00:00:41.034
 Its question: is feature two at most
 zero point one nine seven?
 
 10
-00:00:38.734 --> 00:00:44.657
+00:00:42.634 --> 00:00:48.557
 Every box prints the same short report:
 samples is how many rows reached it, here
 
 11
-00:00:44.657 --> 00:00:45.534
+00:00:48.557 --> 00:00:49.434
 two hundred.
 
 12
-00:00:45.784 --> 00:00:50.915
+00:00:49.884 --> 00:00:55.015
 Value is how they divide between the two
 classes: ninety-seven of class A, one
 
 13
-00:00:50.915 --> 00:00:52.560
+00:00:55.015 --> 00:00:56.660
 hundred three of class B.
 
 14
-00:00:52.810 --> 00:00:59.157
+00:00:57.110 --> 00:01:03.457
 Class is the majority, so this box says class
 B, and gini says how mixed the box is.
 
 15
-00:00:59.857 --> 00:01:05.939
+00:01:05.057 --> 00:01:11.139
 Now the rows answer: ninety-five say yes and go
 left, one hundred five say no and go
 
 16
-00:01:05.939 --> 00:01:06.373
+00:01:11.139 --> 00:01:11.573
 right.
 
 17
-00:01:06.623 --> 00:01:11.637
+00:01:12.023 --> 00:01:17.037
 Each side asks one more question, and the
 rows come to rest in four leaves:
 
 18
-00:01:11.637 --> 00:01:15.380
+00:01:17.037 --> 00:01:20.780
 eighty-eight, seven, one hundred
 four, and a single row.
 
 19
-00:01:15.630 --> 00:01:20.435
+00:01:21.230 --> 00:01:26.035
 A leaf is a box with no question left, so
 its class is the tree's prediction.
 
 20
-00:01:21.535 --> 00:01:23.247
+00:01:28.035 --> 00:01:29.747
 Now follow one new row.
 
 21
-00:01:23.497 --> 00:01:30.282
+00:01:30.197 --> 00:01:36.982
 Is feature two at most zero point one nine
 seven? Yes. Is feature one at most zero
 
 22
-00:01:30.282 --> 00:01:32.350
+00:01:36.982 --> 00:01:39.050
 point nine zero six? Yes.
 
 23
-00:01:32.600 --> 00:01:35.525
+00:01:39.500 --> 00:01:42.425
 Two questions, and the answer is class A.
 
 24
-00:01:35.775 --> 00:01:40.357
+00:01:42.875 --> 00:01:47.457
 If you were predicting a price, the leaf
 would hold an average value instead of a
 
 25
-00:01:40.357 --> 00:01:40.757
+00:01:47.457 --> 00:01:47.857
 class.
 
 26
-00:01:41.396 --> 00:01:46.420
+00:01:49.396 --> 00:01:54.420
 A decision tree is a short list of yes-or-no
 questions that any clinician can read
 
 27
-00:01:46.420 --> 00:01:46.820
+00:01:54.420 --> 00:01:54.820
 aloud.
 
 28
-00:01:47.038 --> 00:01:48.506
+00:01:55.238 --> 00:01:56.706
 See you in the next video.

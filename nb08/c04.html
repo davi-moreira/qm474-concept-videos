@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
       <source src="c04.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
       Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb08_cross_validation_model_comparison_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer has one number on her desk: a validation</p><p>R-squared of zero point six two.</p><p>Her question is quiet but sharp: would a different split have told her the same</p><p>story?</p><p>Before any model is scored, she writes down her margin: zero point zero one</p><p>R-squared.</p><p>That&#x27;s the smallest gain she&#x27;d switch models for, about nine hundred dollars less</p><p>typical error per block group.</p><p>Cross-validation gives her five scores instead of one, each from a different</p><p>held-out fifth of the training rows.</p><p>They run from zero point five five to zero point six one, and they average zero</p><p>point five nine.</p><p>Wrap her margin around that average and you get a band: the cross-validation mean,</p><p>plus or minus the margin.</p><p>It lands at zero point six one seven, three times her margin above the mean, and</p><p>above every one of the five folds.</p><p>So the status reads ABOVE: this split ran high, and the number to quote is the</p><p>cross-validation mean with its spread.</p><p>INSIDE means the single split landed within the margin of the mean, so either number</p><p>tells the same story.</p><p>ABOVE means it ran high, BELOW means it ran low; either way, quote the</p><p>cross-validation mean.</p><p>MedScreen&#x27;s validation score lands INSIDE: less than half a margin from its</p><p>cross-validation mean.</p><p>You might be wondering whether INSIDE means the model is safe to ship.</p><p>It doesn&#x27;t: all three labels describe where one split happened to land, and nothing</p><p>more.</p><p>None of them tells you how the model will do on new block groups or new patients.</p><p>One split is one draw; the folds, their mean and their spread are the story you</p><p>report.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
       <source src="c02.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
       Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb08_cross_validation_model_comparison_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c03.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer wants to know how much your score moves when the</p><p>split changes.</p><p>Cross-validation answers her by scoring the model five times instead of once.</p><p>Slice the training rows into five equal parts, called folds.</p><p>Hold one fold out, fit the model on the other four, and score it on the fold it</p><p>never saw.</p><p>Then rotate, so the next fold takes the held-out seat.</p><p>After five turns, every row has been predicted exactly once, by a model that never</p><p>saw it.</p><p>Everything that rotates is training data.</p><p>The test rows stay locked away the whole time.</p><p>Here are the five fold scores for HomeValue&#x27;s Ridge model: they run from zero point</p><p>five five to zero point six one.</p><p>Their mean is about zero point five nine.</p><p>Their standard deviation, about zero point zero two six, says how much the score</p><p>moves from one slice to the next.</p><p>Report all three together, every time: the fold scores, their mean, and their</p><p>spread.</p><p>You might be wondering why there&#x27;s no confidence interval around that mean, the way</p><p>a statistics course would draw one.</p><p>Look at any two turns: they share three of their four training folds.</p><p>So the five scores move together, and the usual formula, which assumes independent</p><p>scores, comes out too narrow.</p><p>That&#x27;s why you describe one model with its fold scores, mean, and spread, and claim</p><p>no more certainty than that.</p><p>Five folds, five scores, one mean, and one spread: that&#x27;s a sentence a</p><p>decision-maker can act on.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

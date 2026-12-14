@@ -1,175 +1,175 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.136
+00:00:01.000 --> 00:00:06.336
 HomeValue's CEO asks a simple question:
 how far off are our predictions?
 
 2
-00:00:06.386 --> 00:00:11.102
+00:00:06.786 --> 00:00:11.502
 There are two honest answers, and they
 average the very same misses in different
 
 3
-00:00:11.102 --> 00:00:11.502
+00:00:11.502 --> 00:00:11.902
 ways.
 
 4
-00:00:12.097 --> 00:00:17.159
+00:00:13.397 --> 00:00:18.459
 Picture every miss as a stick: the gap between
 the model's estimate and the recorded
 
 5
-00:00:17.159 --> 00:00:17.559
+00:00:18.459 --> 00:00:18.859
 value.
 
 6
-00:00:17.771 --> 00:00:22.906
+00:00:19.271 --> 00:00:24.406
 Lay the sticks end to end, then cut that
 line into equal pieces, one for each
 
 7
-00:00:22.906 --> 00:00:23.640
+00:00:24.406 --> 00:00:25.140
 prediction.
 
 8
-00:00:23.890 --> 00:00:29.190
+00:00:25.590 --> 00:00:30.890
 One piece is the mean absolute error: on
 average, how far off is the estimate?
 
 9
-00:00:29.440 --> 00:00:34.879
+00:00:31.340 --> 00:00:36.779
 Every dollar counts the same: one
 forty-thousand-dollar miss adds exactly as much as
 
 10
-00:00:34.879 --> 00:00:37.081
+00:00:36.779 --> 00:00:38.981
 two twenty-thousand-dollar misses.
 
 11
-00:00:37.781 --> 00:00:42.963
+00:00:40.581 --> 00:00:45.763
 The root mean squared error asks a different
 question: how big are our misses when
 
 12
-00:00:42.963 --> 00:00:44.669
+00:00:45.763 --> 00:00:47.469
 the large ones count extra?
 
 13
-00:00:44.919 --> 00:00:47.671
+00:00:47.919 --> 00:00:50.671
 This time, build a square on every stick.
 
 14
-00:00:47.921 --> 00:00:52.882
+00:00:51.121 --> 00:00:56.082
 Now one forty-thousand-dollar miss adds as
 much as four twenty-thousand-dollar
 
 15
-00:00:52.882 --> 00:00:53.327
+00:00:56.082 --> 00:00:56.527
 misses.
 
 16
-00:00:53.577 --> 00:00:59.097
+00:00:56.977 --> 00:01:02.497
 Pool all that area and share it out equally,
 as if every miss were the same size.
 
 17
-00:00:59.347 --> 00:01:03.532
+00:01:02.947 --> 00:01:07.132
 The side of that average square is the root
 mean squared error, and taking the
 
 18
-00:01:03.532 --> 00:01:05.624
+00:01:07.132 --> 00:01:09.224
 square root brings you back to dollars.
 
 19
-00:01:06.724 --> 00:01:11.459
+00:01:11.224 --> 00:01:15.959
 Now the real numbers: the linear regression
 you'll fit, scored on the validation
 
 20
-00:01:11.459 --> 00:01:12.228
+00:01:15.959 --> 00:01:16.728
 block groups.
 
 21
-00:01:12.478 --> 00:01:17.204
+00:01:17.178 --> 00:01:21.904
 The mean absolute error is about fifty-three
 thousand dollars, and the root mean
 
 22
-00:01:17.204 --> 00:01:19.804
+00:01:21.904 --> 00:01:24.504
 squared error is about
 seventy-two thousand.
 
 23
-00:01:20.054 --> 00:01:25.040
+00:01:24.954 --> 00:01:29.940
 The second is never smaller than the first,
 and they're equal only when every miss
 
 24
-00:01:25.040 --> 00:01:26.074
+00:01:29.940 --> 00:01:30.974
 is the same size.
 
 25
-00:01:26.324 --> 00:01:31.434
+00:01:31.424 --> 00:01:36.534
 So the gap tells you the misses vary in size,
 but not which block groups are missed
 
 26
-00:01:31.434 --> 00:01:31.834
+00:01:36.534 --> 00:01:36.934
 badly.
 
 27
-00:01:32.503 --> 00:01:37.478
+00:01:38.503 --> 00:01:43.478
 You might be wondering: will a new estimate
 land within seventy-two thousand dollars
 
 28
-00:01:37.478 --> 00:01:38.663
+00:01:43.478 --> 00:01:44.663
 of the actual value?
 
 29
-00:01:38.913 --> 00:01:43.990
+00:01:45.113 --> 00:01:50.190
 No: it summarizes all the validation block
 groups, and it isn't a range for any
 
 30
-00:01:43.990 --> 00:01:45.147
+00:01:50.190 --> 00:01:51.347
 single prediction.
 
 31
-00:01:45.847 --> 00:01:49.423
+00:01:52.947 --> 00:01:56.523
 So which one fits? Ask what
 a miss costs you.
 
 32
-00:01:49.673 --> 00:01:53.960
+00:01:56.973 --> 00:02:01.260
 If the cost grows in step with the miss,
 the mean absolute error fits.
 
 33
-00:01:54.210 --> 00:01:58.978
+00:02:01.710 --> 00:02:06.478
 If doubling the miss makes it four times as
 costly, the squared version fits.
 
 34
-00:01:59.228 --> 00:02:04.539
+00:02:06.928 --> 00:02:12.239
 Real costs rarely follow either exactly, so
 treat the squared version as a stand-in
 
 35
-00:02:04.539 --> 00:02:06.971
+00:02:12.239 --> 00:02:14.671
 for big misses deserving extra weight.
 
 36
-00:02:07.671 --> 00:02:13.985
+00:02:16.271 --> 00:02:22.585
 Same misses, two averages: one treats every
 dollar alike, the other lets big misses
 
 37
-00:02:13.985 --> 00:02:14.898
+00:02:22.585 --> 00:02:23.498
 count extra.
 
 38
-00:02:15.148 --> 00:02:16.616
+00:02:23.948 --> 00:02:25.416
 See you in the next video.

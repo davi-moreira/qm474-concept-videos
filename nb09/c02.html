@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
       <source src="c02.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
       Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c03.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer is still asking how much regularization is worth</p><p>carrying.</p><p>The search just handed you its table, and the top row is Ridge with alpha ten, at</p><p>zero point six zero four five.</p><p>Plain linear regression, the model HomeValue already runs, scores zero point six</p><p>zero four four, so it&#x27;s tempting to crown the top row.</p><p>But look at how that row got there: it was picked because it scored highest on these</p><p>same five folds.</p><p>Among six nearly identical candidates, one of them had to come out on top, and the</p><p>one that did got a little lucky.</p><p>So its mean is a little optimistic, and the best cell is a nominee, not a champion.</p><p>A nominee has to face the setting in use on the same five folds: the paired</p><p>comparison you&#x27;ve already seen.</p><p>Fold by fold, the gains are so small that you have to zoom in a long way to see</p><p>them.</p><p>Three are slightly positive, two are slightly negative, and the mean gain is</p><p>eighteen millionths of R squared.</p><p>Now zoom back out to the margin the chief financial officer declared before any</p><p>score existed: zero point zero one.</p><p>The interval around that mean gain, corrected for fold overlap, is a sliver deep</p><p>inside the band.</p><p>So the outcome is practically equivalent: choose the simpler model.</p><p>Rerun it at the small margin and at the large one, and the outcome doesn&#x27;t move.</p><p>It&#x27;s robust across the three declared margins, so plain linear regression stays</p><p>HomeValue&#x27;s champion.</p><p>And that&#x27;s a positive finding: the evidence rules out a gain worth acting on, in</p><p>either direction.</p><p>A search&#x27;s best cell is only a nominee, and only better by a worthwhile amount gives</p><p>it the job.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

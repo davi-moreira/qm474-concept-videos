@@ -1,143 +1,143 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:04.805
+00:00:01.000 --> 00:00:05.005
 Sooner or later, somebody at
 MedScreen proposes a new model.
 
 2
-00:00:05.055 --> 00:00:09.958
+00:00:05.455 --> 00:00:10.358
 The chief medical officer doesn't ask how
 good it is; she asks whether it beats
 
 3
-00:00:09.958 --> 00:00:12.068
+00:00:10.358 --> 00:00:12.468
 today's model by enough to matter.
 
 4
-00:00:12.768 --> 00:00:16.562
+00:00:14.068 --> 00:00:17.862
 The tempting move is to score each
 model separately and compare.
 
 5
-00:00:16.812 --> 00:00:22.106
+00:00:18.312 --> 00:00:23.606
 But some slices of data are harder for any
 model, so two spreads can overlap even
 
 6
-00:00:22.106 --> 00:00:24.459
+00:00:23.606 --> 00:00:25.959
 when one model leads on every slice.
 
 7
-00:00:25.159 --> 00:00:30.186
+00:00:27.559 --> 00:00:32.586
 The paired comparison gives both models the
 identical five folds, so fold three
 
 8
-00:00:30.186 --> 00:00:32.031
+00:00:32.586 --> 00:00:34.431
 holds the same rows for both.
 
 9
-00:00:32.281 --> 00:00:36.653
+00:00:34.881 --> 00:00:39.253
 Then you subtract, fold by fold:
 challenger minus champion.
 
 10
-00:00:36.903 --> 00:00:41.825
+00:00:39.703 --> 00:00:44.625
 The shared difficulty cancels, and what's left
 is five gains that are only about the
 
 11
-00:00:41.825 --> 00:00:42.235
+00:00:44.625 --> 00:00:45.035
 models.
 
 12
-00:00:42.935 --> 00:00:47.578
+00:00:46.635 --> 00:00:51.278
 Here's a real case: MedScreen's logistic
 model and its five fold scores.
 
 13
-00:00:47.828 --> 00:00:52.789
+00:00:51.728 --> 00:00:56.689
 Imagine the best possible challenger,
 scoring a perfect one on every fold.
 
 14
-00:00:53.039 --> 00:00:58.912
+00:00:57.139 --> 00:01:03.012
 Two folds are already perfect, so the mean
 gain is only zero point zero zero six
 
 15
-00:00:58.912 --> 00:00:59.312
+00:01:03.012 --> 00:01:03.412
 five.
 
 16
-00:00:59.979 --> 00:01:02.691
+00:01:04.979 --> 00:01:07.691
 Next comes an interval
 around that mean gain.
 
 17
-00:01:02.941 --> 00:01:08.204
+00:01:08.141 --> 00:01:13.404
 The catch: any two folds share three quarters
 of their training rows, so the gains
 
 18
-00:01:08.204 --> 00:01:09.423
+00:01:13.404 --> 00:01:14.623
 aren't independent.
 
 19
-00:01:09.673 --> 00:01:14.947
+00:01:15.073 --> 00:01:20.347
 So the interval is corrected for fold overlap,
 which makes it one and a half times
 
 20
-00:01:14.947 --> 00:01:16.233
+00:01:20.347 --> 00:01:21.633
 wider at five folds.
 
 21
-00:01:16.483 --> 00:01:21.585
+00:01:22.083 --> 00:01:27.185
 It's an approximate ninety-five percent
 interval around the gain, never around one
 
 22
-00:01:21.585 --> 00:01:22.705
+00:01:27.185 --> 00:01:28.305
 model's own score.
 
 23
-00:01:23.405 --> 00:01:28.582
+00:01:29.905 --> 00:01:35.082
 For the perfect challenger, it runs from
 about minus zero point zero zero five to
 
 24
-00:01:28.582 --> 00:01:30.564
+00:01:35.082 --> 00:01:37.064
 plus zero point zero one eight.
 
 25
-00:01:30.814 --> 00:01:36.139
+00:01:37.514 --> 00:01:42.839
 It dips below zero and reaches past the
 board's margin of zero point zero one, so
 
 26
-00:01:36.139 --> 00:01:38.046
+00:01:42.839 --> 00:01:44.746
 the comparison is unresolved.
 
 27
-00:01:38.296 --> 00:01:43.441
+00:01:45.196 --> 00:01:50.341
 Even a perfect model couldn't show a
 worthwhile gain here, so the explainable model
 
 28
-00:01:43.441 --> 00:01:44.433
+00:01:50.341 --> 00:01:51.333
 stays by policy.
 
 29
-00:01:45.133 --> 00:01:50.362
+00:01:52.933 --> 00:01:58.162
 Same folds, per-fold gains, one interval
 corrected for fold overlap: that's the
 
 30
-00:01:50.362 --> 00:01:51.553
+00:01:58.162 --> 00:01:59.353
 paired comparison.
 
 31
-00:01:51.803 --> 00:01:53.272
+00:01:59.803 --> 00:02:01.272
 See you in the next video.

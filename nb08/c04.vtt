@@ -1,141 +1,141 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.036
+00:00:01.000 --> 00:00:06.236
 HomeValue's chief financial officer has one
 number on her desk: a validation
 
 2
-00:00:06.036 --> 00:00:08.241
+00:00:06.236 --> 00:00:08.441
 R-squared of zero point six two.
 
 3
-00:00:08.491 --> 00:00:13.337
+00:00:08.891 --> 00:00:13.737
 Her question is quiet but sharp: would a
 different split have told her the same
 
 4
-00:00:13.337 --> 00:00:13.737
+00:00:13.737 --> 00:00:14.137
 story?
 
 5
-00:00:14.405 --> 00:00:19.788
+00:00:15.705 --> 00:00:21.088
 Before any model is scored, she writes
 down her margin: zero point zero one
 
 6
-00:00:19.788 --> 00:00:20.506
+00:00:21.088 --> 00:00:21.806
 R-squared.
 
 7
-00:00:20.756 --> 00:00:25.660
+00:00:22.256 --> 00:00:27.160
 That's the smallest gain she'd switch models
 for, about nine hundred dollars less
 
 8
-00:00:25.660 --> 00:00:27.476
+00:00:27.160 --> 00:00:28.976
 typical error per block group.
 
 9
-00:00:28.176 --> 00:00:32.412
+00:00:30.576 --> 00:00:34.812
 Cross-validation gives her five scores
 instead of one, each from a different
 
 10
-00:00:32.412 --> 00:00:34.418
+00:00:34.812 --> 00:00:36.818
 held-out fifth of the training rows.
 
 11
-00:00:34.668 --> 00:00:39.786
+00:00:37.268 --> 00:00:42.386
 They run from zero point five five to zero
 point six one, and they average zero
 
 12
-00:00:39.786 --> 00:00:40.823
+00:00:42.386 --> 00:00:43.423
 point five nine.
 
 13
-00:00:41.073 --> 00:00:45.982
+00:00:43.873 --> 00:00:48.782
 Wrap her margin around that average and you
 get a band: the cross-validation mean,
 
 14
-00:00:45.982 --> 00:00:47.478
+00:00:48.782 --> 00:00:50.278
 plus or minus the margin.
 
 15
-00:00:48.178 --> 00:00:53.343
+00:00:51.878 --> 00:00:57.043
 It lands at zero point six one seven, three
 times her margin above the mean, and
 
 16
-00:00:53.343 --> 00:00:55.538
+00:00:57.043 --> 00:00:59.238
 above every one of the five folds.
 
 17
-00:00:55.788 --> 00:01:00.550
+00:00:59.688 --> 00:01:04.450
 So the status reads ABOVE: this split ran
 high, and the number to quote is the
 
 18
-00:01:00.550 --> 00:01:02.870
+00:01:04.450 --> 00:01:06.770
 cross-validation mean with its spread.
 
 19
-00:01:03.570 --> 00:01:08.705
+00:01:08.370 --> 00:01:13.505
 INSIDE means the single split landed within the
 margin of the mean, so either number
 
 20
-00:01:08.705 --> 00:01:09.989
+00:01:13.505 --> 00:01:14.789
 tells the same story.
 
 21
-00:01:10.239 --> 00:01:15.729
+00:01:15.239 --> 00:01:20.729
 ABOVE means it ran high, BELOW means it
 ran low; either way, quote the
 
 22
-00:01:15.729 --> 00:01:17.455
+00:01:20.729 --> 00:01:22.455
 cross-validation mean.
 
 23
-00:01:17.705 --> 00:01:22.524
+00:01:22.905 --> 00:01:27.724
 MedScreen's validation score lands INSIDE:
 less than half a margin from its
 
 24
-00:01:22.524 --> 00:01:23.938
+00:01:27.724 --> 00:01:29.138
 cross-validation mean.
 
 25
-00:01:24.638 --> 00:01:28.536
+00:01:30.738 --> 00:01:34.636
 You might be wondering whether INSIDE
 means the model is safe to ship.
 
 26
-00:01:28.786 --> 00:01:34.370
+00:01:35.086 --> 00:01:40.670
 It doesn't: all three labels describe where
 one split happened to land, and nothing
 
 27
-00:01:34.370 --> 00:01:34.770
+00:01:40.670 --> 00:01:41.070
 more.
 
 28
-00:01:34.956 --> 00:01:39.573
+00:01:41.456 --> 00:01:46.073
 None of them tells you how the model will do
 on new block groups or new patients.
 
 29
-00:01:40.273 --> 00:01:45.858
+00:01:47.673 --> 00:01:53.258
 One split is one draw; the folds, their mean
 and their spread are the story you
 
 30
-00:01:45.858 --> 00:01:46.353
+00:01:53.258 --> 00:01:53.753
 report.
 
 31
-00:01:46.603 --> 00:01:48.071
+00:01:54.203 --> 00:01:55.671
 See you in the next video.

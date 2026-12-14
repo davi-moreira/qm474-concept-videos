@@ -1,130 +1,130 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.919
+00:00:01.000 --> 00:00:06.119
 HomeValue's CEO asked for a model that
 predicts median house values, and it has to
 
 2
-00:00:05.919 --> 00:00:08.603
+00:00:06.119 --> 00:00:08.803
 hold up on neighborhoods
 it has never seen.
 
 3
-00:00:08.853 --> 00:00:13.432
+00:00:09.253 --> 00:00:13.832
 You know the rule that protects that: learn
 every number from the training rows
 
 4
-00:00:13.432 --> 00:00:13.832
+00:00:13.832 --> 00:00:14.232
 only.
 
 5
-00:00:14.422 --> 00:00:19.772
+00:00:15.722 --> 00:00:21.072
 Do the steps by hand, fill the gaps,
 rescale, fit the model, and each one is a
 
 6
-00:00:19.772 --> 00:00:21.418
+00:00:21.072 --> 00:00:22.718
 separate chance to slip.
 
 7
-00:00:21.668 --> 00:00:26.686
+00:00:23.168 --> 00:00:28.186
 Let one step see the validation rows, and
 your quality check stops being honest.
 
 8
-00:00:27.386 --> 00:00:31.559
+00:00:29.786 --> 00:00:33.959
 A pipeline chains the preprocessing
 and the model into one object.
 
 9
-00:00:31.809 --> 00:00:37.067
+00:00:34.409 --> 00:00:39.667
 Inside are two stations: the preprocessor you
 built, and the regressor, a linear
 
 10
-00:00:37.067 --> 00:00:37.790
+00:00:39.667 --> 00:00:40.390
 regression.
 
 11
-00:00:38.040 --> 00:00:39.697
+00:00:40.840 --> 00:00:42.497
 And on top, one lever.
 
 12
-00:00:40.397 --> 00:00:44.948
+00:00:44.097 --> 00:00:48.648
 Call fit once, with the twelve thousand three
 hundred eighty-four training rows.
 
 13
-00:00:45.198 --> 00:00:50.694
+00:00:49.098 --> 00:00:54.594
 Every dial inside turns: the medians, the
 means and standard deviations, and then
 
 14
-00:00:50.694 --> 00:00:52.390
+00:00:54.594 --> 00:00:56.290
 the model's coefficients.
 
 15
-00:00:52.640 --> 00:00:54.480
+00:00:56.740 --> 00:00:58.580
 Then the dials lock.
 
 16
-00:00:55.580 --> 00:00:59.889
+00:01:00.580 --> 00:01:04.889
 Now call score with the four thousand one
 hundred twenty-eight validation rows.
 
 17
-00:01:00.139 --> 00:01:04.946
+00:01:05.339 --> 00:01:10.146
 They pass through the same stations, but the
 locked dials don't move: the rows are
 
 18
-00:01:04.946 --> 00:01:08.287
+00:01:10.146 --> 00:01:13.487
 transformed with the training
 statistics, then predicted.
 
 19
-00:01:08.537 --> 00:01:13.216
+00:01:13.937 --> 00:01:18.616
 Nobody has to remember the rule, because
 there's no manual step left to get wrong.
 
 20
-00:01:13.466 --> 00:01:16.175
+00:01:19.066 --> 00:01:21.775
 And the test rows stay outside, untouched.
 
 21
-00:01:16.875 --> 00:01:19.147
+00:01:23.375 --> 00:01:25.647
 Here's that machine as the
 notebook prints it.
 
 22
-00:01:19.397 --> 00:01:25.505
+00:01:26.097 --> 00:01:32.205
 Two steps, named preprocessor and regressor,
 and inside the preprocessor, the lanes
 
 23
-00:01:25.505 --> 00:01:26.388
+00:01:32.205 --> 00:01:33.088
 num and cat.
 
 24
-00:01:26.638 --> 00:01:31.341
+00:01:33.538 --> 00:01:38.241
 Because it's one object, you can save the
 whole pipeline to a file, and it'll
 
 25
-00:01:31.341 --> 00:01:33.907
+00:01:38.241 --> 00:01:40.807
 prepare and predict new data the same way.
 
 26
-00:01:34.607 --> 00:01:39.504
+00:01:42.407 --> 00:01:47.304
 With a pipeline, fitting on the training rows
 only isn't a promise you keep: it's
 
 27
-00:01:39.504 --> 00:01:41.015
+00:01:47.304 --> 00:01:48.815
 how the machine is built.
 
 28
-00:01:41.265 --> 00:01:42.734
+00:01:49.265 --> 00:01:50.734
 See you in the next video.

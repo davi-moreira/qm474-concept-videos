@@ -1,147 +1,147 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.297
+00:00:01.000 --> 00:00:05.497
 The review board at MedScreen asked what
 happens to a single tree when it's
 
 2
-00:00:05.297 --> 00:00:06.616
+00:00:05.497 --> 00:00:06.816
 retrained on new data.
 
 3
-00:00:06.866 --> 00:00:09.255
+00:00:07.266 --> 00:00:09.655
 The honest answer is a different tree.
 
 4
-00:00:09.505 --> 00:00:15.477
+00:00:10.105 --> 00:00:16.077
 So test the fix: one tree against a forest of
 fifty, at the same depth, on the same
 
 5
-00:00:15.477 --> 00:00:16.268
+00:00:16.077 --> 00:00:16.868
 five folds.
 
 6
-00:00:16.968 --> 00:00:21.666
+00:00:18.468 --> 00:00:23.166
 Each model gets five fold scores, from four
 hundred fifty-five training patients.
 
 7
-00:00:21.916 --> 00:00:27.229
+00:00:23.616 --> 00:00:28.929
 The single tree's scores scatter, from zero
 point eight six to zero point nine nine.
 
 8
-00:00:27.479 --> 00:00:32.272
+00:00:29.379 --> 00:00:34.172
 Averaging pulls the forest's scores into a
 tight cluster, with about a third of the
 
 9
-00:00:32.272 --> 00:00:33.081
+00:00:34.172 --> 00:00:34.981
 tree's spread.
 
 10
-00:00:33.781 --> 00:00:39.623
+00:00:36.581 --> 00:00:42.423
 Line the two models up fold by fold, and the
 scoreboard fills: the forest wins all
 
 11
-00:00:39.623 --> 00:00:40.023
+00:00:42.423 --> 00:00:42.823
 five.
 
 12
-00:00:40.229 --> 00:00:44.761
+00:00:43.229 --> 00:00:47.761
 But fold wins only describe; the
 interval of the gain decides.
 
 13
-00:00:45.461 --> 00:00:48.011
+00:00:49.361 --> 00:00:51.911
 So stand the five gains up as columns.
 
 14
-00:00:48.261 --> 00:00:54.015
+00:00:52.361 --> 00:00:58.115
 One towers at plus zero point one two two,
 more than half of the total; the other
 
 15
-00:00:54.015 --> 00:00:55.151
+00:00:58.115 --> 00:00:59.251
 four are modest.
 
 16
-00:00:55.401 --> 00:01:01.051
+00:00:59.701 --> 00:01:05.351
 Lay a ruler across them, the interval
 corrected for fold overlap: minus zero point
 
 17
-00:01:01.051 --> 00:01:04.427
+00:01:05.351 --> 00:01:08.727
 zero three eight to plus zero
 point one two nine.
 
 18
-00:01:04.677 --> 00:01:09.770
+00:01:09.177 --> 00:01:14.270
 It sags below zero, so five folds can't
 rule out no gain at all: the paired
 
 19
-00:01:09.770 --> 00:01:13.437
+00:01:14.270 --> 00:01:17.937
 comparison is unresolved, at
 every margin in the band.
 
 20
-00:01:13.687 --> 00:01:18.870
+00:01:18.387 --> 00:01:23.570
 The forest looks better on every fold, but
 these five folds cannot show a worthwhile
 
 21
-00:01:18.870 --> 00:01:19.270
+00:01:23.570 --> 00:01:23.970
 gain.
 
 22
-00:01:19.878 --> 00:01:25.559
+00:01:25.478 --> 00:01:31.159
 HomeValue's CFO gets the same test, on sixteen
 thousand five hundred twelve training
 
 23
-00:01:25.559 --> 00:01:26.438
+00:01:31.159 --> 00:01:32.038
 block groups.
 
 24
-00:01:26.688 --> 00:01:32.104
+00:01:32.488 --> 00:01:37.904
 There, a single tree was already stable, so
 the spread barely changes; the forest
 
 25
-00:01:32.104 --> 00:01:33.508
+00:01:37.904 --> 00:01:39.308
 simply scores higher.
 
 26
-00:01:33.758 --> 00:01:39.244
+00:01:39.758 --> 00:01:45.244
 The scoreboard reads the same, five out of
 five, but this time the columns stand
 
 27
-00:01:39.244 --> 00:01:40.135
+00:01:45.244 --> 00:01:46.135
 almost level.
 
 28
-00:01:40.385 --> 00:01:45.923
+00:01:46.585 --> 00:01:52.123
 Even gains make a tight interval, clear of the
 margin she declared before any score:
 
 29
-00:01:45.923 --> 00:01:47.901
+00:01:52.123 --> 00:01:54.101
 better by a worthwhile amount.
 
 30
-00:01:48.601 --> 00:01:54.084
+00:01:55.701 --> 00:02:01.184
 Winning every fold shows a direction; the
 interval of the gain decides, and even
 
 31
-00:01:54.084 --> 00:01:56.072
+00:02:01.184 --> 00:02:03.172
 gains are what make it tight.
 
 32
-00:01:56.322 --> 00:01:57.790
+00:02:03.622 --> 00:02:05.090
 See you in the next video.

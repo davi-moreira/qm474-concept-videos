@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
       <source src="c01.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
       Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants a model that predicts median house values.</p><p>Before you build anything, HomeValue&#x27;s data team audits the records, one column at a</p><p>time.</p><p>A missing value that shows up in production crashes the pricing tool the moment a</p><p>client needs an estimate.</p><p>A column stored as the wrong type is quieter: the model trains on garbage, without</p><p>any warning.</p><p>So the audit asks three questions of every column.</p><p>What type of data is it?</p><p>How many of its values are missing?</p><p>And how many different values does it hold, a count called cardinality?</p><p>Run it on the training set: twelve thousand three hundred eighty-four rows, eight</p><p>columns.</p><p>Every column is a decimal number, and not a single value is missing.</p><p>The unique counts say more: average rooms holds nearly twelve thousand different</p><p>values, because it&#x27;s a continuous measurement.</p><p>House age holds only fifty-two, because the Census caps it at fifty-two years: a</p><p>design decision, not a data error.</p><p>Now wrap those three checks in one function, and you call it once per split instead</p><p>of copying twenty lines three times.</p><p>If another split showed a different type, unexpected gaps, or wildly different</p><p>unique counts, something went wrong when the splits were created.</p><p>You might be wondering why you&#x27;d check for gaps when this data has none.</p><p>Real client records rarely arrive complete, and the check is already in place for</p><p>the day they don&#x27;t.</p><p>An audit takes one function call, and it catches silent errors before they reach a</p><p>client.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

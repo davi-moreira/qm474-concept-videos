@@ -9,19 +9,17 @@
   <div class="frame">
     <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
       <source src="c02.mp4" type="video/mp4">
-      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
       Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
     </video>
   </div>
   <div class="bar">
     <span class="lab">Speed</span>
     <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
-    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
   </div>
   <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb07_classification_metrics_thresholding_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c03.html">Next →</a></nav>
   <details><summary>Transcript</summary><p>The State Health Department&#x27;s chief medical officer has one question for you: how</p><p>many malignant cases did we miss?</p><p>The answer lives in four counts from the one hundred fourteen validation patients,</p><p>and so does every other number the board will see.</p><p>You already know these four rooms: forty-one cancers caught, two cancers missed,</p><p>three unnecessary biopsies, and sixty-eight benign patients cleared.</p><p>Every metric is one bright room, divided by the strip of patients you choose to</p><p>light up.</p><p>First, light up the column of patients MedScreen cleared as benign.</p><p>Sixty-eight of those patients really are benign, and two are not.</p><p>That share is precision, zero point nine seven one: it tells a patient how far to</p><p>trust the all-clear.</p><p>Now light up a row instead: the seventy-one patients who truly are benign.</p><p>MedScreen cleared sixty-eight of them, so recall is zero point nine five eight.</p><p>The other three were sent for a biopsy they didn&#x27;t need.</p><p>Move the light to the forty-three patients who truly are malignant.</p><p>MedScreen caught forty-one of them: zero point nine five three, and this one is</p><p>called specificity.</p><p>It&#x27;s the number the oncologist cares about most, because it holds the two missed</p><p>cancers.</p><p>You might be wondering: everyone says recall is what matters in cancer screening, so</p><p>why is this one called specificity?</p><p>Because recall always means recall of the positive class, and scikit-learn&#x27;s coding</p><p>makes benign the positive class here.</p><p>Swap the label, call malignant the positive class, and the same strip, forty-one of</p><p>forty-three, is now named recall.</p><p>No patient moved; only the name changed.</p><p>It&#x27;s the number the classification report prints as recall on its malignant row:</p><p>zero point nine five.</p><p>So before you quote recall to the chief medical officer, say whose recall it is.</p><p>MedScreen catches forty-one of the forty-three malignant tumors: nobody can misread</p><p>that.</p><p>A metric only means something once you name the group of patients it&#x27;s counted over.</p><p>See you in the next video.</p></details>
   <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
-  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
 </main>
 <script src="../player.js"></script>
 </body></html>

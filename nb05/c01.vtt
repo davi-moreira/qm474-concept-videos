@@ -1,147 +1,147 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.680
+00:00:01.000 --> 00:00:06.880
 HomeValue's CFO signs off on every change to
 the pricing model, and the bigger model
 
 2
-00:00:06.680 --> 00:00:07.520
+00:00:06.880 --> 00:00:07.720
 worries her.
 
 3
-00:00:07.770 --> 00:00:10.493
+00:00:08.170 --> 00:00:10.893
 She asks: can you make it safe to use?
 
 4
-00:00:11.193 --> 00:00:15.773
+00:00:12.493 --> 00:00:17.073
 Here's the trouble: going from eight
 features to forty-four gave plain linear
 
 5
-00:00:15.773 --> 00:00:19.342
+00:00:17.073 --> 00:00:20.642
 regression many features that carry
 overlapping information.
 
 6
-00:00:19.592 --> 00:00:24.595
+00:00:21.092 --> 00:00:26.095
 So its coefficients come out large and
 unstable, like these bars, which are only a
 
 7
-00:00:24.595 --> 00:00:25.022
+00:00:26.095 --> 00:00:26.522
 sketch.
 
 8
-00:00:25.272 --> 00:00:30.501
+00:00:26.972 --> 00:00:32.201
 On the training rows, R squared rose from
 about zero point six zero to zero point
 
 9
-00:00:30.501 --> 00:00:31.147
+00:00:32.201 --> 00:00:32.847
 six eight.
 
 10
-00:00:31.397 --> 00:00:35.976
+00:00:33.297 --> 00:00:37.876
 On the validation rows, it collapsed to
 about minus one hundred eighty-five.
 
 11
-00:00:36.676 --> 00:00:41.737
+00:00:39.476 --> 00:00:44.537
 Plain linear regression has a single goal:
 make the squared errors on the training
 
 12
-00:00:41.737 --> 00:00:43.342
+00:00:44.537 --> 00:00:46.142
 rows as small as possible.
 
 13
-00:00:43.592 --> 00:00:47.880
+00:00:46.592 --> 00:00:50.880
 Ridge regression adds a second term to
 that goal: the sum of the squared
 
 14
-00:00:47.880 --> 00:00:50.858
+00:00:50.880 --> 00:00:53.858
 coefficients, multiplied by a
 number called alpha.
 
 15
-00:00:51.108 --> 00:00:56.156
+00:00:54.308 --> 00:00:59.356
 Now a large coefficient costs something, so
 the model keeps it only when it buys
 
 16
-00:00:56.156 --> 00:00:56.850
+00:00:59.356 --> 00:01:00.050
 enough fit.
 
 17
-00:00:57.550 --> 00:01:03.259
+00:01:01.650 --> 00:01:07.359
 Picture an elastic band tying every coefficient
 to zero, with alpha as the dial that
 
 18
-00:01:03.259 --> 00:01:05.230
+00:01:07.359 --> 00:01:09.330
 sets how stiff the bands are.
 
 19
-00:01:05.480 --> 00:01:10.117
+00:01:09.780 --> 00:01:14.417
 At alpha zero the bands are slack, and
 you're back to plain linear regression.
 
 20
-00:01:10.367 --> 00:01:13.413
+00:01:14.867 --> 00:01:17.913
 A small alpha shrinks the
 coefficients mildly.
 
 21
-00:01:13.663 --> 00:01:18.969
+00:01:18.363 --> 00:01:23.669
 A large alpha pulls all of them toward zero,
 though none lands exactly on zero.
 
 22
-00:01:20.169 --> 00:01:23.260
+00:01:25.769 --> 00:01:28.860
 Now look at two features that
 carry the same information.
 
 23
-00:01:23.510 --> 00:01:28.007
+00:01:29.310 --> 00:01:33.807
 Without a penalty they fight over the
 weight, and you can end up with two large
 
 24
-00:01:28.007 --> 00:01:30.512
+00:01:33.807 --> 00:01:36.312
 coefficients pushing in
 opposite directions.
 
 25
-00:01:30.762 --> 00:01:35.830
+00:01:36.762 --> 00:01:41.830
 With the penalty, that fight is expensive, so
 Ridge spreads the weight between them
 
 26
-00:01:35.830 --> 00:01:36.868
+00:01:41.830 --> 00:01:42.868
 at smaller sizes.
 
 27
-00:01:37.118 --> 00:01:39.789
+00:01:43.318 --> 00:01:45.989
 That's how Ridge stabilizes
 the coefficients.
 
 28
-00:01:40.489 --> 00:01:45.245
+00:01:47.589 --> 00:01:52.345
 You might be wondering which alpha is right:
 the formula doesn't say, so you try
 
 29
-00:01:45.245 --> 00:01:48.099
+00:01:52.345 --> 00:01:55.199
 several and compare them on
 the validation rows.
 
 30
-00:01:48.349 --> 00:01:53.510
+00:01:55.649 --> 00:02:00.810
 So the penalty makes large coefficients cost
 something, and alpha sets the price.
 
 31
-00:01:53.760 --> 00:01:55.228
+00:02:01.260 --> 00:02:02.728
 See you in the next video.

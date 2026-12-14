@@ -1,144 +1,144 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.771
+00:00:01.000 --> 00:00:05.971
 The oncologists asked to see the decision
 logic, and a tree hands it to them as a
 
 2
-00:00:05.771 --> 00:00:07.796
+00:00:05.971 --> 00:00:07.996
 flowchart of yes or no questions.
 
 3
-00:00:08.046 --> 00:00:13.328
+00:00:08.446 --> 00:00:13.728
 Here's that same kind of tree drawn where the
 data live: two hundred toy points, one
 
 4
-00:00:13.328 --> 00:00:14.648
+00:00:13.728 --> 00:00:15.048
 feature on each axis.
 
 5
-00:00:15.348 --> 00:00:19.794
+00:00:16.648 --> 00:00:21.094
 Think of the plane as a sheet of paper, and
 the tree as a cutter that only cuts
 
 6
-00:00:19.794 --> 00:00:21.651
+00:00:21.094 --> 00:00:22.951
 straight across or straight down.
 
 7
-00:00:21.901 --> 00:00:27.087
+00:00:23.401 --> 00:00:28.587
 The first question, is feature two below about
 zero point two, is one straight cut
 
 8
-00:00:27.087 --> 00:00:28.541
+00:00:28.587 --> 00:00:30.041
 across the whole sheet.
 
 9
-00:00:28.791 --> 00:00:34.031
+00:00:30.491 --> 00:00:35.731
 The second question is about feature one, so it
 cuts straight down, only through the
 
 10
-00:00:34.031 --> 00:00:34.780
+00:00:35.731 --> 00:00:36.480
 lower piece.
 
 11
-00:00:35.030 --> 00:00:38.518
+00:00:36.930 --> 00:00:40.418
 The third cuts across again, only
 through the upper piece.
 
 12
-00:00:39.218 --> 00:00:43.384
+00:00:42.018 --> 00:00:46.184
 Three cuts leave four rectangles, one
 for each leaf of the flowchart.
 
 13
-00:00:43.634 --> 00:00:48.914
+00:00:46.634 --> 00:00:51.914
 Inside a rectangle the tree gives one constant
 answer: every point that lands there
 
 14
-00:00:48.914 --> 00:00:50.186
+00:00:51.914 --> 00:00:53.186
 gets the same class.
 
 15
-00:00:50.436 --> 00:00:54.804
+00:00:53.636 --> 00:00:58.004
 The flowchart and the cut sheet are the
 same fitted model, seen two ways.
 
 16
-00:00:55.504 --> 00:00:58.780
+00:00:59.604 --> 00:01:02.880
 You might be wondering why no
 cut is ever diagonal.
 
 17
-00:00:59.030 --> 00:01:04.247
+00:01:03.330 --> 00:01:08.547
 Each question is about one feature, so its
 cut has to run perpendicular to that
 
 18
-00:01:04.247 --> 00:01:05.237
+00:01:08.547 --> 00:01:09.537
 feature's axis.
 
 19
-00:01:05.487 --> 00:01:10.486
+00:01:09.987 --> 00:01:14.986
 A logistic regression can draw a single
 diagonal line that uses both features at
 
 20
-00:01:10.486 --> 00:01:10.886
+00:01:14.986 --> 00:01:15.386
 once.
 
 21
-00:01:11.048 --> 00:01:16.144
+00:01:15.748 --> 00:01:20.844
 A tree has to imitate that line with a
 staircase of cuts, and every step of the
 
 22
-00:01:16.144 --> 00:01:17.563
+00:01:20.844 --> 00:01:22.263
 staircase costs depth.
 
 23
-00:01:18.263 --> 00:01:21.028
+00:01:23.863 --> 00:01:26.628
 So turn the depth dial on the toy points.
 
 24
-00:01:21.278 --> 00:01:25.983
+00:01:27.078 --> 00:01:31.783
 One question gives two rectangles, and
 many points sit on the wrong side.
 
 25
-00:01:26.233 --> 00:01:29.480
+00:01:32.233 --> 00:01:35.480
 Two questions give four,
 and three give six.
 
 26
-00:01:29.730 --> 00:01:34.942
+00:01:35.930 --> 00:01:41.142
 At depth six there are nineteen, and several
 are little fences around one or two
 
 27
-00:01:34.942 --> 00:01:36.961
+00:01:41.142 --> 00:01:43.161
 points: the tree is memorizing.
 
 28
-00:01:38.261 --> 00:01:42.854
+00:01:45.361 --> 00:01:49.954
 That's the bias-variance trade-off
 you've already met, now as geometry.
 
 29
-00:01:43.104 --> 00:01:48.310
+00:01:50.404 --> 00:01:55.610
 The notebook's two real datasets have eight
 and thirty features, but the rule is
 
 30
-00:01:48.310 --> 00:01:51.824
+00:01:55.610 --> 00:01:59.124
 identical: one feature per
 question, one straight cut.
 
 31
-00:01:52.074 --> 00:01:53.543
+00:01:59.574 --> 00:02:01.043
 See you in the next video.

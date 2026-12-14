@@ -1,159 +1,159 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.725
+00:00:01.000 --> 00:00:05.925
 The State Health Department's chief medical
 officer has one question for you: how
 
 2
-00:00:05.725 --> 00:00:07.731
+00:00:05.925 --> 00:00:07.931
 many malignant cases did we miss?
 
 3
-00:00:07.981 --> 00:00:12.477
+00:00:08.381 --> 00:00:12.877
 The answer lives in four counts from the one
 hundred fourteen validation patients,
 
 4
-00:00:12.477 --> 00:00:15.219
+00:00:12.877 --> 00:00:15.619
 and so does every other number
 the board will see.
 
 5
-00:00:15.919 --> 00:00:21.410
+00:00:17.219 --> 00:00:22.710
 You already know these four rooms: forty-one
 cancers caught, two cancers missed,
 
 6
-00:00:21.410 --> 00:00:26.078
+00:00:22.710 --> 00:00:27.378
 three unnecessary biopsies, and
 sixty-eight benign patients cleared.
 
 7
-00:00:26.328 --> 00:00:30.957
+00:00:27.828 --> 00:00:32.457
 Every metric is one bright room, divided by
 the strip of patients you choose to
 
 8
-00:00:30.957 --> 00:00:31.484
+00:00:32.457 --> 00:00:32.984
 light up.
 
 9
-00:00:32.184 --> 00:00:36.364
+00:00:34.584 --> 00:00:38.764
 First, light up the column of patients
 MedScreen cleared as benign.
 
 10
-00:00:36.614 --> 00:00:40.682
+00:00:39.214 --> 00:00:43.282
 Sixty-eight of those patients really
 are benign, and two are not.
 
 11
-00:00:40.932 --> 00:00:46.545
+00:00:43.732 --> 00:00:49.345
 That share is precision, zero point nine
 seven one: it tells a patient how far to
 
 12
-00:00:46.545 --> 00:00:47.931
+00:00:49.345 --> 00:00:50.731
 trust the all-clear.
 
 13
-00:00:48.631 --> 00:00:53.421
+00:00:52.331 --> 00:00:57.121
 Now light up a row instead: the
 seventy-one patients who truly are benign.
 
 14
-00:00:53.671 --> 00:00:58.516
+00:00:57.571 --> 00:01:02.416
 MedScreen cleared sixty-eight of them, so
 recall is zero point nine five eight.
 
 15
-00:00:58.766 --> 00:01:01.896
+00:01:02.866 --> 00:01:05.996
 The other three were sent for a
 biopsy they didn't need.
 
 16
-00:01:02.596 --> 00:01:06.431
+00:01:07.596 --> 00:01:11.431
 Move the light to the forty-three
 patients who truly are malignant.
 
 17
-00:01:06.681 --> 00:01:11.915
+00:01:11.881 --> 00:01:17.115
 MedScreen caught forty-one of them: zero
 point nine five three, and this one is
 
 18
-00:01:11.915 --> 00:01:13.174
+00:01:17.115 --> 00:01:18.374
 called specificity.
 
 19
-00:01:13.424 --> 00:01:18.191
+00:01:18.824 --> 00:01:23.591
 It's the number the oncologist cares about
 most, because it holds the two missed
 
 20
-00:01:18.191 --> 00:01:18.668
+00:01:23.591 --> 00:01:24.068
 cancers.
 
 21
-00:01:19.368 --> 00:01:24.391
+00:01:25.668 --> 00:01:30.691
 You might be wondering: everyone says recall is
 what matters in cancer screening, so
 
 22
-00:01:24.391 --> 00:01:26.484
+00:01:30.691 --> 00:01:32.784
 why is this one called specificity?
 
 23
-00:01:26.734 --> 00:01:31.782
+00:01:33.234 --> 00:01:38.282
 Because recall always means recall of the
 positive class, and scikit-learn's coding
 
 24
-00:01:31.782 --> 00:01:34.032
+00:01:38.282 --> 00:01:40.532
 makes benign the positive class here.
 
 25
-00:01:34.282 --> 00:01:39.557
+00:01:40.982 --> 00:01:46.257
 Swap the label, call malignant the positive
 class, and the same strip, forty-one of
 
 26
-00:01:39.557 --> 00:01:41.654
+00:01:46.257 --> 00:01:48.354
 forty-three, is now named recall.
 
 27
-00:01:41.904 --> 00:01:44.880
+00:01:48.804 --> 00:01:51.780
 No patient moved; only the name changed.
 
 28
-00:01:45.130 --> 00:01:50.102
+00:01:52.230 --> 00:01:57.202
 It's the number the classification report
 prints as recall on its malignant row:
 
 29
-00:01:50.102 --> 00:01:51.407
+00:01:57.202 --> 00:01:58.507
 zero point nine five.
 
 30
-00:01:52.107 --> 00:01:57.283
+00:02:00.107 --> 00:02:05.283
 So before you quote recall to the chief
 medical officer, say whose recall it is.
 
 31
-00:01:57.533 --> 00:02:02.628
+00:02:05.733 --> 00:02:10.828
 MedScreen catches forty-one of the forty-three
 malignant tumors: nobody can misread
 
 32
-00:02:02.628 --> 00:02:03.028
+00:02:10.828 --> 00:02:11.228
 that.
 
 33
-00:02:04.035 --> 00:02:08.394
+00:02:13.135 --> 00:02:17.494
 A metric only means something once you name the
 group of patients it's counted over.
 
 34
-00:02:08.644 --> 00:02:10.112
+00:02:17.944 --> 00:02:19.412
 See you in the next video.

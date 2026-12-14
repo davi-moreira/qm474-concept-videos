@@ -1,118 +1,118 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:04.455
+00:00:01.000 --> 00:00:04.655
 HomeValue's CEO wants a price
 estimate in seconds.
 
 2
-00:00:04.705 --> 00:00:09.625
+00:00:05.105 --> 00:00:10.025
 But sooner or later, someone will ask why
 the estimate is what it is, and that
 
 3
-00:00:09.625 --> 00:00:12.085
+00:00:10.025 --> 00:00:12.485
 question shapes which model you choose.
 
 4
-00:00:12.785 --> 00:00:15.453
+00:00:14.085 --> 00:00:16.753
 Start at the simple end,
 with a straight line.
 
 5
-00:00:15.703 --> 00:00:20.340
+00:00:17.203 --> 00:00:21.840
 Each coefficient shows the direction and
 size of one feature's link to price,
 
 6
-00:00:20.340 --> 00:00:21.846
+00:00:21.840 --> 00:00:23.346
 holding the others fixed.
 
 7
-00:00:22.096 --> 00:00:27.663
+00:00:23.796 --> 00:00:29.363
 The CEO can read it out loud: where income is
 higher, the predicted value is higher,
 
 8
-00:00:27.663 --> 00:00:28.525
+00:00:29.363 --> 00:00:30.225
 by this much.
 
 9
-00:00:28.775 --> 00:00:33.468
+00:00:30.675 --> 00:00:35.368
 But a line can't bend, so when the real
 pattern curves, it underfits.
 
 10
-00:00:34.168 --> 00:00:39.054
+00:00:36.968 --> 00:00:41.854
 Slide toward flexibility and you reach trees
 and forests, which handle curves and
 
 11
-00:00:39.054 --> 00:00:39.838
+00:00:41.854 --> 00:00:42.638
 interactions.
 
 12
-00:00:40.088 --> 00:00:44.947
+00:00:43.088 --> 00:00:47.947
 One tree still reads as a set of rules, but
 a forest of them is hard to explain
 
 13
-00:00:44.947 --> 00:00:46.485
+00:00:47.947 --> 00:00:49.485
 prediction by prediction.
 
 14
-00:00:47.185 --> 00:00:51.049
+00:00:51.085 --> 00:00:54.949
 At the far end sit gradient boosting
 and deep neural networks.
 
 15
-00:00:51.299 --> 00:00:56.314
+00:00:55.399 --> 00:01:00.414
 They can learn extremely complex patterns, and
 they often achieve the best accuracy.
 
 16
-00:00:56.564 --> 00:01:02.129
+00:01:00.864 --> 00:01:06.429
 But they're a black box: it's hard or
 impossible to explain a single prediction, and
 
 17
-00:01:02.129 --> 00:01:05.044
+00:01:06.429 --> 00:01:09.344
 they need large datasets
 and careful tuning.
 
 18
-00:01:05.744 --> 00:01:10.195
+00:01:10.944 --> 00:01:15.395
 So which end is right? It depends on
 your goals and on the stakes.
 
 19
-00:01:10.445 --> 00:01:15.142
+00:01:15.845 --> 00:01:20.542
 A loan approval or a medical diagnosis
 needs an explanation, while a movie
 
 20
-00:01:15.142 --> 00:01:16.602
+00:01:20.542 --> 00:01:22.002
 recommendation doesn't.
 
 21
-00:01:16.852 --> 00:01:22.021
+00:01:22.452 --> 00:01:27.621
 My advice is to start simple, with a linear
 model or a small tree, as your baseline.
 
 22
-00:01:22.271 --> 00:01:26.986
+00:01:28.071 --> 00:01:32.786
 Add complexity only if the simple model isn't
 good enough for the business problem.
 
 23
-00:01:27.686 --> 00:01:32.898
+00:01:34.386 --> 00:01:39.598
 A flexible model is not automatically better:
 it has to earn its place over one you
 
 24
-00:01:32.898 --> 00:01:33.652
+00:01:39.598 --> 00:01:40.352
 can explain.
 
 25
-00:01:33.902 --> 00:01:35.370
+00:01:40.802 --> 00:01:42.270
 See you in the next video.

@@ -1,105 +1,105 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.726
+00:00:01.000 --> 00:00:05.926
 Before HomeValue's CEO gets a price estimate,
 you have to know what kind of problem
 
 2
-00:00:05.726 --> 00:00:06.616
+00:00:05.926 --> 00:00:06.816
 you're solving.
 
 3
-00:00:06.866 --> 00:00:11.358
+00:00:07.266 --> 00:00:11.758
 It starts with one question: does your
 historical data come with the answer?
 
 4
-00:00:12.058 --> 00:00:17.729
+00:00:13.358 --> 00:00:19.029
 In supervised learning, every past example
 carries its outcome, the Y, right beside
 
 5
-00:00:17.729 --> 00:00:18.481
+00:00:19.029 --> 00:00:19.781
 its inputs.
 
 6
-00:00:18.731 --> 00:00:22.029
+00:00:20.231 --> 00:00:23.529
 The model studies those labeled
 pairs to learn the pattern.
 
 7
-00:00:22.279 --> 00:00:27.799
+00:00:23.979 --> 00:00:29.499
 Then a new case arrives with inputs only, and
 the model fills in the missing answer.
 
 8
-00:00:28.499 --> 00:00:32.211
+00:00:31.099 --> 00:00:34.811
 In unsupervised learning, there is
 no outcome column at all.
 
 9
-00:00:32.461 --> 00:00:37.133
+00:00:35.261 --> 00:00:39.933
 The best you can do is look for structure,
 like grouping similar customers into
 
 10
-00:00:37.133 --> 00:00:37.665
+00:00:39.933 --> 00:00:40.465
 segments.
 
 11
-00:00:37.915 --> 00:00:41.910
+00:00:40.915 --> 00:00:44.910
 It's harder to judge, because there's no
 correct answer to check against.
 
 12
-00:00:42.160 --> 00:00:44.714
+00:00:45.360 --> 00:00:47.914
 This course stays on the supervised side.
 
 13
-00:00:45.414 --> 00:00:49.465
+00:00:49.514 --> 00:00:53.565
 Supervised problems split again, by
 the kind of answer you want.
 
 14
-00:00:49.715 --> 00:00:54.712
+00:00:54.015 --> 00:00:59.012
 If Y is a number, like a house price or a
 sales forecast, that's regression.
 
 15
-00:00:54.962 --> 00:01:01.671
+00:00:59.462 --> 00:01:06.171
 If Y is a category, like spam or not spam,
 churn or stay, that's classification.
 
 16
-00:01:02.371 --> 00:01:04.835
+00:01:07.771 --> 00:01:10.235
 You might be wondering why
 the name matters.
 
 17
-00:01:05.085 --> 00:01:10.281
+00:01:10.685 --> 00:01:15.881
 It decides how you score the model: regression
 measures how far off each number is,
 
 18
-00:01:10.281 --> 00:01:14.037
+00:01:15.881 --> 00:01:19.637
 and classification measures how
 often the category is right.
 
 19
-00:01:14.737 --> 00:01:19.408
+00:01:21.237 --> 00:01:25.908
 HomeValue has past neighborhoods with known
 values, and the answer it wants is a
 
 20
-00:01:19.408 --> 00:01:19.817
+00:01:25.908 --> 00:01:26.317
 number.
 
 21
-00:01:20.067 --> 00:01:24.210
+00:01:26.767 --> 00:01:30.910
 So the CEO's problem is supervised
 learning, and it's regression.
 
 22
-00:01:24.460 --> 00:01:25.929
+00:01:31.360 --> 00:01:32.829
 See you in the next video.

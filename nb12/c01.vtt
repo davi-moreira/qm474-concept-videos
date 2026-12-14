@@ -1,134 +1,134 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:05.981
+00:00:01.000 --> 00:00:06.181
 HomeValue's CFO asked what happens to the
 single tree if you retrain it on next
 
 2
-00:00:05.981 --> 00:00:06.833
+00:00:06.181 --> 00:00:07.033
 month's data.
 
 3
-00:00:07.083 --> 00:00:12.110
+00:00:07.483 --> 00:00:12.510
 The review board at MedScreen asked the same,
 and the honest answer is a different
 
 4
-00:00:12.110 --> 00:00:12.510
+00:00:12.510 --> 00:00:12.910
 tree.
 
 5
-00:00:13.116 --> 00:00:17.746
+00:00:14.416 --> 00:00:19.046
 Picture a HomeValue analyst asking ten
 colleagues to estimate one neighborhood's
 
 6
-00:00:17.746 --> 00:00:18.440
+00:00:19.046 --> 00:00:19.740
 house value.
 
 7
-00:00:18.690 --> 00:00:23.500
+00:00:20.190 --> 00:00:25.000
 Each works from a different set of comparable
 sales, so every estimate is noisy.
 
 8
-00:00:23.750 --> 00:00:27.064
+00:00:25.450 --> 00:00:28.764
 Average all ten, and much of
 the noise cancels out.
 
 9
-00:00:27.764 --> 00:00:33.262
+00:00:30.364 --> 00:00:35.862
 That's bagging, short for bootstrap
 aggregating: each colleague becomes a tree, and
 
 10
-00:00:33.262 --> 00:00:36.111
+00:00:35.862 --> 00:00:38.711
 the bootstrap deals each
 tree its own data.
 
 11
-00:00:36.361 --> 00:00:41.811
+00:00:39.161 --> 00:00:44.611
 Draw a row, copy it, and put it back, until
 the sample is as large as the original.
 
 12
-00:00:42.061 --> 00:00:47.390
+00:00:45.061 --> 00:00:50.390
 With three rows, one sample can hold row
 three twice and never see row two.
 
 13
-00:00:48.490 --> 00:00:53.400
+00:00:52.390 --> 00:00:57.300
 On a full training set, about sixty-three
 percent of the rows land in any one
 
 14
-00:00:53.400 --> 00:00:55.186
+00:00:57.300 --> 00:00:59.086
 sample, some more than once.
 
 15
-00:00:55.436 --> 00:00:59.985
+00:00:59.536 --> 00:01:04.085
 The other thirty-seven percent or so are left
 out of it: set them aside for now.
 
 16
-00:01:00.235 --> 00:01:05.277
+00:01:04.535 --> 00:01:09.577
 Earlier in the course the bootstrap showed how
 stable a ranking was; here it builds
 
 17
-00:01:05.277 --> 00:01:06.917
+00:01:09.577 --> 00:01:11.217
 different trees on purpose.
 
 18
-00:01:07.617 --> 00:01:12.517
+00:01:12.817 --> 00:01:17.717
 Fit one tree on each sample, and each
 tree draws its own wobbly answer.
 
 19
-00:01:12.767 --> 00:01:17.303
+00:01:18.167 --> 00:01:22.703
 Average the trees for a price, or take
 the majority vote for a diagnosis.
 
 20
-00:01:17.553 --> 00:01:22.181
+00:01:23.153 --> 00:01:27.781
 The trees share most of their rows, so
 averaging helps less than it would for
 
 21
-00:01:22.181 --> 00:01:25.908
+00:01:27.781 --> 00:01:31.508
 independent estimates, but more
 trees still means less wobble.
 
 22
-00:01:27.208 --> 00:01:31.726
+00:01:33.708 --> 00:01:38.226
 Here's the real thing: one measurement from
 MedScreen's four hundred fifty-five
 
 23
-00:01:31.726 --> 00:01:34.185
+00:01:38.226 --> 00:01:40.685
 training patients,
 bootstrapped five times.
 
 24
-00:01:34.435 --> 00:01:39.869
+00:01:41.135 --> 00:01:46.569
 The five curves hug the original, similar but
 not identical, so a different tree
 
 25
-00:01:39.869 --> 00:01:40.820
+00:01:46.569 --> 00:01:47.520
 fits each one.
 
 26
-00:01:41.920 --> 00:01:47.295
+00:01:49.520 --> 00:01:54.895
 The bootstrap creates the diversity, averaging
 turns it into stability, and the cost
 
 27
-00:01:47.295 --> 00:01:50.111
+00:01:54.895 --> 00:01:57.711
 is that no single flowchart
 is left to read.
 
 28
-00:01:50.361 --> 00:01:51.830
+00:01:58.161 --> 00:01:59.630
 See you in the next video.
