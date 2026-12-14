@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data leakage · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 4 of 5</p>
+  <h1>Data leakage</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The HomeValue CEO wants an estimate in seconds, and wants to know how far off it can</p><p>be.</p><p>Data leakage quietly ruins that second answer: the model looks excellent while you</p><p>build it, then falls apart on real cases.</p><p>Leakage means the model learned from information it won&#x27;t have at the moment it has</p><p>to predict.</p><p>Picture a hospital predicting which newly admitted patients have pneumonia.</p><p>One column records whether the patient got an antibiotic.</p><p>But antibiotics are prescribed after the diagnosis, so that column carries the</p><p>answer back from the future.</p><p>Or you predict which customers will close their accounts next month.</p><p>A column counts their service calls next month, and that number doesn&#x27;t exist yet.</p><p>Both are target leakage.</p><p>So ask one question of every feature: at the moment I need this prediction, would</p><p>this value already exist?</p><p>You might be wondering how a future value ends up in your table at all.</p><p>A dataset is assembled after the fact, and nothing in it marks when each column was</p><p>recorded.</p><p>A correlation with the target above zero point nine five is a useful alarm.</p><p>In our housing data nothing trips it: the strongest feature, median income, sits at</p><p>zero point six eight five.</p><p>But a leaking feature can have a modest correlation too, so the alarm is not the</p><p>test: the timing question is.</p><p>The second kind of leak is train-test contamination.</p><p>Standardize every row before you split, and the mean and standard deviation carry a</p><p>trace of the test rows into training.</p><p>The fix is the order: split first, preprocess second, model third.</p><p>Fit the scaler on the training rows only, then apply it to the rest.</p><p>A leaking model makes a promise the real world can&#x27;t keep, so check the clock on</p><p>every feature, and split first.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

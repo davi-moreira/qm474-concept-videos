@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.540
+HomeValue's CEO wants a house price estimate
+in seconds, and wants to know how far
+
+2
+00:00:06.540 --> 00:00:07.520
+off it can be.
+
+3
+00:00:07.770 --> 00:00:11.255
+Both halves of that request live
+inside one short equation.
+
+4
+00:00:11.955 --> 00:00:16.265
+Y is the outcome you want to predict:
+here, the median house value of a
+
+5
+00:00:16.265 --> 00:00:17.054
+neighborhood.
+
+6
+00:00:17.304 --> 00:00:22.745
+X is what you already know about it, like
+median income, location and house age.
+
+7
+00:00:22.995 --> 00:00:27.433
+And f is the systematic pattern that
+turns those inputs into a value.
+
+8
+00:00:27.683 --> 00:00:31.261
+Nobody hands you f, so you
+estimate it from data.
+
+9
+00:00:31.961 --> 00:00:36.002
+Epsilon is everything about the price
+that your inputs can't explain.
+
+10
+00:00:36.252 --> 00:00:40.548
+Two neighborhoods with the same inputs can
+still end up with different values.
+
+11
+00:00:40.798 --> 00:00:46.361
+That leftover is called the irreducible error,
+and no model, however clever, removes
+
+12
+00:00:46.361 --> 00:00:46.761
+it.
+
+13
+00:00:47.260 --> 00:00:52.041
+Here's the real thing: California
+neighborhoods, with median income across and
+
+14
+00:00:52.041 --> 00:00:53.389
+median house value up.
+
+15
+00:00:53.639 --> 00:00:58.110
+The line is an estimate of f: higher
+income, higher house value.
+
+16
+00:00:58.360 --> 00:01:02.770
+Income alone explains about forty-seven
+percent of the variation in value.
+
+17
+00:01:03.020 --> 00:01:07.369
+The scatter around the line is the
+noise, the epsilon in this picture.
+
+18
+00:01:08.069 --> 00:01:11.007
+An estimate of f is useful in two ways.
+
+19
+00:01:11.257 --> 00:01:16.188
+Prediction means feeding in a new
+neighborhood's numbers and reading off its value,
+
+20
+00:01:16.188 --> 00:01:18.505
+which is the CEO's estimate in seconds.
+
+21
+00:01:18.755 --> 00:01:23.751
+Inference means studying the pattern itself,
+to understand how value moves with
+
+22
+00:01:23.751 --> 00:01:24.194
+income.
+
+23
+00:01:24.894 --> 00:01:30.609
+And epsilon is why you also owe the CEO the
+second half: how far off the estimate
+
+24
+00:01:30.609 --> 00:01:31.103
+can be.
+
+25
+00:01:31.353 --> 00:01:35.828
+Every prediction is a pattern you can learn,
+plus noise you have to live with.
+
+26
+00:01:36.078 --> 00:01:37.547
+See you in the next video.

@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.903
+The HomeValue CEO asks one thing of any
+model: how far off can it be on a home it
+
+2
+00:00:06.903 --> 00:00:08.033
+has never seen?
+
+3
+00:00:08.283 --> 00:00:12.480
+The tempting shortcut is to grade the model
+on the same rows it learned from.
+
+4
+00:00:13.180 --> 00:00:16.218
+That grade is the training
+error, and it flatters.
+
+5
+00:00:16.468 --> 00:00:20.968
+The model has already seen these answers,
+like taking a practice exam with the
+
+6
+00:00:20.968 --> 00:00:21.891
+answer key open.
+
+7
+00:00:22.591 --> 00:00:26.507
+Now give the model more
+flexibility, more freedom to bend.
+
+8
+00:00:26.757 --> 00:00:30.895
+The curve chases the training points, and
+the training error keeps falling.
+
+9
+00:00:31.145 --> 00:00:36.035
+Bend far enough and it threads every
+single point: training error, zero.
+
+10
+00:00:37.235 --> 00:00:41.439
+Now bring in fresh homes the model
+has never seen: the test data.
+
+11
+00:00:41.689 --> 00:00:44.004
+The wiggly curve misses them badly.
+
+12
+00:00:44.254 --> 00:00:48.329
+It memorized the noise in its training
+rows, not the pattern underneath.
+
+13
+00:00:48.579 --> 00:00:49.843
+That's overfitting.
+
+14
+00:00:50.543 --> 00:00:53.411
+Trace both errors as flexibility grows.
+
+15
+00:00:53.661 --> 00:00:55.853
+Training error only goes down.
+
+16
+00:00:56.103 --> 00:00:59.171
+Test error falls at first,
+then turns back up.
+
+17
+00:00:59.421 --> 00:01:03.107
+The widening gap is how much the
+training error was flattering you.
+
+18
+00:01:04.607 --> 00:01:09.472
+So the error to trust, and the one the CEO
+is asking about, comes from data the
+
+19
+00:01:09.472 --> 00:01:10.765
+model has never seen.
+
+20
+00:01:11.015 --> 00:01:12.483
+See you in the next video.

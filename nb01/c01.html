@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Y = f(X) + ε: a pattern plus noise · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 1 of 5</p>
+  <h1>Y = f(X) + ε: a pattern plus noise</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants a house price estimate in seconds, and wants to know how far</p><p>off it can be.</p><p>Both halves of that request live inside one short equation.</p><p>Y is the outcome you want to predict: here, the median house value of a</p><p>neighborhood.</p><p>X is what you already know about it, like median income, location and house age.</p><p>And f is the systematic pattern that turns those inputs into a value.</p><p>Nobody hands you f, so you estimate it from data.</p><p>Epsilon is everything about the price that your inputs can&#x27;t explain.</p><p>Two neighborhoods with the same inputs can still end up with different values.</p><p>That leftover is called the irreducible error, and no model, however clever, removes</p><p>it.</p><p>Here&#x27;s the real thing: California neighborhoods, with median income across and</p><p>median house value up.</p><p>The line is an estimate of f: higher income, higher house value.</p><p>Income alone explains about forty-seven percent of the variation in value.</p><p>The scatter around the line is the noise, the epsilon in this picture.</p><p>An estimate of f is useful in two ways.</p><p>Prediction means feeding in a new neighborhood&#x27;s numbers and reading off its value,</p><p>which is the CEO&#x27;s estimate in seconds.</p><p>Inference means studying the pattern itself, to understand how value moves with</p><p>income.</p><p>And epsilon is why you also owe the CEO the second half: how far off the estimate</p><p>can be.</p><p>Every prediction is a pattern you can learn, plus noise you have to live with.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The end-to-end predictive modeling workflow · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 3 of 5</p>
+  <h1>The end-to-end predictive modeling workflow</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
+      <source src="c03.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
+      Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants an estimate in seconds, instead of an appraisal that takes</p><p>weeks.</p><p>Getting there is a journey with a fixed order, so let&#x27;s walk it once, from start to</p><p>finish.</p><p>Step zero is setup: import your tools and fix the random seed, so anyone can</p><p>reproduce your results.</p><p>Step one, load the data and check it: about twenty thousand California</p><p>neighborhoods, eight numeric features, one target.</p><p>Then, before you explore anything, split the data and lock a test set away.</p><p>Step two is exploratory data analysis, on the training rows only: distributions,</p><p>relationships, and which inputs track house value.</p><p>Step three prepares the data: handle outliers, scale the features, and wrap it all</p><p>in a pipeline.</p><p>Step four is a baseline: a simple linear regression, off by about fifty-three</p><p>thousand dollars on average.</p><p>It becomes the incumbent, the model every later candidate has to beat.</p><p>Step five tries more flexible models, like regularized regressions and tree-based</p><p>methods.</p><p>Step six compares them, and before scoring anything, you write down the smallest</p><p>improvement that would justify switching.</p><p>Step seven climbs a ladder, simplest model first, and names one champion, with the</p><p>reason in the CEO&#x27;s terms.</p><p>Step eight retrains the champion on all the development data.</p><p>Only at step nine does the locked test set open, once, for the final check.</p><p>The last step is the report: what the model does, how far off it can be, and how to</p><p>reproduce it.</p><p>The order is the lesson: split first, explore second, and open the test set last.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
