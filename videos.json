@@ -115,7 +115,7 @@
   "nb": "nb08",
   "title": "One validation score against the cross-validation mean: INSIDE, ABOVE or BELOW",
   "length": "1:51",
-  "anchor": "You now have, side by side, everything the CFO would want to see.",
+  "anchor": "The **five dots on the left** are the logistic model's ROC-AUC",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c04_thumb.jpg"
  },
