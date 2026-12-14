@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.224
+HomeValue's CEO asks a fair question: why not
+keep adding features until the price
+
+2
+00:00:06.224 --> 00:00:08.407
+estimate is as good as it can be?
+
+3
+00:00:08.657 --> 00:00:11.748
+It sounds right, and here's
+why it often isn't.
+
+4
+00:00:12.448 --> 00:00:17.347
+Picture one hundred neighborhoods spread
+evenly along a single feature, on a scale
+
+5
+00:00:17.347 --> 00:00:18.840
+from zero to one hundred.
+
+6
+00:00:19.090 --> 00:00:23.329
+To price a new home, a nearest-neighbor
+method averages the ten percent of
+
+7
+00:00:23.329 --> 00:00:25.219
+neighborhoods most similar to it.
+
+8
+00:00:25.469 --> 00:00:30.234
+With one feature that's easy: reach five units
+to each side, and you've caught ten
+
+9
+00:00:30.234 --> 00:00:30.699
+of them.
+
+10
+00:00:31.399 --> 00:00:35.206
+Now add a second feature, and the
+line unfolds into a square.
+
+11
+00:00:35.456 --> 00:00:40.586
+The same hundred points have far more room, so
+that small reach now catches almost
+
+12
+00:00:40.586 --> 00:00:41.024
+nobody.
+
+13
+00:00:41.274 --> 00:00:46.018
+To hold ten percent again, the circle needs
+a radius of about eighteen units.
+
+14
+00:00:46.718 --> 00:00:51.243
+Keep adding features, and with ten of them
+the neighborhood has to reach about
+
+15
+00:00:51.243 --> 00:00:53.390
+seventy-two units in every direction.
+
+16
+00:00:53.640 --> 00:00:57.105
+That's close to three quarters of
+each feature's whole range.
+
+17
+00:00:57.355 --> 00:01:01.650
+Your nearest neighbors aren't near at all, so
+you'd be pricing a home from places
+
+18
+00:01:01.650 --> 00:01:03.028
+that look nothing like it.
+
+19
+00:01:04.328 --> 00:01:08.588
+You might be wondering whether extra
+features always hurt. They don't.
+
+20
+00:01:08.838 --> 00:01:14.119
+A linear model assumes a shape, so a hundred
+rows and ten features can be workable.
+
+21
+00:01:14.369 --> 00:01:19.292
+But methods that rely on nearby points need
+exponentially more data with every
+
+22
+00:01:19.292 --> 00:01:20.302
+feature you add.
+
+23
+00:01:21.002 --> 00:01:25.960
+So in this course, you'll choose features on
+purpose, keeping the ones that carry
+
+24
+00:01:25.960 --> 00:01:26.389
+signal.
+
+25
+00:01:26.639 --> 00:01:31.901
+Every new feature opens more empty space to
+fill, so more features do not always
+
+26
+00:01:31.901 --> 00:01:33.480
+mean better predictions.
+
+27
+00:01:33.730 --> 00:01:35.198
+See you in the next video.

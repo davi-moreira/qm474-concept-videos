@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flexibility vs. interpretability · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 7 of 11</p>
+  <h1>Flexibility vs. interpretability</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c07.vtt" default>
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants a price estimate in seconds.</p><p>But sooner or later, someone will ask why the estimate is what it is, and that</p><p>question shapes which model you choose.</p><p>Start at the simple end, with a straight line.</p><p>Each coefficient shows the direction and size of one feature&#x27;s link to price,</p><p>holding the others fixed.</p><p>The CEO can read it out loud: where income is higher, the predicted value is higher,</p><p>by this much.</p><p>But a line can&#x27;t bend, so when the real pattern curves, it underfits.</p><p>Slide toward flexibility and you reach trees and forests, which handle curves and</p><p>interactions.</p><p>One tree still reads as a set of rules, but a forest of them is hard to explain</p><p>prediction by prediction.</p><p>At the far end sit gradient boosting and deep neural networks.</p><p>They can learn extremely complex patterns, and they often achieve the best accuracy.</p><p>But they&#x27;re a black box: it&#x27;s hard or impossible to explain a single prediction, and</p><p>they need large datasets and careful tuning.</p><p>So which end is right? It depends on your goals and on the stakes.</p><p>A loan approval or a medical diagnosis needs an explanation, while a movie</p><p>recommendation doesn&#x27;t.</p><p>My advice is to start simple, with a linear model or a small tree, as your baseline.</p><p>Add complexity only if the simple model isn&#x27;t good enough for the business problem.</p><p>A flexible model is not automatically better: it has to earn its place over one you</p><p>can explain.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,119 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.945
+HomeValue's CEO wants to know how
+far off an estimate can be.
+
+2
+00:00:05.195 --> 00:00:09.943
+To answer, you need to know where a model's
+error comes from, and it comes from
+
+3
+00:00:09.943 --> 00:00:10.724
+three places.
+
+4
+00:00:11.424 --> 00:00:16.514
+Think of every model you could train as a
+dart, and the bullseye as the true price.
+
+5
+00:00:16.764 --> 00:00:21.835
+A model that's too rigid, like a straight line
+through a curved pattern, lands its
+
+6
+00:00:21.835 --> 00:00:24.062
+darts close together but off-center.
+
+7
+00:00:24.312 --> 00:00:28.492
+That systematic miss is bias, and it's
+what underfitting looks like.
+
+8
+00:00:29.192 --> 00:00:33.965
+A model that's too flexible chases the noise
+in whichever sample it was trained on.
+
+9
+00:00:34.215 --> 00:00:37.607
+Train it on a different sample and
+the dart lands somewhere else.
+
+10
+00:00:37.857 --> 00:00:41.483
+That scatter is variance, and it's
+what overfitting looks like.
+
+11
+00:00:42.183 --> 00:00:47.305
+And even the best model faces some
+randomness: measurement error, and factors you
+
+12
+00:00:47.305 --> 00:00:48.254
+never recorded.
+
+13
+00:00:48.504 --> 00:00:53.434
+That's irreducible error, a floor that no
+model's test error can go below.
+
+14
+00:00:54.134 --> 00:00:59.919
+Now turn up the flexibility: bias falls,
+variance rises, and the floor stays where
+
+15
+00:00:59.919 --> 00:01:00.342
+it is.
+
+16
+00:01:00.592 --> 00:01:03.926
+Add the three together and
+test error traces a U.
+
+17
+00:01:04.176 --> 00:01:08.324
+Training error just keeps falling, so it
+can't tell you where the bottom is.
+
+18
+00:01:09.024 --> 00:01:13.382
+The bottom of the U is the sweet spot, and
+you can't read it off a formula.
+
+19
+00:01:13.632 --> 00:01:18.493
+You find it by measuring error on data the
+model was not fit on, which is the job of
+
+20
+00:01:18.493 --> 00:01:19.593
+the validation set.
+
+21
+00:01:19.843 --> 00:01:25.081
+And it moves: the same flexible model can
+generalize well on more than twelve
+
+22
+00:01:25.081 --> 00:01:28.347
+thousand rows, and overfit
+badly on two hundred.
+
+23
+00:01:29.547 --> 00:01:34.763
+Test error is bias plus variance plus noise,
+and only data the model hasn't seen
+
+24
+00:01:34.763 --> 00:01:36.914
+shows you where the balance sits.
+
+25
+00:01:37.164 --> 00:01:38.633
+See you in the next video.

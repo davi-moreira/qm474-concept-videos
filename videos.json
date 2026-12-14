@@ -38,5 +38,53 @@
   "anchor": "### 1.6 Assessing Model Accuracy",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c05_thumb.jpg"
+ },
+ "01_eda_splits_c06": {
+  "nb": "nb01",
+  "title": "The curse of dimensionality",
+  "length": "1:38",
+  "anchor": "### 1.7 The Curse of Dimensionality",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c06_thumb.jpg"
+ },
+ "01_eda_splits_c07": {
+  "nb": "nb01",
+  "title": "Flexibility vs. interpretability",
+  "length": "1:39",
+  "anchor": "### 1.8 Flexibility vs. Interpretability",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c07_thumb.jpg"
+ },
+ "01_eda_splits_c08": {
+  "nb": "nb01",
+  "title": "The bias-variance trade-off",
+  "length": "1:42",
+  "anchor": "### 1.9 The Bias-Variance Trade-off",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c08_thumb.jpg"
+ },
+ "01_eda_splits_c09": {
+  "nb": "nb01",
+  "title": "The number the CEO hears and the number that compares models",
+  "length": "2:07",
+  "anchor": "## 2. Hands-On Practice: California Housing",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c09_thumb.jpg"
+ },
+ "01_eda_splits_c10": {
+  "nb": "nb01",
+  "title": "Split first: train, validation and test",
+  "length": "1:55",
+  "anchor": "## 3. Train/Validation/Test Splits: Split First",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c10.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c10_thumb.jpg"
+ },
+ "01_eda_splits_c11": {
+  "nb": "nb01",
+  "title": "EDA on the training rows and the leakage sniff test",
+  "length": "2:12",
+  "anchor": "## 4. EDA on the Training Rows",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11_thumb.jpg"
  }
 }

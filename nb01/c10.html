@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split first: train, validation and test · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 10 of 11</p>
+  <h1>Split first: train, validation and test</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c10.jpg">
+      <source src="c10.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c10.vtt" default>
+      Your browser cannot play this video. <a href="c10.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c09.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c11.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO will eventually hear one number: how far off the model is on</p><p>neighborhoods it has never seen.</p><p>To keep that number honest, the very first thing you do with the data is split it.</p><p>You start with twenty thousand six hundred forty block groups, one row each.</p><p>Sixty percent become the training set: twelve thousand three hundred eighty-four</p><p>rows, used to fit models.</p><p>Twenty percent become the validation set: four thousand one hundred twenty-eight</p><p>rows, used to tune and compare models.</p><p>The last twenty percent is the test set, a lockbox you touch only once, at the end.</p><p>You might be wondering why two sets aren&#x27;t enough.</p><p>The validation rows help you choose between models, so they can&#x27;t also give the</p><p>final verdict.</p><p>The lockbox can, because it never shaped a single choice.</p><p>And you split before you explore or preprocess anything.</p><p>The rows that will judge the model must never shape a decision about it.</p><p>Even a quick look at the extremes or the correlations can quietly shape a choice you</p><p>make later.</p><p>The split is random, so you fix the random seed: four seven four in this course.</p><p>Same seed, same shuffle, same rows in each set, every time you run it.</p><p>Then comes one sanity check, the only time you look at the validation and test rows.</p><p>You look only at the target&#x27;s summary in each split, to confirm the three samples</p><p>are similar.</p><p>The mean house value is about two hundred six thousand dollars in training and in</p><p>validation, and two hundred ten thousand in test.</p><p>Three similar shapes: the random split did its job, and no modeling choice was made</p><p>from it.</p><p>Split first, fix the seed, check the split, and keep the lockbox closed.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

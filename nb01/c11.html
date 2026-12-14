@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDA on the training rows and the leakage sniff test · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 11 of 11</p>
+  <h1>EDA on the training rows and the leakage sniff test</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c11.jpg">
+      <source src="c11.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c11.vtt" default>
+      Your browser cannot play this video. <a href="c11.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c10.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Before HomeValue&#x27;s CEO can trust any estimate, you need to know the data behind it.</p><p>That&#x27;s exploratory data analysis: looking at the data, in tables and above all in</p><p>plots, before fitting anything.</p><p>You explore the training rows only: twelve thousand three hundred eighty-four of</p><p>them.</p><p>The validation and test rows stay in the dark, because they will judge the model</p><p>later.</p><p>That has a real price: the most extreme occupancy value in the whole table landed in</p><p>validation, so you never see it.</p><p>The answer is not to peek, but to build preprocessing that copes with values it has</p><p>never seen.</p><p>The audit makes four stops, and the first is types: all nine columns are numbers,</p><p>ready for a model.</p><p>Second, missing values: there are none, which is unusual for real business data.</p><p>Third, distributions: plot every column, starting with the target.</p><p>House values are right-skewed: the mean, two hundred six thousand dollars, sits</p><p>above the median, one hundred seventy-nine thousand.</p><p>And there&#x27;s a spike at the far right, because the census capped values at five</p><p>hundred thousand dollars.</p><p>So expect the model to underpredict in wealthy areas.</p><p>Fourth, correlations: how each feature moves with the target.</p><p>Median income stands out at zero point six eight, far ahead of every other feature.</p><p>But a correlation only says two things move together, not why.</p><p>Last comes the leakage sniff test: is any feature secretly carrying the answer?</p><p>It flags a name that hints at the target, like price or value, and a correlation</p><p>with the target above zero point nine five.</p><p>It also flags a feature you wouldn&#x27;t have at prediction time, and an I D column that</p><p>encodes the outcome.</p><p>Here the strongest correlation is income, at zero point six eight five, far below</p><p>that line.</p><p>The numbers raise no red flag, but you still read every feature name yourself.</p><p>Explore only the rows you train on, and sniff for leaks before you model.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

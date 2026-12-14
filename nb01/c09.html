@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The number the CEO hears and the number that compares models · Notebook 01</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 01 · concept video 9 of 11</p>
+  <h1>The number the CEO hears and the number that compares models</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c09.vtt" default>
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb01_eda_splits_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c10.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants a price estimate in seconds, and wants to know how far off it</p><p>can be.</p><p>That sounds like one number, but it&#x27;s really two numbers doing two different jobs.</p><p>Picture every prediction as a miss: the gap between the model&#x27;s estimate and the</p><p>real value.</p><p>Average the size of those gaps and you get the mean absolute error, in dollars.</p><p>That&#x27;s the number the CEO hears in every report: on a typical neighborhood, we&#x27;re</p><p>off by about this many dollars.</p><p>HomeValue can tolerate a typical error of up to fifty thousand dollars.</p><p>But a miss of a hundred thousand dollars or more on an expensive home could be</p><p>financially disastrous.</p><p>So to compare models, HomeValue uses a second number: R squared, the share of the</p><p>variation in prices the model explains.</p><p>It&#x27;s built on squared error, so a single miss of a hundred thousand dollars counts</p><p>four times as much as a single miss of fifty thousand.</p><p>That extra weight lands on the large misses the business fears most.</p><p>The margins are declared before any comparison, and the CFO sets them.</p><p>There are three: zero point zero zero five, zero point zero one, and zero point zero</p><p>two in R squared.</p><p>A margin is the gain a new model must show before changing models is worth the cost.</p><p>It is not the tolerance, which only says whether a model&#x27;s errors are small enough</p><p>to use at all.</p><p>Later, each margin is translated back into dollars, so the CEO never has to think in</p><p>R squared.</p><p>This is a judgment call, because the rule only says to declare one primary metric</p><p>before any comparison.</p><p>You might be wondering what would change that call.</p><p>If a miss cost HomeValue only in proportion to its size, the dollar error should</p><p>compare models too.</p><p>The metric you judge by should match the loss you actually bear.</p><p>Dollars for the person who decides, R squared for the comparison, and margins</p><p>declared first.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

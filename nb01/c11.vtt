@@ -1,0 +1,156 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.125
+Before HomeValue's CEO can trust any estimate,
+you need to know the data behind it.
+
+2
+00:00:06.375 --> 00:00:11.928
+That's exploratory data analysis: looking at
+the data, in tables and above all in
+
+3
+00:00:11.928 --> 00:00:14.053
+plots, before fitting anything.
+
+4
+00:00:14.753 --> 00:00:19.472
+You explore the training rows only: twelve
+thousand three hundred eighty-four of
+
+5
+00:00:19.472 --> 00:00:19.872
+them.
+
+6
+00:00:20.017 --> 00:00:24.516
+The validation and test rows stay in the
+dark, because they will judge the model
+
+7
+00:00:24.516 --> 00:00:24.916
+later.
+
+8
+00:00:25.103 --> 00:00:30.696
+That has a real price: the most extreme
+occupancy value in the whole table landed in
+
+9
+00:00:30.696 --> 00:00:32.826
+validation, so you never see it.
+
+10
+00:00:33.076 --> 00:00:38.259
+The answer is not to peek, but to build
+preprocessing that copes with values it has
+
+11
+00:00:38.259 --> 00:00:38.946
+never seen.
+
+12
+00:00:39.646 --> 00:00:45.170
+The audit makes four stops, and the first is
+types: all nine columns are numbers,
+
+13
+00:00:45.170 --> 00:00:46.397
+ready for a model.
+
+14
+00:00:46.647 --> 00:00:52.225
+Second, missing values: there are none, which
+is unusual for real business data.
+
+15
+00:00:52.925 --> 00:00:57.544
+Third, distributions: plot every
+column, starting with the target.
+
+16
+00:00:57.794 --> 00:01:02.649
+House values are right-skewed: the mean, two
+hundred six thousand dollars, sits
+
+17
+00:01:02.649 --> 00:01:05.844
+above the median, one hundred
+seventy-nine thousand.
+
+18
+00:01:06.094 --> 00:01:10.229
+And there's a spike at the far right,
+because the census capped values at five
+
+19
+00:01:10.229 --> 00:01:11.554
+hundred thousand dollars.
+
+20
+00:01:11.804 --> 00:01:15.115
+So expect the model to
+underpredict in wealthy areas.
+
+21
+00:01:15.815 --> 00:01:20.206
+Fourth, correlations: how each
+feature moves with the target.
+
+22
+00:01:20.456 --> 00:01:25.714
+Median income stands out at zero point six
+eight, far ahead of every other feature.
+
+23
+00:01:25.964 --> 00:01:30.150
+But a correlation only says two
+things move together, not why.
+
+24
+00:01:30.850 --> 00:01:36.019
+Last comes the leakage sniff test: is any
+feature secretly carrying the answer?
+
+25
+00:01:36.269 --> 00:01:41.342
+It flags a name that hints at the target,
+like price or value, and a correlation
+
+26
+00:01:41.342 --> 00:01:44.069
+with the target above zero
+point nine five.
+
+27
+00:01:44.319 --> 00:01:49.176
+It also flags a feature you wouldn't have at
+prediction time, and an I D column that
+
+28
+00:01:49.176 --> 00:01:50.332
+encodes the outcome.
+
+29
+00:01:50.582 --> 00:01:55.926
+Here the strongest correlation is income, at
+zero point six eight five, far below
+
+30
+00:01:55.926 --> 00:01:56.586
+that line.
+
+31
+00:01:56.836 --> 00:02:01.796
+The numbers raise no red flag, but you still
+read every feature name yourself.
+
+32
+00:02:02.496 --> 00:02:06.981
+Explore only the rows you train on, and
+sniff for leaks before you model.
+
+33
+00:02:07.231 --> 00:02:08.700
+See you in the next video.
