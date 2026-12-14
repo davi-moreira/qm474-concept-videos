@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A decision tree is a flowchart of yes/no questions · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 1 of 2</p>
+  <h1>A decision tree is a flowchart of yes/no questions</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The oncologists at the State Health Department can&#x27;t explain to a patient why the</p><p>screening model flagged them.</p><p>Their request is simple: I need to see the decision logic.</p><p>A decision tree opens that sealed box into a flowchart.</p><p>At every step it asks one yes-or-no question about a single feature.</p><p>A yes sends the row down the left branch, and a no sends it down the right.</p><p>Here is the small tree from your notebook, fit on two hundred toy points.</p><p>The top box is the root, and every training row enters there.</p><p>Its question: is feature two at most zero point one nine seven?</p><p>Every box prints the same short report: samples is how many rows reached it, here</p><p>two hundred.</p><p>Value is how they divide between the two classes: ninety-seven of class A, one</p><p>hundred three of class B.</p><p>Class is the majority, so this box says class B, and gini says how mixed the box is.</p><p>Now the rows answer: ninety-five say yes and go left, one hundred five say no and go</p><p>right.</p><p>Each side asks one more question, and the rows come to rest in four leaves:</p><p>eighty-eight, seven, one hundred four, and a single row.</p><p>A leaf is a box with no question left, so its class is the tree&#x27;s prediction.</p><p>Now follow one new row.</p><p>Is feature two at most zero point one nine seven? Yes. Is feature one at most zero</p><p>point nine zero six? Yes.</p><p>Two questions, and the answer is class A.</p><p>If you were predicting a price, the leaf would hold an average value instead of a</p><p>class.</p><p>A decision tree is a short list of yes-or-no questions that any clinician can read</p><p>aloud.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

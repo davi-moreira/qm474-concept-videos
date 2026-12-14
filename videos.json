@@ -142,5 +142,37 @@
   "anchor": "## 5. The Pattern From nb09 On",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07_thumb.jpg"
+ },
+ "11_decision_trees_c01": {
+  "nb": "nb11",
+  "title": "A decision tree is a flowchart of yes/no questions",
+  "length": "1:52",
+  "anchor": "2. Decision Tree Intuition",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c01_thumb.jpg"
+ },
+ "11_decision_trees_c02": {
+  "nb": "nb11",
+  "title": "One feature per question: the plane cut into rectangles",
+  "length": "1:57",
+  "anchor": "2. Decision Tree Intuition",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c02_thumb.jpg"
+ },
+ "12_random_forests_importance_c01": {
+  "nb": "nb12",
+  "title": "Bagging: many trees, each on its own bootstrap sample",
+  "length": "1:55",
+  "anchor": "3. From Single Tree to Forest",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c01_thumb.jpg"
+ },
+ "12_random_forests_importance_c02": {
+  "nb": "nb12",
+  "title": "One tree against fifty: what winning every fold can and cannot show",
+  "length": "2:01",
+  "anchor": "4. Single Tree vs Random Forest",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02_thumb.jpg"
  }
 }

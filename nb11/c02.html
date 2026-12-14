@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One feature per question: the plane cut into rectangles · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 2 of 2</p>
+  <h1>One feature per question: the plane cut into rectangles</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
+      <source src="c02.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
+      Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The oncologists asked to see the decision logic, and a tree hands it to them as a</p><p>flowchart of yes or no questions.</p><p>Here&#x27;s that same kind of tree drawn where the data live: two hundred toy points, one</p><p>feature on each axis.</p><p>Think of the plane as a sheet of paper, and the tree as a cutter that only cuts</p><p>straight across or straight down.</p><p>The first question, is feature two below about zero point two, is one straight cut</p><p>across the whole sheet.</p><p>The second question is about feature one, so it cuts straight down, only through the</p><p>lower piece.</p><p>The third cuts across again, only through the upper piece.</p><p>Three cuts leave four rectangles, one for each leaf of the flowchart.</p><p>Inside a rectangle the tree gives one constant answer: every point that lands there</p><p>gets the same class.</p><p>The flowchart and the cut sheet are the same fitted model, seen two ways.</p><p>You might be wondering why no cut is ever diagonal.</p><p>Each question is about one feature, so its cut has to run perpendicular to that</p><p>feature&#x27;s axis.</p><p>A logistic regression can draw a single diagonal line that uses both features at</p><p>once.</p><p>A tree has to imitate that line with a staircase of cuts, and every step of the</p><p>staircase costs depth.</p><p>So turn the depth dial on the toy points.</p><p>One question gives two rectangles, and many points sit on the wrong side.</p><p>Two questions give four, and three give six.</p><p>At depth six there are nineteen, and several are little fences around one or two</p><p>points: the tree is memorizing.</p><p>That&#x27;s the bias-variance trade-off you&#x27;ve already met, now as geometry.</p><p>The notebook&#x27;s two real datasets have eight and thirty features, but the rule is</p><p>identical: one feature per question, one straight cut.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
