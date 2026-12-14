@@ -1,0 +1,156 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.453
+The CEO of HomeValue asks which features
+drive prices the most, and why coastal
+
+2
+00:00:06.453 --> 00:00:07.670
+houses cost more.
+
+3
+00:00:07.920 --> 00:00:12.833
+The coefficient chart seems to answer her:
+the two location bars are the longest,
+
+4
+00:00:12.833 --> 00:00:14.289
+even longer than income.
+
+5
+00:00:14.539 --> 00:00:18.179
+Before you hand her that ranking, look
+at how those bars were built.
+
+6
+00:00:18.879 --> 00:00:24.331
+Start with two smaller bars: average bedrooms
+at about plus zero point two eight,
+
+7
+00:00:24.331 --> 00:00:27.899
+and average rooms at about
+minus zero point two five.
+
+8
+00:00:28.149 --> 00:00:30.957
+That doesn't mean extra
+rooms lower prices.
+
+9
+00:00:31.207 --> 00:00:36.064
+Rooms include bedrooms, so the two columns
+move together, with a correlation of
+
+10
+00:00:36.064 --> 00:00:37.785
+about zero point eight four.
+
+11
+00:00:38.485 --> 00:00:43.379
+Picture two tugboats lashed together by a
+short rope, pushing one barge from
+
+12
+00:00:43.379 --> 00:00:44.345
+opposite sides.
+
+13
+00:00:44.595 --> 00:00:49.388
+Each engine roars, but the barge only moves
+by the small difference between them.
+
+14
+00:00:49.638 --> 00:00:54.388
+That's what the model did here: it split the
+information the two columns share into
+
+15
+00:00:54.388 --> 00:00:56.677
+two coefficients that offset each other.
+
+16
+00:00:56.927 --> 00:01:01.613
+That's multicollinearity, and it makes
+individual coefficients unstable.
+
+17
+00:01:02.313 --> 00:01:07.819
+Now the two longest bars: latitude and
+longitude are tied even more tightly, with a
+
+18
+00:01:07.819 --> 00:01:11.070
+correlation of about minus
+zero point nine three.
+
+19
+00:01:11.320 --> 00:01:16.391
+California's block groups run along a diagonal
+from northwest to southeast, so the
+
+20
+00:01:16.391 --> 00:01:18.679
+model can only use the two as a pair.
+
+21
+00:01:18.929 --> 00:01:23.562
+Their two large coefficients partly cancel,
+and together they say where a block
+
+22
+00:01:23.562 --> 00:01:25.497
+group sits relative to the coast.
+
+23
+00:01:25.747 --> 00:01:30.283
+So here's what the model can tell her: with
+the other features held fixed, the
+
+24
+00:01:30.283 --> 00:01:33.307
+predicted price rises toward
+the south and the west.
+
+25
+00:01:34.607 --> 00:01:37.945
+You might be wondering how
+location can outrank income.
+
+26
+00:01:38.195 --> 00:01:43.909
+On its own, latitude correlates only about
+minus zero point one five with price, and
+
+27
+00:01:43.909 --> 00:01:46.834
+longitude about minus zero
+point zero four.
+
+28
+00:01:47.084 --> 00:01:51.399
+Median income, on its own, correlates
+about zero point six nine.
+
+29
+00:01:51.649 --> 00:01:56.823
+A coefficient answers a different question:
+what a feature adds with the other seven
+
+30
+00:01:56.823 --> 00:01:57.501
+held fixed.
+
+31
+00:01:58.201 --> 00:02:03.757
+So read a correlated pair jointly, never one
+bar alone, and don't rank latitude
+
+32
+00:02:03.757 --> 00:02:05.515
+above income as a driver.
+
+33
+00:02:05.765 --> 00:02:07.233
+See you in the next video.

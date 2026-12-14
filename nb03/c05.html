@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residuals: reading where the model misses · Notebook 03</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 5 of 6</p>
+  <h1>Residuals: reading where the model misses</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c05.vtt" default>
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO has one number for how far off the model is.</p><p>The next question is where it&#x27;s off, and for that I look at every miss.</p><p>Start with the picture you&#x27;d show the CEO: one dot for each validation block group,</p><p>actual value across, predicted value up.</p><p>On the diagonal, prediction and actual agree, so a perfect model would put every dot</p><p>on that line.</p><p>The thread from each dot across to the line is its residual: actual minus predicted.</p><p>A dot to the right of the line has a positive residual, so the model under-priced</p><p>that block group.</p><p>Now I pull the diagonal flat, and every thread stands up on a zero line.</p><p>These are the same misses in a second view, and the horizontal axis now reads the</p><p>predicted value.</p><p>Above zero the model under-priced, and below zero it over-priced.</p><p>What you hope to see is a shapeless band, centered on zero and equally wide all the</p><p>way across.</p><p>A curve would mean the model is missing something.</p><p>A funnel that opens to the right, as this cloud does, means the errors grow for the</p><p>neighborhoods the model prices highest.</p><p>That&#x27;s a business risk, because one overall root mean squared error understates the</p><p>uncertainty for expensive neighborhoods.</p><p>Now let the same dots fall into a histogram of the residuals.</p><p>You might be wondering whether it has to be a bell curve, and it doesn&#x27;t.</p><p>Check four things instead: the center, which should sit near zero, and the spread,</p><p>the width of a typical miss.</p><p>Then the asymmetry, where a long right tail means block groups the model</p><p>under-prices by a lot, and any unusual observations far from the rest.</p><p>Here the average residual is almost exactly zero, and the standard deviation, about</p><p>zero point seven two, nearly matches the root mean squared error.</p><p>So a single error number says how much the model misses, and the residual plots show</p><p>you where.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

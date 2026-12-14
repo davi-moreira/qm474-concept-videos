@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From floor to incumbent: improvement over the baseline · Notebook 03</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 4 of 6</p>
+  <h1>From floor to incumbent: improvement over the baseline</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Before HomeValue&#x27;s CEO pays for a real model, one question matters: is it any better</p><p>than guessing?</p><p>I picture that question as a limbo bar.</p><p>The baseline sets the bar: predict the same value for every block group, and measure</p><p>how far off you are.</p><p>On the validation rows, the mean baseline&#x27;s root mean squared error is about one</p><p>hundred sixteen thousand dollars.</p><p>Every model has to pass under that bar, and one that can&#x27;t has added no value.</p><p>The first real candidate is the simplest one: a linear regression on all eight</p><p>features.</p><p>Scaling and fitting sit in one pipeline, fit on the training rows only.</p><p>Its error comes out near seventy-two thousand dollars, and it passes under the bar.</p><p>To say how much better, take the baseline&#x27;s error, subtract the model&#x27;s, and divide</p><p>by the baseline&#x27;s.</p><p>Here that&#x27;s about thirty-eight percent: more than a third of the baseline&#x27;s error is</p><p>gone.</p><p>Label the result with its baseline and its metric; in the notebook, you&#x27;ll run it</p><p>yourself on mean absolute error.</p><p>You might be wondering whether that means the model is good enough to use.</p><p>Not yet: clearing the bar is evidence that the eight features carry real signal.</p><p>To decide whether it&#x27;s good enough for HomeValue, you have to look at the individual</p><p>errors.</p><p>Now watch the bar: it drops to the model that just cleared it.</p><p>That linear regression is the incumbent now, the model every new candidate has to</p><p>beat.</p><p>And a later model replaces it only when it wins by a margin you declared before</p><p>comparing.</p><p>So the baseline is only the first bar, and the model that beats it becomes the next</p><p>one.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

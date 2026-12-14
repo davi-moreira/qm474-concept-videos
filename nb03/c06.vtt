@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.051
+HomeValue's CEO hears one number: on
+average, an estimate misses by about
+
+2
+00:00:06.051 --> 00:00:08.137
+fifty-three thousand dollars.
+
+3
+00:00:08.387 --> 00:00:13.530
+But an average can't tell you whether every
+miss is that size, so line them up and
+
+4
+00:00:13.530 --> 00:00:13.930
+look.
+
+5
+00:00:14.544 --> 00:00:19.238
+Here are all four thousand one hundred
+twenty-eight validation misses, sorted from
+
+6
+00:00:19.238 --> 00:00:20.841
+the smallest to the largest.
+
+7
+00:00:21.091 --> 00:00:25.264
+Most of the line stays low, and then
+the far end climbs steeply.
+
+8
+00:00:25.964 --> 00:00:30.723
+Walk to the middle bar: about forty-one
+thousand dollars, so half the block groups
+
+9
+00:00:30.723 --> 00:00:32.406
+are missed by less than that.
+
+10
+00:00:32.656 --> 00:00:37.473
+You might be wondering: if half my misses are
+under forty-one thousand, why is the
+
+11
+00:00:37.473 --> 00:00:39.177
+average fifty-three thousand?
+
+12
+00:00:39.427 --> 00:00:42.999
+Because a smaller group of large
+misses pulls the average up.
+
+13
+00:00:44.099 --> 00:00:48.817
+Now light up the tallest tenth of the line:
+four hundred thirteen block groups.
+
+14
+00:00:49.067 --> 00:00:54.318
+Pour every miss into a jar, from the smallest
+to the largest, until the jar holds
+
+15
+00:00:54.318 --> 00:00:55.939
+the total absolute error.
+
+16
+00:00:56.189 --> 00:01:00.736
+That tallest tenth fills about a third of
+the jar: about thirty-two percent.
+
+17
+00:01:01.436 --> 00:01:07.141
+Now square each miss first, the way root mean
+squared error does, so a miss twice as
+
+18
+00:01:07.141 --> 00:01:08.771
+large counts four times.
+
+19
+00:01:09.021 --> 00:01:12.989
+The short bars almost vanish,
+and the tall end towers.
+
+20
+00:01:13.239 --> 00:01:18.595
+Pour again: the same tenth now fills about
+sixty percent of the total squared error.
+
+21
+00:01:19.695 --> 00:01:24.694
+That's exactly why large misses move root
+mean squared error much more than mean
+
+22
+00:01:24.694 --> 00:01:25.631
+absolute error.
+
+23
+00:01:25.881 --> 00:01:31.171
+And to tell the CEO how often big misses
+happen, count the errors above a dollar
+
+24
+00:01:31.171 --> 00:01:32.361
+amount you choose.
+
+25
+00:01:33.061 --> 00:01:38.002
+A few large misses carry a third of the
+absolute error and most of the squared
+
+26
+00:01:38.002 --> 00:01:40.029
+error, so look past the average.
+
+27
+00:01:40.279 --> 00:01:41.747
+See you in the next video.

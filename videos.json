@@ -87,6 +87,158 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11_thumb.jpg"
  },
+ "02_preprocessing_pipelines_c01": {
+  "nb": "nb02",
+  "title": "The data audit: types, gaps and unique counts",
+  "length": "1:42",
+  "anchor": "3. Data Audit Report Function",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c01_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c02": {
+  "nb": "nb02",
+  "title": "The ColumnTransformer: one lane for numbers, one for categories",
+  "length": "2:05",
+  "anchor": "4.2 Build Preprocessing Pipeline",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c02_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c03": {
+  "nb": "nb02",
+  "title": "Filling the gaps: why HomeValue picks the median",
+  "length": "1:48",
+  "anchor": "4.2 Build Preprocessing Pipeline",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c03_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c04": {
+  "nb": "nb02",
+  "title": "Turning categories and dates into numbers",
+  "length": "1:52",
+  "anchor": "4.2.1 Beyond This Dataset",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c04_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c05": {
+  "nb": "nb02",
+  "title": "Thousands of categories: TargetEncoder without leakage",
+  "length": "1:35",
+  "anchor": "4.2.1 Beyond This Dataset",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c05_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c06": {
+  "nb": "nb02",
+  "title": "The Pipeline: fit on training rows only, by construction",
+  "length": "1:46",
+  "anchor": "4.3 Full Pipeline: Preprocessing + Model",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c06_thumb.jpg"
+ },
+ "02_preprocessing_pipelines_c07": {
+  "nb": "nb02",
+  "title": "R\u00b2 on training and validation rows",
+  "length": "2:03",
+  "anchor": "What Is R\u00b2 (R-Squared)?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb02/c07_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c01": {
+  "nb": "nb03",
+  "title": "MAE and RMSE: two ways to average the same misses",
+  "length": "2:20",
+  "anchor": "3. Regression Metrics: MAE, RMSE, R\u00b2",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c01_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c02": {
+  "nb": "nb03",
+  "title": "R\u00b2: how much better than predicting the mean",
+  "length": "1:49",
+  "anchor": "R\u00b2 (Coefficient of Determination)",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c02_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c03": {
+  "nb": "nb03",
+  "title": "The baseline: the median for MAE, the mean for RMSE and R\u00b2",
+  "length": "2:01",
+  "anchor": "4.1 Why Baselines Matter",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c03_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c04": {
+  "nb": "nb03",
+  "title": "From floor to incumbent: improvement over the baseline",
+  "length": "1:47",
+  "anchor": "5. Simple Linear Model",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c04_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c05": {
+  "nb": "nb03",
+  "title": "Residuals: reading where the model misses",
+  "length": "2:04",
+  "anchor": "6. Residual Analysis",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c05_thumb.jpg"
+ },
+ "03_regression_metrics_baselines_c06": {
+  "nb": "nb03",
+  "title": "A few large misses carry most of the squared error",
+  "length": "1:46",
+  "anchor": "6. Residual Analysis",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb03/c06_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c01": {
+  "nb": "nb04",
+  "title": "What a scaled coefficient says",
+  "length": "2:11",
+  "anchor": "3. Coefficient Interpretation",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c01_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c02": {
+  "nb": "nb04",
+  "title": "Correlated features: read the pair, not the bar",
+  "length": "2:10",
+  "anchor": "Two smaller coefficients deserve a second look",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c02_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c03": {
+  "nb": "nb04",
+  "title": "Interaction terms: when one effect depends on another",
+  "length": "2:05",
+  "anchor": "4. Feature Engineering: Interactions",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c03_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c04": {
+  "nb": "nb04",
+  "title": "Degree-2 polynomial features: eight columns become forty-four",
+  "length": "2:14",
+  "anchor": "PAUSE-AND-DO Exercise 1",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c04_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c05": {
+  "nb": "nb04",
+  "title": "The validation leader is a nominee, not a champion",
+  "length": "1:57",
+  "anchor": "5. Feature Engineering Reflection and Model Comparison",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c05_thumb.jpg"
+ },
+ "04_linear_features_diagnostics_c06": {
+  "nb": "nb04",
+  "title": "A catastrophic R\u00b2 traced to two rows",
+  "length": "2:15",
+  "anchor": "6.1 Where the Damage Actually Comes From",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb04/c06_thumb.jpg"
+ },
  "05_regularization_project_proposal_c01": {
   "nb": "nb05",
   "title": "A penalty on coefficient size",

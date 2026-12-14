@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.011
+Before HomeValue pays for any model, the
+CEO asks: how well does a no-skill
+
+2
+00:00:06.011 --> 00:00:07.331
+prediction perform?
+
+3
+00:00:07.581 --> 00:00:12.849
+No skill means one guess, the same number
+for every block group, whatever its
+
+4
+00:00:12.849 --> 00:00:14.628
+income, location, or size.
+
+5
+00:00:15.328 --> 00:00:19.029
+Here are the training rows, lined up by
+home value, with a pile at the
+
+6
+00:00:19.029 --> 00:00:20.986
+five-hundred-thousand-dollar ceiling.
+
+7
+00:00:21.236 --> 00:00:26.200
+Drop one pin on that line: it's your single
+guess, and each row's miss is its
+
+8
+00:00:26.200 --> 00:00:27.489
+distance to the pin.
+
+9
+00:00:27.739 --> 00:00:31.636
+Which spot is best? That depends on
+how you add up the misses.
+
+10
+00:00:32.336 --> 00:00:37.456
+Slide the pin and add up the plain
+distances: that's the total absolute error.
+
+11
+00:00:37.706 --> 00:00:42.084
+It bottoms out at the median, the value
+with half the rows on each side.
+
+12
+00:00:42.784 --> 00:00:47.359
+Now square each distance before adding,
+so the far rows count extra.
+
+13
+00:00:47.609 --> 00:00:52.689
+This total bottoms out a little to the right,
+at the mean, pulled by the expensive
+
+14
+00:00:52.689 --> 00:00:53.089
+rows.
+
+15
+00:00:53.249 --> 00:00:57.761
+So each one is the best possible
+constant for its own idea of cost.
+
+16
+00:00:58.461 --> 00:01:03.197
+In the notebook, the dummy regressor learns
+both constants from the training rows,
+
+17
+00:01:03.197 --> 00:01:05.681
+then you score them on the
+validation rows.
+
+18
+00:01:05.931 --> 00:01:11.205
+On mean absolute error, the median baseline
+wins: zero point eight eight seven
+
+19
+00:01:11.205 --> 00:01:13.437
+against zero point nine one four.
+
+20
+00:01:13.687 --> 00:01:19.484
+On root mean squared error, they trade places:
+the mean baseline wins, one point one
+
+21
+00:01:19.484 --> 00:01:21.623
+six against one point one nine.
+
+22
+00:01:21.873 --> 00:01:26.480
+That ordering shows up here, but on rows
+the constants never saw, it isn't
+
+23
+00:01:26.480 --> 00:01:27.165
+guaranteed.
+
+24
+00:01:27.865 --> 00:01:30.442
+You might be wondering which
+one is the baseline.
+
+25
+00:01:30.692 --> 00:01:35.563
+It's the one that matches your primary metric:
+the median for mean absolute error,
+
+26
+00:01:35.563 --> 00:01:38.592
+the mean for root mean squared
+error and R squared.
+
+27
+00:01:38.842 --> 00:01:42.244
+Compare against the weaker constant,
+and you flatter your model.
+
+28
+00:01:42.944 --> 00:01:48.045
+That's the floor: if your model can't beat the
+right constant, debug before you go
+
+29
+00:01:48.045 --> 00:01:48.792
+any further.
+
+30
+00:01:49.042 --> 00:01:54.111
+A baseline is one constant guess, and the
+fair one is the best constant for the
+
+31
+00:01:54.111 --> 00:01:55.202
+metric you chose.
+
+32
+00:01:55.452 --> 00:01:56.921
+See you in the next video.

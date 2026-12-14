@@ -1,0 +1,151 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.403
+HomeValue's CEO asked for a model that
+predicts median house values, and now it's
+
+2
+00:00:06.403 --> 00:00:08.132
+built: so how good is it?
+
+3
+00:00:08.382 --> 00:00:11.448
+The number that answers that
+question is R squared.
+
+4
+00:00:12.148 --> 00:00:16.675
+Start with the laziest model there is:
+always guess the average price.
+
+5
+00:00:16.925 --> 00:00:21.390
+Every neighborhood misses that flat line by
+some amount, and all those misses
+
+6
+00:00:21.390 --> 00:00:23.362
+together are the spread in prices.
+
+7
+00:00:24.062 --> 00:00:27.850
+Now let the model predict, and most
+of those misses get shorter.
+
+8
+00:00:28.100 --> 00:00:31.372
+R squared is the share of the
+spread the model accounts for.
+
+9
+00:00:31.622 --> 00:00:36.995
+One means every price is predicted perfectly,
+and zero means no better than always
+
+10
+00:00:36.995 --> 00:00:38.371
+guessing the average.
+
+11
+00:00:39.471 --> 00:00:44.302
+HomeValue's pipeline scores zero point six zero
+three five on the training rows, the
+
+12
+00:00:44.302 --> 00:00:46.027
+neighborhoods it learned from.
+
+13
+00:00:46.277 --> 00:00:50.422
+A high score there means little on its
+own, because the model might just be
+
+14
+00:00:50.422 --> 00:00:51.030
+memorizing.
+
+15
+00:00:51.280 --> 00:00:56.669
+On the validation rows, which it has never
+seen, it scores zero point six one six
+
+16
+00:00:56.669 --> 00:00:59.596
+nine: that's the score your
+CEO cares about.
+
+17
+00:00:59.846 --> 00:01:04.890
+So the model explains about sixty-two percent
+of the price variation on unseen data,
+
+18
+00:01:04.890 --> 00:01:07.833
+and about thirty-eight
+percent stays unexplained.
+
+19
+00:01:08.533 --> 00:01:10.900
+Now read the gap between the two scores.
+
+20
+00:01:11.150 --> 00:01:16.600
+If training sat far above validation, the
+model would be memorizing; if both were
+
+21
+00:01:16.600 --> 00:01:18.484
+low, it would be too simple.
+
+22
+00:01:18.734 --> 00:01:23.222
+Here the two are nearly level, so this
+split shows no sign of overfitting.
+
+23
+00:01:23.922 --> 00:01:27.701
+You might be wondering how validation
+can come out above training.
+
+24
+00:01:27.951 --> 00:01:33.256
+It's unusual, but not impossible, and the
+gap is only about zero point zero one
+
+25
+00:01:33.256 --> 00:01:33.659
+three.
+
+26
+00:01:33.909 --> 00:01:38.456
+Any validation set is one random draw of
+four thousand one hundred twenty-eight
+
+27
+00:01:38.456 --> 00:01:42.197
+neighborhoods, and this draw happens
+to be a slightly easier one.
+
+28
+00:01:42.447 --> 00:01:47.455
+With only eight coefficients, the model has
+little room to overfit, so the luck of
+
+29
+00:01:47.455 --> 00:01:50.264
+the draw decides which score
+comes out on top.
+
+30
+00:01:51.364 --> 00:01:55.825
+R squared tells you the share of the spread
+your model explains, and the validation
+
+31
+00:01:55.825 --> 00:01:57.760
+rows tell you whether to believe it.
+
+32
+00:01:58.010 --> 00:01:59.478
+See you in the next video.

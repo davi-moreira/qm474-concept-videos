@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A few large misses carry most of the squared error · Notebook 03</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 03 · concept video 6 of 6</p>
+  <h1>A few large misses carry most of the squared error</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c06.vtt" default>
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb03_regression_metrics_baselines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO hears one number: on average, an estimate misses by about</p><p>fifty-three thousand dollars.</p><p>But an average can&#x27;t tell you whether every miss is that size, so line them up and</p><p>look.</p><p>Here are all four thousand one hundred twenty-eight validation misses, sorted from</p><p>the smallest to the largest.</p><p>Most of the line stays low, and then the far end climbs steeply.</p><p>Walk to the middle bar: about forty-one thousand dollars, so half the block groups</p><p>are missed by less than that.</p><p>You might be wondering: if half my misses are under forty-one thousand, why is the</p><p>average fifty-three thousand?</p><p>Because a smaller group of large misses pulls the average up.</p><p>Now light up the tallest tenth of the line: four hundred thirteen block groups.</p><p>Pour every miss into a jar, from the smallest to the largest, until the jar holds</p><p>the total absolute error.</p><p>That tallest tenth fills about a third of the jar: about thirty-two percent.</p><p>Now square each miss first, the way root mean squared error does, so a miss twice as</p><p>large counts four times.</p><p>The short bars almost vanish, and the tall end towers.</p><p>Pour again: the same tenth now fills about sixty percent of the total squared error.</p><p>That&#x27;s exactly why large misses move root mean squared error much more than mean</p><p>absolute error.</p><p>And to tell the CEO how often big misses happen, count the errors above a dollar</p><p>amount you choose.</p><p>A few large misses carry a third of the absolute error and most of the squared</p><p>error, so look past the average.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

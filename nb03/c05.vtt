@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.958
+HomeValue's CEO has one number for
+how far off the model is.
+
+2
+00:00:05.208 --> 00:00:09.650
+The next question is where it's off, and
+for that I look at every miss.
+
+3
+00:00:10.350 --> 00:00:15.806
+Start with the picture you'd show the CEO: one
+dot for each validation block group,
+
+4
+00:00:15.806 --> 00:00:18.436
+actual value across, predicted value up.
+
+5
+00:00:18.686 --> 00:00:24.292
+On the diagonal, prediction and actual agree,
+so a perfect model would put every dot
+
+6
+00:00:24.292 --> 00:00:25.160
+on that line.
+
+7
+00:00:25.410 --> 00:00:30.947
+The thread from each dot across to the line is
+its residual: actual minus predicted.
+
+8
+00:00:31.197 --> 00:00:35.835
+A dot to the right of the line has a positive
+residual, so the model under-priced
+
+9
+00:00:35.835 --> 00:00:36.809
+that block group.
+
+10
+00:00:37.509 --> 00:00:42.249
+Now I pull the diagonal flat, and every
+thread stands up on a zero line.
+
+11
+00:00:42.499 --> 00:00:47.238
+These are the same misses in a second view,
+and the horizontal axis now reads the
+
+12
+00:00:47.238 --> 00:00:48.174
+predicted value.
+
+13
+00:00:48.424 --> 00:00:52.997
+Above zero the model under-priced,
+and below zero it over-priced.
+
+14
+00:00:53.697 --> 00:00:58.918
+What you hope to see is a shapeless band,
+centered on zero and equally wide all the
+
+15
+00:00:58.918 --> 00:00:59.610
+way across.
+
+16
+00:00:59.860 --> 00:01:02.566
+A curve would mean the model
+is missing something.
+
+17
+00:01:02.816 --> 00:01:07.600
+A funnel that opens to the right, as this
+cloud does, means the errors grow for the
+
+18
+00:01:07.600 --> 00:01:09.848
+neighborhoods the model prices highest.
+
+19
+00:01:10.098 --> 00:01:14.979
+That's a business risk, because one overall
+root mean squared error understates the
+
+20
+00:01:14.979 --> 00:01:17.331
+uncertainty for expensive neighborhoods.
+
+21
+00:01:18.031 --> 00:01:21.620
+Now let the same dots fall into a
+histogram of the residuals.
+
+22
+00:01:21.870 --> 00:01:25.752
+You might be wondering whether it has to
+be a bell curve, and it doesn't.
+
+23
+00:01:26.002 --> 00:01:31.285
+Check four things instead: the center, which
+should sit near zero, and the spread,
+
+24
+00:01:31.285 --> 00:01:33.089
+the width of a typical miss.
+
+25
+00:01:33.339 --> 00:01:37.945
+Then the asymmetry, where a long right
+tail means block groups the model
+
+26
+00:01:37.945 --> 00:01:42.424
+under-prices by a lot, and any unusual
+observations far from the rest.
+
+27
+00:01:42.674 --> 00:01:47.919
+Here the average residual is almost exactly
+zero, and the standard deviation, about
+
+28
+00:01:47.919 --> 00:01:52.026
+zero point seven two, nearly matches
+the root mean squared error.
+
+29
+00:01:52.726 --> 00:01:57.837
+So a single error number says how much the
+model misses, and the residual plots show
+
+30
+00:01:57.837 --> 00:01:58.446
+you where.
+
+31
+00:01:58.696 --> 00:02:00.164
+See you in the next video.

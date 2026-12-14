@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.136
+HomeValue's CEO asks a simple question:
+how far off are our predictions?
+
+2
+00:00:06.386 --> 00:00:11.102
+There are two honest answers, and they
+average the very same misses in different
+
+3
+00:00:11.102 --> 00:00:11.502
+ways.
+
+4
+00:00:12.097 --> 00:00:17.159
+Picture every miss as a stick: the gap between
+the model's estimate and the recorded
+
+5
+00:00:17.159 --> 00:00:17.559
+value.
+
+6
+00:00:17.771 --> 00:00:22.906
+Lay the sticks end to end, then cut that
+line into equal pieces, one for each
+
+7
+00:00:22.906 --> 00:00:23.640
+prediction.
+
+8
+00:00:23.890 --> 00:00:29.190
+One piece is the mean absolute error: on
+average, how far off is the estimate?
+
+9
+00:00:29.440 --> 00:00:34.879
+Every dollar counts the same: one
+forty-thousand-dollar miss adds exactly as much as
+
+10
+00:00:34.879 --> 00:00:37.081
+two twenty-thousand-dollar misses.
+
+11
+00:00:37.781 --> 00:00:42.963
+The root mean squared error asks a different
+question: how big are our misses when
+
+12
+00:00:42.963 --> 00:00:44.669
+the large ones count extra?
+
+13
+00:00:44.919 --> 00:00:47.671
+This time, build a square on every stick.
+
+14
+00:00:47.921 --> 00:00:52.882
+Now one forty-thousand-dollar miss adds as
+much as four twenty-thousand-dollar
+
+15
+00:00:52.882 --> 00:00:53.327
+misses.
+
+16
+00:00:53.577 --> 00:00:59.097
+Pool all that area and share it out equally,
+as if every miss were the same size.
+
+17
+00:00:59.347 --> 00:01:03.532
+The side of that average square is the root
+mean squared error, and taking the
+
+18
+00:01:03.532 --> 00:01:05.624
+square root brings you back to dollars.
+
+19
+00:01:06.724 --> 00:01:11.459
+Now the real numbers: the linear regression
+you'll fit, scored on the validation
+
+20
+00:01:11.459 --> 00:01:12.228
+block groups.
+
+21
+00:01:12.478 --> 00:01:17.204
+The mean absolute error is about fifty-three
+thousand dollars, and the root mean
+
+22
+00:01:17.204 --> 00:01:19.804
+squared error is about
+seventy-two thousand.
+
+23
+00:01:20.054 --> 00:01:25.040
+The second is never smaller than the first,
+and they're equal only when every miss
+
+24
+00:01:25.040 --> 00:01:26.074
+is the same size.
+
+25
+00:01:26.324 --> 00:01:31.434
+So the gap tells you the misses vary in size,
+but not which block groups are missed
+
+26
+00:01:31.434 --> 00:01:31.834
+badly.
+
+27
+00:01:32.503 --> 00:01:37.478
+You might be wondering: will a new estimate
+land within seventy-two thousand dollars
+
+28
+00:01:37.478 --> 00:01:38.663
+of the actual value?
+
+29
+00:01:38.913 --> 00:01:43.990
+No: it summarizes all the validation block
+groups, and it isn't a range for any
+
+30
+00:01:43.990 --> 00:01:45.147
+single prediction.
+
+31
+00:01:45.847 --> 00:01:49.423
+So which one fits? Ask what
+a miss costs you.
+
+32
+00:01:49.673 --> 00:01:53.960
+If the cost grows in step with the miss,
+the mean absolute error fits.
+
+33
+00:01:54.210 --> 00:01:58.978
+If doubling the miss makes it four times as
+costly, the squared version fits.
+
+34
+00:01:59.228 --> 00:02:04.539
+Real costs rarely follow either exactly, so
+treat the squared version as a stand-in
+
+35
+00:02:04.539 --> 00:02:06.971
+for big misses deserving extra weight.
+
+36
+00:02:07.671 --> 00:02:13.985
+Same misses, two averages: one treats every
+dollar alike, the other lets big misses
+
+37
+00:02:13.985 --> 00:02:14.898
+count extra.
+
+38
+00:02:15.148 --> 00:02:16.616
+See you in the next video.

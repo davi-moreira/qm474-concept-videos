@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R² on training and validation rows · Notebook 02</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 02 · concept video 7 of 7</p>
+  <h1>R² on training and validation rows</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c07.vtt" default>
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts median house values, and now it&#x27;s</p><p>built: so how good is it?</p><p>The number that answers that question is R squared.</p><p>Start with the laziest model there is: always guess the average price.</p><p>Every neighborhood misses that flat line by some amount, and all those misses</p><p>together are the spread in prices.</p><p>Now let the model predict, and most of those misses get shorter.</p><p>R squared is the share of the spread the model accounts for.</p><p>One means every price is predicted perfectly, and zero means no better than always</p><p>guessing the average.</p><p>HomeValue&#x27;s pipeline scores zero point six zero three five on the training rows, the</p><p>neighborhoods it learned from.</p><p>A high score there means little on its own, because the model might just be</p><p>memorizing.</p><p>On the validation rows, which it has never seen, it scores zero point six one six</p><p>nine: that&#x27;s the score your CEO cares about.</p><p>So the model explains about sixty-two percent of the price variation on unseen data,</p><p>and about thirty-eight percent stays unexplained.</p><p>Now read the gap between the two scores.</p><p>If training sat far above validation, the model would be memorizing; if both were</p><p>low, it would be too simple.</p><p>Here the two are nearly level, so this split shows no sign of overfitting.</p><p>You might be wondering how validation can come out above training.</p><p>It&#x27;s unusual, but not impossible, and the gap is only about zero point zero one</p><p>three.</p><p>Any validation set is one random draw of four thousand one hundred twenty-eight</p><p>neighborhoods, and this draw happens to be a slightly easier one.</p><p>With only eight coefficients, the model has little room to overfit, so the luck of</p><p>the draw decides which score comes out on top.</p><p>R squared tells you the share of the spread your model explains, and the validation</p><p>rows tell you whether to believe it.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.617
+Before HomeValue's CEO pays for a real model,
+one question matters: is it any better
+
+2
+00:00:06.617 --> 00:00:07.587
+than guessing?
+
+3
+00:00:07.837 --> 00:00:10.245
+I picture that question as a limbo bar.
+
+4
+00:00:10.945 --> 00:00:16.123
+The baseline sets the bar: predict the same
+value for every block group, and measure
+
+5
+00:00:16.123 --> 00:00:17.356
+how far off you are.
+
+6
+00:00:17.606 --> 00:00:22.412
+On the validation rows, the mean baseline's
+root mean squared error is about one
+
+7
+00:00:22.412 --> 00:00:24.395
+hundred sixteen thousand dollars.
+
+8
+00:00:24.645 --> 00:00:29.545
+Every model has to pass under that bar, and
+one that can't has added no value.
+
+9
+00:00:30.245 --> 00:00:35.227
+The first real candidate is the simplest
+one: a linear regression on all eight
+
+10
+00:00:35.227 --> 00:00:35.802
+features.
+
+11
+00:00:36.052 --> 00:00:40.708
+Scaling and fitting sit in one pipeline,
+fit on the training rows only.
+
+12
+00:00:40.958 --> 00:00:45.839
+Its error comes out near seventy-two thousand
+dollars, and it passes under the bar.
+
+13
+00:00:46.539 --> 00:00:51.585
+To say how much better, take the baseline's
+error, subtract the model's, and divide
+
+14
+00:00:51.585 --> 00:00:52.679
+by the baseline's.
+
+15
+00:00:52.929 --> 00:00:57.961
+Here that's about thirty-eight percent: more
+than a third of the baseline's error is
+
+16
+00:00:57.961 --> 00:00:58.361
+gone.
+
+17
+00:00:58.510 --> 00:01:03.206
+Label the result with its baseline and its
+metric; in the notebook, you'll run it
+
+18
+00:01:03.206 --> 00:01:05.061
+yourself on mean absolute error.
+
+19
+00:01:05.761 --> 00:01:09.489
+You might be wondering whether that means
+the model is good enough to use.
+
+20
+00:01:09.739 --> 00:01:14.780
+Not yet: clearing the bar is evidence that
+the eight features carry real signal.
+
+21
+00:01:15.030 --> 00:01:19.450
+To decide whether it's good enough for
+HomeValue, you have to look at the individual
+
+22
+00:01:19.450 --> 00:01:19.850
+errors.
+
+23
+00:01:20.518 --> 00:01:24.341
+Now watch the bar: it drops to the
+model that just cleared it.
+
+24
+00:01:24.591 --> 00:01:29.560
+That linear regression is the incumbent now,
+the model every new candidate has to
+
+25
+00:01:29.560 --> 00:01:29.960
+beat.
+
+26
+00:01:30.117 --> 00:01:34.922
+And a later model replaces it only when it
+wins by a margin you declared before
+
+27
+00:01:34.922 --> 00:01:35.530
+comparing.
+
+28
+00:01:36.230 --> 00:01:41.289
+So the baseline is only the first bar, and the
+model that beats it becomes the next
+
+29
+00:01:41.289 --> 00:01:41.689
+one.
+
+30
+00:01:41.783 --> 00:01:43.251
+See you in the next video.

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pipeline: fit on training rows only, by construction · Notebook 02</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 02 · concept video 6 of 7</p>
+  <h1>The Pipeline: fit on training rows only, by construction</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c06.vtt" default>
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb02_preprocessing_pipelines_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked for a model that predicts median house values, and it has to</p><p>hold up on neighborhoods it has never seen.</p><p>You know the rule that protects that: learn every number from the training rows</p><p>only.</p><p>Do the steps by hand, fill the gaps, rescale, fit the model, and each one is a</p><p>separate chance to slip.</p><p>Let one step see the validation rows, and your quality check stops being honest.</p><p>A pipeline chains the preprocessing and the model into one object.</p><p>Inside are two stations: the preprocessor you built, and the regressor, a linear</p><p>regression.</p><p>And on top, one lever.</p><p>Call fit once, with the twelve thousand three hundred eighty-four training rows.</p><p>Every dial inside turns: the medians, the means and standard deviations, and then</p><p>the model&#x27;s coefficients.</p><p>Then the dials lock.</p><p>Now call score with the four thousand one hundred twenty-eight validation rows.</p><p>They pass through the same stations, but the locked dials don&#x27;t move: the rows are</p><p>transformed with the training statistics, then predicted.</p><p>Nobody has to remember the rule, because there&#x27;s no manual step left to get wrong.</p><p>And the test rows stay outside, untouched.</p><p>Here&#x27;s that machine as the notebook prints it.</p><p>Two steps, named preprocessor and regressor, and inside the preprocessor, the lanes</p><p>num and cat.</p><p>Because it&#x27;s one object, you can save the whole pipeline to a file, and it&#x27;ll</p><p>prepare and predict new data the same way.</p><p>With a pipeline, fitting on the training rows only isn&#x27;t a promise you keep: it&#x27;s</p><p>how the machine is built.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

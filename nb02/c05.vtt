@@ -1,0 +1,111 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.398
+HomeValue's CEO asked for a model that
+predicts median house values.
+
+2
+00:00:05.648 --> 00:00:10.396
+Now suppose HomeValue's next file adds a
+neighborhood name to every row, with
+
+3
+00:00:10.396 --> 00:00:12.184
+thousands of different names.
+
+4
+00:00:12.884 --> 00:00:17.388
+One-hot encoding would give every name
+its own column of zeros and ones.
+
+5
+00:00:17.638 --> 00:00:22.805
+With thousands of names, that means thousands
+of new columns, and the feature count
+
+6
+00:00:22.805 --> 00:00:23.365
+explodes.
+
+7
+00:00:24.065 --> 00:00:28.786
+A target encoder folds that whole fan
+back into just one numeric column.
+
+8
+00:00:29.036 --> 00:00:33.341
+It replaces each name with the average price
+of the homes in that neighborhood.
+
+9
+00:00:34.041 --> 00:00:38.536
+You might be wondering: that builds a feature
+from the target, so isn't it exactly
+
+10
+00:00:38.536 --> 00:00:40.236
+the leakage I warned you about?
+
+11
+00:00:40.486 --> 00:00:45.827
+It would be, if each row's own price went into
+its own code, or if the averages came
+
+12
+00:00:45.827 --> 00:00:48.052
+from all the rows before splitting.
+
+13
+00:00:48.752 --> 00:00:51.215
+Two safeguards cut both of those threads.
+
+14
+00:00:51.465 --> 00:00:56.483
+First, the encoder lives inside the pipeline,
+so it learns its averages from the
+
+15
+00:00:56.483 --> 00:00:57.675
+training rows only.
+
+16
+00:00:57.925 --> 00:01:02.039
+Validation and test rows are then coded
+with those training averages.
+
+17
+00:01:02.739 --> 00:01:07.937
+Second, while it fits, the encoder cuts the
+training rows into a few slices.
+
+18
+00:01:08.187 --> 00:01:13.439
+Each training row is coded using averages
+from the other slices, never its own
+
+19
+00:01:13.439 --> 00:01:13.843
+price.
+
+20
+00:01:15.043 --> 00:01:19.787
+Compute those averages by hand on the full
+dataset instead, and you've built one of
+
+21
+00:01:19.787 --> 00:01:21.731
+the most common leaks in practice.
+
+22
+00:01:22.431 --> 00:01:27.450
+A target encoder turns thousands of names into
+one numeric column, and it stays safe
+
+23
+00:01:27.450 --> 00:01:29.840
+as long as it lives inside the pipeline.
+
+24
+00:01:30.090 --> 00:01:31.558
+See you in the next video.

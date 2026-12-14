@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.868
+HomeValue's CEO asked for a model that
+predicts median house values, and the data
+
+2
+00:00:05.868 --> 00:00:09.435
+team wants preprocessing that
+survives every future file.
+
+3
+00:00:09.685 --> 00:00:14.696
+Different kinds of columns need different
+preparation, so one tool sorts them: the
+
+4
+00:00:14.696 --> 00:00:15.857
+column transformer.
+
+5
+00:00:16.557 --> 00:00:22.003
+First, the code reads each column's type, so
+you never type a list of names by hand.
+
+6
+00:00:22.253 --> 00:00:26.059
+Numbers switch onto one lane, and
+text columns onto another.
+
+7
+00:00:26.309 --> 00:00:31.455
+Here, all eight housing features are numbers,
+so all of them take the numeric lane.
+
+8
+00:00:32.155 --> 00:00:37.265
+On the numeric lane, the first station fills
+any missing value, because scikit-learn
+
+9
+00:00:37.265 --> 00:00:38.603
+models crash on a gap.
+
+10
+00:00:38.853 --> 00:00:40.824
+The second station rescales.
+
+11
+00:00:41.074 --> 00:00:46.222
+Median income runs from zero to about
+fifteen, while population runs up to about
+
+12
+00:00:46.222 --> 00:00:47.573
+thirty-five thousand.
+
+13
+00:00:47.823 --> 00:00:52.859
+After standardizing, every feature has a mean
+near zero and a standard deviation
+
+14
+00:00:52.859 --> 00:00:53.425
+near one.
+
+15
+00:00:53.675 --> 00:00:57.585
+Now no feature can sway a model just
+because its numbers are bigger.
+
+16
+00:00:58.285 --> 00:01:03.148
+The categorical lane is idle for now,
+because this table has zero text columns.
+
+17
+00:01:03.398 --> 00:01:08.872
+But picture a future client file with a
+property type: condo, house, or townhome.
+
+18
+00:01:09.122 --> 00:01:12.043
+The first station fills a gap
+with the word missing.
+
+19
+00:01:12.293 --> 00:01:18.017
+Then one-hot encoding turns that one column
+into three columns of zeros and ones,
+
+20
+00:01:18.017 --> 00:01:20.773
+because models need numbers, not words.
+
+21
+00:01:21.973 --> 00:01:26.602
+One more path: any column you didn't
+list falls through and is dropped.
+
+22
+00:01:26.852 --> 00:01:31.841
+That's a safety net: it keeps the target, the
+house value itself, from slipping in
+
+23
+00:01:31.841 --> 00:01:32.997
+among the features.
+
+24
+00:01:33.697 --> 00:01:36.391
+Here's the same junction as you'll
+see it in the notebook.
+
+25
+00:01:36.641 --> 00:01:42.378
+The lane named num is an imputer, then a
+scaler; the lane named cat is an imputer,
+
+26
+00:01:42.378 --> 00:01:45.597
+then an encoder; and the
+remainder is dropped.
+
+27
+00:01:45.847 --> 00:01:50.677
+Eight numeric features and zero categorical:
+design for the messy file you'll get,
+
+28
+00:01:50.677 --> 00:01:53.033
+and benefit from the clean one you have.
+
+29
+00:01:53.733 --> 00:01:58.873
+The column transformer gives every kind of
+column its own lane, inside one object
+
+30
+00:01:58.873 --> 00:01:59.761
+you can reuse.
+
+31
+00:02:00.011 --> 00:02:01.479
+See you in the next video.

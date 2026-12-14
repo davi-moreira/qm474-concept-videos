@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degree-2 polynomial features: eight columns become forty-four · Notebook 04</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 04 · concept video 4 of 6</p>
+  <h1>Degree-2 polynomial features: eight columns become forty-four</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb04_linear_features_diagnostics_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO wants a model that explains more of what drives a price.</p><p>One hand-picked interaction was a careful guess; the brute-force alternative builds</p><p>every combination, and lets the model decide.</p><p>Start with the eight original columns.</p><p>Multiply each column by itself: that&#x27;s eight squares.</p><p>Then pair every column with every other one, and multiply each pair: twenty-eight</p><p>products.</p><p>Eight originals, eight squares, twenty-eight products: forty-four columns, called</p><p>degree-two polynomial features.</p><p>With eight columns, a linear model is a stiff ruler: one fixed slope for each</p><p>feature.</p><p>With forty-four, it&#x27;s a strip with hinges: it can curve, and one feature&#x27;s effect</p><p>can depend on another.</p><p>That&#x27;s more freedom to follow a real pattern, and more freedom to chase noise.</p><p>In the notebook it&#x27;s a three-step pipeline, in this order: expand, then scale, then</p><p>fit.</p><p>Scaling comes after expanding, so all forty-four columns share one common ruler.</p><p>To judge the result, you read two gauges: R squared on the training rows, and R</p><p>squared on the validation rows.</p><p>Training minus validation is the gap, your overfitting diagnostic.</p><p>The eight-column baseline is your reference: about zero point six zero on training,</p><p>and zero point six two on validation.</p><p>Its gap is about minus zero point zero one.</p><p>Why negative? Chance: this draw of validation neighborhoods happened to be a little</p><p>easier to predict.</p><p>A gap that close to zero isn&#x27;t a bug to fix; it&#x27;s a sign the model isn&#x27;t</p><p>overfitting.</p><p>The gap to worry about runs the other way: training R squared well above validation</p><p>R squared.</p><p>That would mean the new columns are memorizing the training rows, not predicting new</p><p>neighborhoods.</p><p>So here are two empty gauges for the forty-four-column model: run the exercise, and</p><p>fill them in.</p><p>More columns give a model more freedom, and the gap tells you what it did with that</p><p>freedom.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

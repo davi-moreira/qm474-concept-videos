@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.108
+An R squared of minus one hundred eighty-five:
+to HomeValue's CEO, that sounds like
+
+2
+00:00:06.108 --> 00:00:08.155
+a model that's wrong everywhere.
+
+3
+00:00:08.405 --> 00:00:12.912
+Before you leave the forty-four-column model,
+look at which block groups it actually
+
+4
+00:00:12.912 --> 00:00:13.502
+gets wrong.
+
+5
+00:00:14.202 --> 00:00:18.952
+Here are the validation block groups,
+placed by average occupancy: people per
+
+6
+00:00:18.952 --> 00:00:19.569
+household.
+
+7
+00:00:19.819 --> 00:00:24.914
+The teal fence is the range the model saw in
+training; it ends at about five hundred
+
+8
+00:00:24.914 --> 00:00:25.399
+and two.
+
+9
+00:00:25.649 --> 00:00:30.443
+Two block groups sit far outside it: one
+near six hundred, the other near one
+
+10
+00:00:30.443 --> 00:00:32.498
+thousand two hundred forty-three.
+
+11
+00:00:33.198 --> 00:00:38.386
+Squaring an occupancy of one thousand two
+hundred forty-three produces a value the
+
+12
+00:00:38.386 --> 00:00:40.158
+model never saw in training.
+
+13
+00:00:40.408 --> 00:00:45.608
+Its large, unstable coefficients turn
+that value into an absurd price.
+
+14
+00:00:45.858 --> 00:00:50.763
+It prices those two block groups at about
+ninety-six million and thirty-four million
+
+15
+00:00:50.763 --> 00:00:51.230
+dollars.
+
+16
+00:00:51.480 --> 00:00:56.180
+Their real values: a hundred thirty-seven
+thousand five hundred, and sixty-seven
+
+17
+00:00:56.180 --> 00:00:57.943
+thousand five hundred dollars.
+
+18
+00:00:58.643 --> 00:01:03.553
+You might be wondering why the average miss,
+the mean absolute error, only rose from
+
+19
+00:01:03.553 --> 00:01:07.118
+about fifty-three thousand dollars
+to seventy-seven thousand.
+
+20
+00:01:07.368 --> 00:01:12.444
+Weigh each miss as it is, and two absurd
+prices among four thousand one hundred
+
+21
+00:01:12.444 --> 00:01:14.821
+twenty-eight barely move the average.
+
+22
+00:01:15.071 --> 00:01:20.716
+But R squared is built on squared misses, and
+squaring lets the largest misses swamp
+
+23
+00:01:20.716 --> 00:01:21.791
+everything else.
+
+24
+00:01:22.041 --> 00:01:27.000
+Those two rows carry about eighty-nine and
+eleven percent of all the squared error.
+
+25
+00:01:27.250 --> 00:01:32.394
+The next three rows even get negative predicted
+prices, yet each carries less than a
+
+26
+00:01:32.394 --> 00:01:33.557
+tenth of a percent.
+
+27
+00:01:34.257 --> 00:01:37.037
+Lift the two rows off, and
+the picture flips.
+
+28
+00:01:37.287 --> 00:01:42.147
+On the other block groups, the polynomial
+model's R squared is about zero point six
+
+29
+00:01:42.147 --> 00:01:45.016
+eight, against the baseline's
+zero point six two.
+
+30
+00:01:45.266 --> 00:01:51.047
+Its average miss is smaller too: about
+forty-six thousand dollars, against fifty-two
+
+31
+00:01:51.047 --> 00:01:51.666
+thousand.
+
+32
+00:01:51.916 --> 00:01:57.294
+That's a diagnosis, not a fix: minus one
+hundred eighty-five is still the model's
+
+33
+00:01:57.294 --> 00:01:57.694
+score.
+
+34
+00:01:58.392 --> 00:02:03.555
+So the polynomial terms aren't worthless;
+unconstrained, they are dangerous on
+
+35
+00:02:03.555 --> 00:02:04.548
+unusual inputs.
+
+36
+00:02:04.798 --> 00:02:09.638
+When a score collapses, find the rows behind
+it before you judge the whole model.
+
+37
+00:02:09.888 --> 00:02:11.356
+See you in the next video.

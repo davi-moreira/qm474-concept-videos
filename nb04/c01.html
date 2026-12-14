@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a scaled coefficient says · Notebook 04</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 04 · concept video 1 of 6</p>
+  <h1>What a scaled coefficient says</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb04_linear_features_diagnostics_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asks why one neighborhood is predicted at three hundred fifty</p><p>thousand dollars, and another at one hundred eighty thousand.</p><p>A linear model answers her with one number for each feature, called a coefficient,</p><p>and here is how to read one.</p><p>The trouble is that the eight features come in different units: dollars, years,</p><p>rooms, people, degrees.</p><p>So before fitting, we standardize: every feature is re-cut onto one common ruler.</p><p>Zero is that feature&#x27;s average in the training rows, and one step is one standard</p><p>deviation, its typical spread.</p><p>Now picture the model as a mixing desk: eight sliders, one for each feature, and a</p><p>price meter.</p><p>With every slider at zero, the meter reads the intercept, two point zero six.</p><p>The target is in hundreds of thousands of dollars, so that&#x27;s about two hundred six</p><p>thousand dollars, the average training price.</p><p>Pin seven sliders in place, and push median income up by exactly one step.</p><p>The meter climbs by income&#x27;s coefficient, zero point eight two: about eighty-two</p><p>thousand dollars.</p><p>That&#x27;s the whole reading: one standard deviation more income, the other seven held</p><p>fixed, predicts about eighty-two thousand dollars more.</p><p>The sign gives the direction: a positive coefficient pushes the prediction up, and a</p><p>negative one pulls it down.</p><p>And because the ruler is shared, sizes can stand side by side.</p><p>One step of house age moves the meter by about zero point one two, while occupancy</p><p>and population barely move it.</p><p>One caution before you take this to the CEO: a coefficient describes an association</p><p>in the data, not a cause.</p><p>The model learned that wealthier neighborhoods have higher prices; it didn&#x27;t learn</p><p>what would happen if you changed one.</p><p>So scale features before interpreting coefficients, then read each one as one</p><p>standard deviation, with the others held fixed.</p><p>One caveat remains, for features that move together.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

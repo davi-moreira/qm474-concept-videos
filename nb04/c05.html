@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The validation leader is a nominee, not a champion · Notebook 04</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 04 · concept video 5 of 6</p>
+  <h1>The validation leader is a nominee, not a champion</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c05.vtt" default>
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb04_linear_features_diagnostics_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CEO asked what drives prices, and you&#x27;ve just tested one idea: a ninth</p><p>feature, income times rooms.</p><p>The validation score went up, so shouldn&#x27;t HomeValue keep it?</p><p>Picture a photo finish between two models.</p><p>The eight-feature model HomeValue already runs scores zero point six one six nine;</p><p>the nine-feature challenger, zero point six one eight four.</p><p>The challenger is ahead by zero point zero zero one six of R squared: a hair.</p><p>Now pull the camera back, and look at the finish line itself.</p><p>It&#x27;s one validation split: four thousand one hundred twenty-eight block groups that</p><p>happened to land there.</p><p>A different draw would lay down a different line, and one split can&#x27;t tell you</p><p>whether a gain that small would survive it.</p><p>So the model that scores best on one split gets a careful name: the validation</p><p>leader.</p><p>That&#x27;s a nomination, not a verdict: it earns a ribbon, and the trophy stays in its</p><p>case.</p><p>And a ninth feature isn&#x27;t free: it&#x27;s one more column to build, explain and monitor.</p><p>So the simpler model the business already runs, the incumbent, keeps its desk.</p><p>What opens the case is a fair comparison that shows a gain worth the switch.</p><p>That means cross-validation, on the same folds for both models, against a margin</p><p>declared in advance, and it comes later.</p><p>The same habit covers every strategy you&#x27;ll compare here.</p><p>Eight features that trust the raw measurements, nine that add domain knowledge,</p><p>forty-four built by brute force: three stances on the bias-variance trade-off.</p><p>Whichever scores best on this one split is the validation leader: a nominee, and</p><p>nothing more.</p><p>Train R squared can lie; validation scores nominate candidates, and a fair</p><p>comparison decides.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

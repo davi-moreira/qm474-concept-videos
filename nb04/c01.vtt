@@ -1,0 +1,151 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.317
+HomeValue's CEO asks why one neighborhood
+is predicted at three hundred fifty
+
+2
+00:00:05.317 --> 00:00:08.896
+thousand dollars, and another at
+one hundred eighty thousand.
+
+3
+00:00:09.146 --> 00:00:13.983
+A linear model answers her with one number for
+each feature, called a coefficient,
+
+4
+00:00:13.983 --> 00:00:15.635
+and here is how to read one.
+
+5
+00:00:16.335 --> 00:00:21.918
+The trouble is that the eight features come
+in different units: dollars, years,
+
+6
+00:00:21.918 --> 00:00:23.544
+rooms, people, degrees.
+
+7
+00:00:23.794 --> 00:00:29.794
+So before fitting, we standardize: every
+feature is re-cut onto one common ruler.
+
+8
+00:00:30.044 --> 00:00:35.063
+Zero is that feature's average in the
+training rows, and one step is one standard
+
+9
+00:00:35.063 --> 00:00:36.922
+deviation, its typical spread.
+
+10
+00:00:37.622 --> 00:00:43.072
+Now picture the model as a mixing desk: eight
+sliders, one for each feature, and a
+
+11
+00:00:43.072 --> 00:00:43.870
+price meter.
+
+12
+00:00:44.120 --> 00:00:49.193
+With every slider at zero, the meter reads
+the intercept, two point zero six.
+
+13
+00:00:49.443 --> 00:00:54.241
+The target is in hundreds of thousands of
+dollars, so that's about two hundred six
+
+14
+00:00:54.241 --> 00:00:56.874
+thousand dollars, the
+average training price.
+
+15
+00:00:57.574 --> 00:01:02.741
+Pin seven sliders in place, and push
+median income up by exactly one step.
+
+16
+00:01:02.991 --> 00:01:08.124
+The meter climbs by income's coefficient,
+zero point eight two: about eighty-two
+
+17
+00:01:08.124 --> 00:01:09.215
+thousand dollars.
+
+18
+00:01:09.465 --> 00:01:14.430
+That's the whole reading: one standard
+deviation more income, the other seven held
+
+19
+00:01:14.430 --> 00:01:17.760
+fixed, predicts about eighty-two
+thousand dollars more.
+
+20
+00:01:19.060 --> 00:01:24.630
+The sign gives the direction: a positive
+coefficient pushes the prediction up, and a
+
+21
+00:01:24.630 --> 00:01:26.420
+negative one pulls it down.
+
+22
+00:01:26.670 --> 00:01:30.552
+And because the ruler is shared,
+sizes can stand side by side.
+
+23
+00:01:30.802 --> 00:01:36.157
+One step of house age moves the meter by about
+zero point one two, while occupancy
+
+24
+00:01:36.157 --> 00:01:38.116
+and population barely move it.
+
+25
+00:01:38.816 --> 00:01:44.685
+One caution before you take this to the CEO: a
+coefficient describes an association
+
+26
+00:01:44.685 --> 00:01:46.453
+in the data, not a cause.
+
+27
+00:01:46.703 --> 00:01:51.499
+The model learned that wealthier neighborhoods
+have higher prices; it didn't learn
+
+28
+00:01:51.499 --> 00:01:53.663
+what would happen if you changed one.
+
+29
+00:01:54.363 --> 00:01:59.375
+So scale features before interpreting
+coefficients, then read each one as one
+
+30
+00:01:59.375 --> 00:02:02.434
+standard deviation, with the
+others held fixed.
+
+31
+00:02:02.684 --> 00:02:06.166
+One caveat remains, for
+features that move together.
+
+32
+00:02:06.416 --> 00:02:07.885
+See you in the next video.

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correlated features: read the pair, not the bar · Notebook 04</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 04 · concept video 2 of 6</p>
+  <h1>Correlated features: read the pair, not the bar</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
+      <source src="c02.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c02.vtt" default>
+      Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb04_linear_features_diagnostics_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c03.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The CEO of HomeValue asks which features drive prices the most, and why coastal</p><p>houses cost more.</p><p>The coefficient chart seems to answer her: the two location bars are the longest,</p><p>even longer than income.</p><p>Before you hand her that ranking, look at how those bars were built.</p><p>Start with two smaller bars: average bedrooms at about plus zero point two eight,</p><p>and average rooms at about minus zero point two five.</p><p>That doesn&#x27;t mean extra rooms lower prices.</p><p>Rooms include bedrooms, so the two columns move together, with a correlation of</p><p>about zero point eight four.</p><p>Picture two tugboats lashed together by a short rope, pushing one barge from</p><p>opposite sides.</p><p>Each engine roars, but the barge only moves by the small difference between them.</p><p>That&#x27;s what the model did here: it split the information the two columns share into</p><p>two coefficients that offset each other.</p><p>That&#x27;s multicollinearity, and it makes individual coefficients unstable.</p><p>Now the two longest bars: latitude and longitude are tied even more tightly, with a</p><p>correlation of about minus zero point nine three.</p><p>California&#x27;s block groups run along a diagonal from northwest to southeast, so the</p><p>model can only use the two as a pair.</p><p>Their two large coefficients partly cancel, and together they say where a block</p><p>group sits relative to the coast.</p><p>So here&#x27;s what the model can tell her: with the other features held fixed, the</p><p>predicted price rises toward the south and the west.</p><p>You might be wondering how location can outrank income.</p><p>On its own, latitude correlates only about minus zero point one five with price, and</p><p>longitude about minus zero point zero four.</p><p>Median income, on its own, correlates about zero point six nine.</p><p>A coefficient answers a different question: what a feature adds with the other seven</p><p>held fixed.</p><p>So read a correlated pair jointly, never one bar alone, and don&#x27;t rank latitude</p><p>above income as a driver.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
