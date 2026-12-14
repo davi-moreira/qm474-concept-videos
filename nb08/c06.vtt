@@ -1,0 +1,148 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.420
+HomeValue's chief financial officer has the
+interval for the gain in front of her.
+
+2
+00:00:05.670 --> 00:00:10.899
+Now she needs a rule that turns it into a
+decision, and she set that rule before any
+
+3
+00:00:10.899 --> 00:00:11.771
+score existed.
+
+4
+00:00:12.471 --> 00:00:17.424
+The rule starts with her margin, the smallest
+gain worth a switch, drawn on both
+
+5
+00:00:17.424 --> 00:00:18.291
+sides of zero.
+
+6
+00:00:18.541 --> 00:00:24.417
+She declares three of them: small, base and
+large, and the base margin, zero point
+
+7
+00:00:24.417 --> 00:00:26.853
+zero one, is the one that decides.
+
+8
+00:00:27.553 --> 00:00:32.550
+Read the interval against that margin, and
+exactly one of four outcomes applies.
+
+9
+00:00:32.800 --> 00:00:37.217
+If the whole interval sits above the
+margin, the challenger is better by a
+
+10
+00:00:37.217 --> 00:00:38.292
+worthwhile amount.
+
+11
+00:00:38.542 --> 00:00:41.330
+That's the only outcome that
+promotes the challenger.
+
+12
+00:00:42.030 --> 00:00:46.705
+If the whole interval sits below minus the
+margin, the champion is better by a
+
+13
+00:00:46.705 --> 00:00:47.784
+worthwhile amount.
+
+14
+00:00:48.034 --> 00:00:53.138
+If it fits entirely inside the band, the two
+are practically equivalent, and the
+
+15
+00:00:53.138 --> 00:00:55.371
+simpler model, the champion, stays.
+
+16
+00:00:55.621 --> 00:01:00.545
+Anything else is unresolved: you apply the
+default you declared, which is to keep
+
+17
+00:01:00.545 --> 00:01:01.335
+the champion.
+
+18
+00:01:02.035 --> 00:01:07.052
+Watch that unresolved case closely: this
+challenger won all five folds.
+
+19
+00:01:07.302 --> 00:01:12.481
+But its interval runs from a small loss to a
+gain barely past the margin, so fold
+
+20
+00:01:12.481 --> 00:01:13.632
+wins don't decide.
+
+21
+00:01:13.882 --> 00:01:19.035
+The honest sentence is: the evidence does not
+show a gain large enough to justify
+
+22
+00:01:19.035 --> 00:01:19.989
+the challenger.
+
+23
+00:01:20.689 --> 00:01:24.268
+Then rerun the verdict at the
+small and the large margin.
+
+24
+00:01:24.518 --> 00:01:29.408
+If the champion is the same at all three, call
+it robust across the three declared
+
+25
+00:01:29.408 --> 00:01:29.885
+margins.
+
+26
+00:01:30.135 --> 00:01:35.023
+If it changes, call it margin-sensitive, and
+name the assumption that would flip it.
+
+27
+00:01:35.723 --> 00:01:39.164
+Finally, write it up as a
+four-point champion statement.
+
+28
+00:01:39.414 --> 00:01:45.011
+Champion, evidence, checks, and what would
+change our mind, all in the stakeholder's
+
+29
+00:01:45.011 --> 00:01:45.411
+terms.
+
+30
+00:01:46.711 --> 00:01:52.062
+Four outcomes, one margin band declared
+first, and only a worthwhile gain changes
+
+31
+00:01:52.062 --> 00:01:52.921
+the champion.
+
+32
+00:01:53.171 --> 00:01:54.640
+See you in the next video.

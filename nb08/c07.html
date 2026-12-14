@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The pattern from here on: one 80/20 split, five folds, a locked test set · Notebook 08</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 08 · concept video 7 of 7</p>
+  <h1>The pattern from here on: one 80/20 split, five folds, a locked test set</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c07.vtt" default>
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb08_cross_validation_model_comparison_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer just watched one validation split run high,</p><p>above every one of the five folds.</p><p>So here&#x27;s a fair question: once you have cross-validation, what is the validation</p><p>set still for?</p><p>Nothing that five folds on more rows don&#x27;t do better.</p><p>So from here on, each dataset is split once: eighty percent for training, twenty</p><p>percent for testing.</p><p>The first split call is unchanged, so the locked test rows are exactly the same rows</p><p>as before.</p><p>The old training and validation rows simply merge into one larger training set.</p><p>For HomeValue, that&#x27;s sixteen thousand five hundred twelve training rows, and the</p><p>same four thousand one hundred twenty-eight block groups locked away.</p><p>For MedScreen, four hundred fifty-five training patients, and the same one hundred</p><p>fourteen locked.</p><p>All the model work now happens on the training rows, with five folds, always.</p><p>Comparing models, tuning a setting, choosing a threshold, checking probabilities:</p><p>every one of them runs on those same five folds.</p><p>Every training row takes one turn in the held-out seat, predicted by a model that</p><p>never saw it.</p><p>You might be wondering how you check a model before the test set.</p><p>With the folds: the test set isn&#x27;t a checking tool at all.</p><p>It opens once per business case, for the champion you&#x27;ve already frozen, against a</p><p>bar the stakeholder declared in advance.</p><p>One split, five folds, no validation set, and a test set that stays locked until its</p><p>one opening.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

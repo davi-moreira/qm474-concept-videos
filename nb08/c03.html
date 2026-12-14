@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stratified folds for classification · Notebook 08</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 08 · concept video 3 of 7</p>
+  <h1>Stratified folds for classification</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
+      <source src="c03.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c03.vtt" default>
+      Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb08_cross_validation_model_comparison_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>MedScreen&#x27;s chief medical officer wants every score you report to come from patients</p><p>who look like the ones the clinic will see.</p><p>The training set has three hundred forty-one patients: about sixty-three percent</p><p>benign and thirty-seven percent malignant.</p><p>Deal those patients into five folds completely at random, and luck can tilt the mix.</p><p>One fold could land at thirty percent malignant, and another at forty-five.</p><p>That&#x27;s exactly the kind of noise cross-validation is supposed to average out, not</p><p>add.</p><p>In principle, a class could even vanish from a fold, and then the score can&#x27;t be</p><p>computed at all.</p><p>Stratified folds fix this by dealing each class separately.</p><p>The benign patients are spread evenly across the five folds, and then the malignant</p><p>patients, the same way.</p><p>Now every fold keeps the same mix as the whole training set.</p><p>Take the five turns, and MedScreen&#x27;s logistic model scores from zero point nine</p><p>eight five up to a perfect one.</p><p>The mean is zero point nine nine three five, and the standard deviation is zero</p><p>point zero zero six four.</p><p>The single split said zero point nine nine seven, so this time one split told about</p><p>the same story as the five folds.</p><p>So the rule is simple.</p><p>When the target is a number, like a home&#x27;s value, there&#x27;s no class mix to protect,</p><p>and plain k-fold does the job.</p><p>When the target is a category, like benign or malignant, use stratified k-fold.</p><p>Same recipe, one different splitter.</p><p>Stratifying makes every fold a fair miniature of the patients your model will meet.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

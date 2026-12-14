@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.916
+HomeValue's chief financial officer just
+watched one validation split run high,
+
+2
+00:00:05.916 --> 00:00:08.118
+above every one of the five folds.
+
+3
+00:00:08.368 --> 00:00:13.516
+So here's a fair question: once you have
+cross-validation, what is the validation
+
+4
+00:00:13.516 --> 00:00:14.406
+set still for?
+
+5
+00:00:15.106 --> 00:00:18.034
+Nothing that five folds on more
+rows don't do better.
+
+6
+00:00:18.284 --> 00:00:23.206
+So from here on, each dataset is split once:
+eighty percent for training, twenty
+
+7
+00:00:23.206 --> 00:00:24.437
+percent for testing.
+
+8
+00:00:24.687 --> 00:00:30.084
+The first split call is unchanged, so the
+locked test rows are exactly the same rows
+
+9
+00:00:30.084 --> 00:00:30.727
+as before.
+
+10
+00:00:30.977 --> 00:00:35.818
+The old training and validation rows simply
+merge into one larger training set.
+
+11
+00:00:36.518 --> 00:00:41.190
+For HomeValue, that's sixteen thousand five
+hundred twelve training rows, and the
+
+12
+00:00:41.190 --> 00:00:45.170
+same four thousand one hundred
+twenty-eight block groups locked away.
+
+13
+00:00:45.420 --> 00:00:50.459
+For MedScreen, four hundred fifty-five
+training patients, and the same one hundred
+
+14
+00:00:50.459 --> 00:00:51.442
+fourteen locked.
+
+15
+00:00:52.142 --> 00:00:57.042
+All the model work now happens on the
+training rows, with five folds, always.
+
+16
+00:00:57.292 --> 00:01:02.595
+Comparing models, tuning a setting, choosing
+a threshold, checking probabilities:
+
+17
+00:01:02.595 --> 00:01:05.737
+every one of them runs on
+those same five folds.
+
+18
+00:01:05.987 --> 00:01:10.905
+Every training row takes one turn in the
+held-out seat, predicted by a model that
+
+19
+00:01:10.905 --> 00:01:11.694
+never saw it.
+
+20
+00:01:12.894 --> 00:01:16.597
+You might be wondering how you check
+a model before the test set.
+
+21
+00:01:16.847 --> 00:01:20.847
+With the folds: the test set isn't
+a checking tool at all.
+
+22
+00:01:21.097 --> 00:01:26.096
+It opens once per business case, for the
+champion you've already frozen, against a
+
+23
+00:01:26.096 --> 00:01:28.534
+bar the stakeholder declared in advance.
+
+24
+00:01:29.834 --> 00:01:35.668
+One split, five folds, no validation set, and a
+test set that stays locked until its
+
+25
+00:01:35.668 --> 00:01:36.502
+one opening.
+
+26
+00:01:36.752 --> 00:01:38.220
+See you in the next video.

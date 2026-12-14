@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The paired comparison: same folds, per-fold gains, an interval corrected for fold overlap · Notebook 08</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 08 · concept video 5 of 7</p>
+  <h1>The paired comparison: same folds, per-fold gains, an interval corrected for fold overlap</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c05.vtt" default>
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb08_cross_validation_model_comparison_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Sooner or later, somebody at MedScreen proposes a new model.</p><p>The chief medical officer doesn&#x27;t ask how good it is; she asks whether it beats</p><p>today&#x27;s model by enough to matter.</p><p>The tempting move is to score each model separately and compare.</p><p>But some slices of data are harder for any model, so two spreads can overlap even</p><p>when one model leads on every slice.</p><p>The paired comparison gives both models the identical five folds, so fold three</p><p>holds the same rows for both.</p><p>Then you subtract, fold by fold: challenger minus champion.</p><p>The shared difficulty cancels, and what&#x27;s left is five gains that are only about the</p><p>models.</p><p>Here&#x27;s a real case: MedScreen&#x27;s logistic model and its five fold scores.</p><p>Imagine the best possible challenger, scoring a perfect one on every fold.</p><p>Two folds are already perfect, so the mean gain is only zero point zero zero six</p><p>five.</p><p>Next comes an interval around that mean gain.</p><p>The catch: any two folds share three quarters of their training rows, so the gains</p><p>aren&#x27;t independent.</p><p>So the interval is corrected for fold overlap, which makes it one and a half times</p><p>wider at five folds.</p><p>It&#x27;s an approximate ninety-five percent interval around the gain, never around one</p><p>model&#x27;s own score.</p><p>For the perfect challenger, it runs from about minus zero point zero zero five to</p><p>plus zero point zero one eight.</p><p>It dips below zero and reaches past the board&#x27;s margin of zero point zero one, so</p><p>the comparison is unresolved.</p><p>Even a perfect model couldn&#x27;t show a worthwhile gain here, so the explainable model</p><p>stays by policy.</p><p>Same folds, per-fold gains, one interval corrected for fold overlap: that&#x27;s the</p><p>paired comparison.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

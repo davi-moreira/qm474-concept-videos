@@ -86,5 +86,61 @@
   "anchor": "## 4. EDA on the Training Rows",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb01/c11_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c01": {
+  "nb": "nb08",
+  "title": "One lucky split",
+  "length": "1:47",
+  "anchor": "## 1. Why Cross-Validation Exists",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c01_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c02": {
+  "nb": "nb08",
+  "title": "k-fold cross-validation",
+  "length": "1:42",
+  "anchor": "CV for Regression \u2014 California Housing",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c02_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c03": {
+  "nb": "nb08",
+  "title": "Stratified folds for classification",
+  "length": "1:44",
+  "anchor": "CV for Classification \u2014 Breast Cancer",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c03_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c04": {
+  "nb": "nb08",
+  "title": "One validation score against the cross-validation mean: INSIDE, ABOVE or BELOW",
+  "length": "1:51",
+  "anchor": "You now have, side by side, everything the CFO would want to see.",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c04_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c05": {
+  "nb": "nb08",
+  "title": "The paired comparison: same folds, per-fold gains, an interval corrected for fold overlap",
+  "length": "1:56",
+  "anchor": "## 4. Comparing Two Models \u2014 Paired Gains",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c05_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c06": {
+  "nb": "nb08",
+  "title": "Four outcomes against a margin band declared first, and the champion statement",
+  "length": "1:58",
+  "anchor": "The four rows of the table and the four lines of the figure",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c06_thumb.jpg"
+ },
+ "08_cross_validation_model_comparison_c07": {
+  "nb": "nb08",
+  "title": "The pattern from here on: one 80/20 split, five folds, a locked test set",
+  "length": "1:41",
+  "anchor": "## 5. The Pattern From nb09 On",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07_thumb.jpg"
  }
 }

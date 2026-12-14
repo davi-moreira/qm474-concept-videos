@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One lucky split · Notebook 08</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 08 · concept video 1 of 7</p>
+  <h1>One lucky split</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb08_cross_validation_model_comparison_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer looks at your validation score and asks one</p><p>quiet question.</p><p>If we had drawn a different twenty percent for validation, would the number have</p><p>come out the same?</p><p>Here&#x27;s what a single split really is: you shuffle the rows and deal them into three</p><p>piles.</p><p>Sixty percent to train the model, twenty percent to validate it, and twenty percent</p><p>locked away as the test set.</p><p>Your score, zero point six two, comes only from the rows that happened to land in</p><p>the validation pile.</p><p>So shuffle and deal again.</p><p>Different rows land in the validation pile, some easier to predict and some harder,</p><p>and the score moves.</p><p>The model didn&#x27;t change; only the draw did.</p><p>One validation score is one draw from a whole range of scores you could have seen.</p><p>It matters most when you compare two models.</p><p>On one draw, the challenger edges ahead of the model you run today.</p><p>Deal again, and the order can flip.</p><p>With one split, you can&#x27;t tell a lucky draw from a model that&#x27;s genuinely better.</p><p>MedScreen&#x27;s chief medical officer is asking the same question about a score above</p><p>zero point nine nine.</p><p>Is it real, or did we just get lucky with the one hundred fourteen patients in the</p><p>validation set?</p><p>Now hold out five different slices of HomeValue&#x27;s training rows, and the scores</p><p>range from zero point five five to zero point six one.</p><p>Your single split, at zero point six two, sits above every one of them.</p><p>It happened to draw rows that were easier than usual.</p><p>One split gives you one draw, so the honest report shows how much the score moves</p><p>across many.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
