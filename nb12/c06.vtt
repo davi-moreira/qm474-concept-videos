@@ -1,0 +1,159 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.851
+HomeValue's CFO asks a simple question about
+the forest: which features matter most?
+
+2
+00:00:07.301 --> 00:00:11.531
+You can't read a hundred flowcharts, so
+you measure importance instead.
+
+3
+00:00:11.981 --> 00:00:16.191
+But there are at least four reasonable ways
+to measure it, and each one answers a
+
+4
+00:00:16.191 --> 00:00:17.179
+different question.
+
+5
+00:00:18.779 --> 00:00:23.785
+The first reads the linear model's
+coefficients on standardized features: what does
+
+6
+00:00:23.785 --> 00:00:25.232
+the linear model credit?
+
+7
+00:00:25.682 --> 00:00:31.447
+The second reads the forest's own tally, kept
+as it was built on the training rows:
+
+8
+00:00:31.447 --> 00:00:33.947
+mean decrease in impurity, or M D I.
+
+9
+00:00:34.397 --> 00:00:39.699
+The third scrambles one column on rows the
+forest hasn't seen, and watches how far
+
+10
+00:00:39.699 --> 00:00:40.733
+the score falls.
+
+11
+00:00:41.183 --> 00:00:46.362
+The fourth takes the column away, rebuilds the
+forest without it, and scores it on
+
+12
+00:00:46.362 --> 00:00:47.941
+those same held-out rows.
+
+13
+00:00:49.541 --> 00:00:52.593
+Now carry median income
+from one to the next.
+
+14
+00:00:53.043 --> 00:00:57.040
+The linear model ranks it third,
+behind latitude and longitude.
+
+15
+00:00:57.490 --> 00:01:01.490
+The forest's own tally ranks it
+first, and so does scrambling it.
+
+16
+00:01:01.940 --> 00:01:07.000
+But rebuild the forest without it, and
+income comes last of the five features
+
+17
+00:01:07.000 --> 00:01:07.460
+tested.
+
+18
+00:01:09.460 --> 00:01:15.220
+Why? Location plus occupancy encode most of
+the same wealth signal, so the rebuilt
+
+19
+00:01:15.220 --> 00:01:16.555
+forest compensates.
+
+20
+00:01:17.005 --> 00:01:20.510
+On these five folds, its average
+score didn't fall at all.
+
+21
+00:01:20.960 --> 00:01:25.763
+That's not a verdict on income; whether a
+column can go is a separate decision.
+
+22
+00:01:27.363 --> 00:01:30.395
+The review board at MedScreen
+sees the same pattern.
+
+23
+00:01:30.845 --> 00:01:36.173
+Five measurements all say roughly how big the
+tumour is, so removing any one costs
+
+24
+00:01:36.173 --> 00:01:38.187
+the forest essentially nothing.
+
+25
+00:01:38.637 --> 00:01:44.153
+And radius error, the linear model's top
+feature, is sixteenth in the forest's own
+
+26
+00:01:44.153 --> 00:01:44.557
+tally.
+
+27
+00:01:46.157 --> 00:01:50.351
+Put the four columns side by side, and
+you get the notebook's rank table.
+
+28
+00:01:50.801 --> 00:01:55.256
+When all four rank a feature highly, as
+with latitude, you can quote it with
+
+29
+00:01:55.256 --> 00:01:55.901
+confidence.
+
+30
+00:01:56.351 --> 00:02:01.526
+High when scrambled but low when removed
+means informative but substitutable.
+
+31
+00:02:01.976 --> 00:02:05.952
+The disagreement is information
+about the data, not noise.
+
+32
+00:02:07.552 --> 00:02:09.980
+And none of the four is a causal effect.
+
+33
+00:02:10.430 --> 00:02:14.480
+So before you quote a ranking, ask
+which question it answers.
+
+34
+00:02:14.930 --> 00:02:16.398
+See you in the next video.

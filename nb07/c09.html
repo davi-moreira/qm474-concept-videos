@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rules written down before any challenger · Notebook 07</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 07 · concept video 9 of 9</p>
+  <h1>Rules written down before any challenger</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb07_classification_metrics_thresholding_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The State Health Department&#x27;s chief medical officer knows that other models will</p><p>soon challenge MedScreen&#x27;s logistic regression.</p><p>So the review board writes the rules of that contest now, before any challenger, a</p><p>competing model, is scored.</p><p>Rule one: one primary metric, the ROC AUC, because the first decision is how to rank</p><p>patients for review.</p><p>Where to cut is a separate decision, made by cost, and that cut is already declared.</p><p>Rule two: a margin band, small, base and large: zero point zero zero five, zero</p><p>point zero one, and zero point zero two.</p><p>A challenger must beat the incumbent by more than the base margin: one more</p><p>correctly ordered malignant-benign pair in every hundred.</p><p>The base margin decides; the other two only show whether the decision would change.</p><p>Rule three: two guardrails, standing behind the gate.</p><p>The first is safety: malignant recall, the share of cancers caught, checked at the</p><p>declared operating point.</p><p>For reference, at the zero point five default, MedScreen&#x27;s logistic regression</p><p>catches forty-one of the forty-three malignant cases.</p><p>A challenger that catches cancers worse, by more than a tolerance the board fixes</p><p>before the comparison, is blocked.</p><p>The second is probability quality: the Brier score, read the same way.</p><p>Now play it out, with two made-up challengers.</p><p>The first clears the gate, then trips the safety guardrail: blocked.</p><p>The second shines on a guardrail, but doesn&#x27;t clear the gate: not promoted.</p><p>A guardrail can block a switch; it can never win one.</p><p>Seal the envelope: rules written before any challenger is scored can&#x27;t be bent to</p><p>fit the results.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

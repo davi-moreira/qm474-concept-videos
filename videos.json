@@ -479,6 +479,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c08_thumb.jpg"
  },
+ "07_classification_metrics_thresholding_c09": {
+  "nb": "nb07",
+  "title": "Rules written down before any challenger",
+  "length": "2:04",
+  "anchor": "Decision Rules, Written Down Now",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c09_thumb.jpg"
+ },
  "08_cross_validation_model_comparison_c01": {
   "nb": "nb08",
   "title": "One lucky split",
@@ -678,6 +686,14 @@
   "anchor": "6.1 A Spatial Check",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c05_thumb.jpg"
+ },
+ "12_random_forests_importance_c06": {
+  "nb": "nb12",
+  "title": "Four importance methods, four different questions",
+  "length": "2:20",
+  "anchor": "7. Feature Importance",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c06_thumb.jpg"
  },
  "13_gradient_boosting_c01": {
   "nb": "nb13",

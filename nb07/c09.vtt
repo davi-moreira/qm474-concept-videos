@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.448
+The State Health Department's chief medical
+officer knows that other models will
+
+2
+00:00:05.448 --> 00:00:08.061
+soon challenge MedScreen's
+logistic regression.
+
+3
+00:00:08.511 --> 00:00:13.573
+So the review board writes the rules of that
+contest now, before any challenger, a
+
+4
+00:00:13.573 --> 00:00:15.240
+competing model, is scored.
+
+5
+00:00:16.840 --> 00:00:23.647
+Rule one: one primary metric, the ROC AUC,
+because the first decision is how to rank
+
+6
+00:00:23.647 --> 00:00:25.268
+patients for review.
+
+7
+00:00:25.718 --> 00:00:31.261
+Where to cut is a separate decision, made by
+cost, and that cut is already declared.
+
+8
+00:00:32.861 --> 00:00:39.237
+Rule two: a margin band, small, base and
+large: zero point zero zero five, zero
+
+9
+00:00:39.237 --> 00:00:42.465
+point zero one, and zero point zero two.
+
+10
+00:00:42.915 --> 00:00:47.506
+A challenger must beat the incumbent by
+more than the base margin: one more
+
+11
+00:00:47.506 --> 00:00:50.996
+correctly ordered
+malignant-benign pair in every hundred.
+
+12
+00:00:51.446 --> 00:00:56.814
+The base margin decides; the other two only
+show whether the decision would change.
+
+13
+00:00:58.414 --> 00:01:02.404
+Rule three: two guardrails,
+standing behind the gate.
+
+14
+00:01:02.854 --> 00:01:08.331
+The first is safety: malignant recall, the
+share of cancers caught, checked at the
+
+15
+00:01:08.331 --> 00:01:10.001
+declared operating point.
+
+16
+00:01:10.451 --> 00:01:15.326
+For reference, at the zero point five
+default, MedScreen's logistic regression
+
+17
+00:01:15.326 --> 00:01:18.639
+catches forty-one of the
+forty-three malignant cases.
+
+18
+00:01:19.089 --> 00:01:23.844
+A challenger that catches cancers worse, by
+more than a tolerance the board fixes
+
+19
+00:01:23.844 --> 00:01:25.840
+before the comparison, is blocked.
+
+20
+00:01:26.290 --> 00:01:30.942
+The second is probability quality: the
+Brier score, read the same way.
+
+21
+00:01:32.542 --> 00:01:35.265
+Now play it out, with two
+made-up challengers.
+
+22
+00:01:35.715 --> 00:01:39.986
+The first clears the gate, then trips
+the safety guardrail: blocked.
+
+23
+00:01:40.436 --> 00:01:45.226
+The second shines on a guardrail, but
+doesn't clear the gate: not promoted.
+
+24
+00:01:45.676 --> 00:01:49.145
+A guardrail can block a switch;
+it can never win one.
+
+25
+00:01:51.545 --> 00:01:56.836
+Seal the envelope: rules written before any
+challenger is scored can't be bent to
+
+26
+00:01:56.836 --> 00:01:57.881
+fit the results.
+
+27
+00:01:58.331 --> 00:01:59.800
+See you in the next video.

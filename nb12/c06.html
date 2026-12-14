@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four importance methods, four different questions · Notebook 12</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 12 · concept video 6 of 6</p>
+  <h1>Four importance methods, four different questions</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO asks a simple question about the forest: which features matter most?</p><p>You can&#x27;t read a hundred flowcharts, so you measure importance instead.</p><p>But there are at least four reasonable ways to measure it, and each one answers a</p><p>different question.</p><p>The first reads the linear model&#x27;s coefficients on standardized features: what does</p><p>the linear model credit?</p><p>The second reads the forest&#x27;s own tally, kept as it was built on the training rows:</p><p>mean decrease in impurity, or M D I.</p><p>The third scrambles one column on rows the forest hasn&#x27;t seen, and watches how far</p><p>the score falls.</p><p>The fourth takes the column away, rebuilds the forest without it, and scores it on</p><p>those same held-out rows.</p><p>Now carry median income from one to the next.</p><p>The linear model ranks it third, behind latitude and longitude.</p><p>The forest&#x27;s own tally ranks it first, and so does scrambling it.</p><p>But rebuild the forest without it, and income comes last of the five features</p><p>tested.</p><p>Why? Location plus occupancy encode most of the same wealth signal, so the rebuilt</p><p>forest compensates.</p><p>On these five folds, its average score didn&#x27;t fall at all.</p><p>That&#x27;s not a verdict on income; whether a column can go is a separate decision.</p><p>The review board at MedScreen sees the same pattern.</p><p>Five measurements all say roughly how big the tumour is, so removing any one costs</p><p>the forest essentially nothing.</p><p>And radius error, the linear model&#x27;s top feature, is sixteenth in the forest&#x27;s own</p><p>tally.</p><p>Put the four columns side by side, and you get the notebook&#x27;s rank table.</p><p>When all four rank a feature highly, as with latitude, you can quote it with</p><p>confidence.</p><p>High when scrambled but low when removed means informative but substitutable.</p><p>The disagreement is information about the data, not noise.</p><p>And none of the four is a causal effect.</p><p>So before you quote a ranking, ask which question it answers.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
