@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.964
+HomeValue's chief financial officer already
+has a champion, the random forest.
+
+2
+00:00:06.214 --> 00:00:11.437
+Before any tuning, gradient boosting at its
+default settings meets it on the same
+
+3
+00:00:11.437 --> 00:00:12.146
+five folds.
+
+4
+00:00:12.396 --> 00:00:16.928
+Only one outcome changes the champion:
+better by a worthwhile amount.
+
+5
+00:00:17.628 --> 00:00:23.355
+Fold by fold, every boosted dot sits lower:
+zero point seven nine zero on average,
+
+6
+00:00:23.355 --> 00:00:25.799
+against zero point eight zero four.
+
+7
+00:00:26.499 --> 00:00:31.758
+Subtract fold by fold, and five gains drop
+onto a ruler, all left of zero.
+
+8
+00:00:32.008 --> 00:00:36.690
+The paired comparison draws an interval
+around their mean, corrected for fold
+
+9
+00:00:36.690 --> 00:00:37.785
+overlap, as a bar.
+
+10
+00:00:38.035 --> 00:00:43.553
+It runs from minus zero point zero two three
+to minus zero point zero zero four.
+
+11
+00:00:44.253 --> 00:00:50.278
+Now paint two lines on the ruler: her margin of
+zero point zero one, declared before
+
+12
+00:00:50.278 --> 00:00:52.573
+any score, on each side of zero.
+
+13
+00:00:52.823 --> 00:00:58.052
+To call the forest better by a worthwhile
+amount, the whole bar must lie beyond the
+
+14
+00:00:58.052 --> 00:00:58.682
+left line.
+
+15
+00:00:58.932 --> 00:01:05.114
+Its right end stops short, so the verdict is
+unresolved: behind, yes; behind by a
+
+16
+00:01:05.114 --> 00:01:07.327
+worthwhile amount, not shown.
+
+17
+00:01:07.577 --> 00:01:12.926
+Slide the lines to her small and large margins
+and nothing changes; either way, she
+
+18
+00:01:12.926 --> 00:01:14.021
+keeps the forest.
+
+19
+00:01:14.721 --> 00:01:19.316
+The Health Department's review board asks the
+same of its champion, the logistic
+
+20
+00:01:19.316 --> 00:01:20.522
+model it can explain.
+
+21
+00:01:20.772 --> 00:01:26.622
+Two of its folds score zero point nine nine
+nine five; there, no challenger can gain
+
+22
+00:01:26.622 --> 00:01:29.895
+more than about zero point
+zero zero zero five.
+
+23
+00:01:30.145 --> 00:01:35.824
+The boosted model's bar runs from minus zero
+point zero two one to plus zero point
+
+24
+00:01:35.824 --> 00:01:37.832
+zero zero seven, across zero.
+
+25
+00:01:38.082 --> 00:01:41.046
+Unresolved again, so the
+board keeps its model.
+
+26
+00:01:41.746 --> 00:01:45.973
+You might be wondering why a model that
+replaces nobody was worth fitting.
+
+27
+00:01:46.223 --> 00:01:50.883
+It shows that boosting is worth tuning, but
+not worth shipping out of the box.
+
+28
+00:01:51.133 --> 00:01:56.082
+And it becomes the floor: whatever tuning
+nominates must beat this default before it
+
+29
+00:01:56.082 --> 00:01:57.378
+can face the champion.
+
+30
+00:01:58.078 --> 00:02:03.709
+Behind on every fold describes the folds; the
+whole bar, read against the margin,
+
+31
+00:02:03.709 --> 00:02:04.265
+decides.
+
+32
+00:02:04.515 --> 00:02:05.983
+See you in the next video.

@@ -271,6 +271,70 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb05/c04_thumb.jpg"
  },
+ "06_logistic_pipelines_c01": {
+  "nb": "nb06",
+  "title": "Class balance and the do-nothing floor",
+  "length": "1:54",
+  "anchor": "2.4 Class Balance (Classification Target Distribution)",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c01_thumb.jpg"
+ },
+ "06_logistic_pipelines_c02": {
+  "nb": "nb06",
+  "title": "Seeing the classes pull apart",
+  "length": "1:53",
+  "anchor": "2.5 Feature Distributions by Class",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c02_thumb.jpg"
+ },
+ "06_logistic_pipelines_c03": {
+  "nb": "nb06",
+  "title": "From a straight line to a probability",
+  "length": "1:56",
+  "anchor": "5.1 The Transformation Chain",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c03_thumb.jpg"
+ },
+ "06_logistic_pipelines_c04": {
+  "nb": "nb06",
+  "title": "A probability is more than a label",
+  "length": "2:13",
+  "anchor": "6. Your First Logistic Regression Model",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb06/c04_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c01": {
+  "nb": "nb07",
+  "title": "What 95.6% accuracy hides",
+  "length": "1:30",
+  "anchor": "When 95% Accuracy",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c01_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c02": {
+  "nb": "nb07",
+  "title": "Precision, recall and specificity: whose recall it is",
+  "length": "2:13",
+  "anchor": "3. Core Classification Metrics",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c02_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c03": {
+  "nb": "nb07",
+  "title": "F1: one number that won't let a weak side hide",
+  "length": "1:24",
+  "anchor": "3. Core Classification Metrics",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c03_thumb.jpg"
+ },
+ "07_classification_metrics_thresholding_c04": {
+  "nb": "nb07",
+  "title": "The ROC curve and AUC: every threshold at once, and a score for the ranking",
+  "length": "2:16",
+  "anchor": "4. ROC Curve and AUC",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb07/c04_thumb.jpg"
+ },
  "08_cross_validation_model_comparison_c01": {
   "nb": "nb08",
   "title": "One lucky split",
@@ -327,6 +391,38 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb08/c07_thumb.jpg"
  },
+ "09_tuning_feature_engineering_project_baseline_c01": {
+  "nb": "nb09",
+  "title": "Grid search: one cross-validation run per candidate",
+  "length": "1:53",
+  "anchor": "1.1 GridSearchCV on Ridge",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c01_thumb.jpg"
+ },
+ "09_tuning_feature_engineering_project_baseline_c02": {
+  "nb": "nb09",
+  "title": "The best cell is a nominee, not a champion",
+  "length": "1:52",
+  "anchor": "The grid's best cell is a nominee, not a champion",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c02_thumb.jpg"
+ },
+ "09_tuning_feature_engineering_project_baseline_c03": {
+  "nb": "nb09",
+  "title": "Random search: when the grid is too big",
+  "length": "2:09",
+  "anchor": "1.2 RandomizedSearchCV on MedScreen",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c03_thumb.jpg"
+ },
+ "09_tuning_feature_engineering_project_baseline_c04": {
+  "nb": "nb09",
+  "title": "ColumnTransformer: two assembly lines, one pipeline",
+  "length": "2:06",
+  "anchor": "2.2 ColumnTransformer",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb09/c04_thumb.jpg"
+ },
  "11_decision_trees_c01": {
   "nb": "nb11",
   "title": "A decision tree is a flowchart of yes/no questions",
@@ -358,5 +454,21 @@
   "anchor": "4. Single Tree vs Random Forest",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c02_thumb.jpg"
+ },
+ "13_gradient_boosting_c01": {
+  "nb": "nb13",
+  "title": "Boosting: a chain of small corrections, not a panel of independent trees",
+  "length": "2:17",
+  "anchor": "3. Boosting vs Bagging",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c01_thumb.jpg"
+ },
+ "13_gradient_boosting_c02": {
+  "nb": "nb13",
+  "title": "The default GBM against the champions: behind on every fold, still unresolved",
+  "length": "2:09",
+  "anchor": "4. Baseline Gradient Boosting",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c02_thumb.jpg"
  }
 }

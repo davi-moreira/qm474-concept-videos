@@ -1,0 +1,167 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.518
+HomeValue's CFO already has a champion model,
+a random forest, and any challenger
+
+2
+00:00:06.518 --> 00:00:08.071
+has to earn its place.
+
+3
+00:00:08.321 --> 00:00:12.899
+Gradient boosting is a second way to combine
+trees, and it works very differently.
+
+4
+00:00:13.599 --> 00:00:17.752
+Picture the median home values of a row
+of neighborhoods as a skyline.
+
+5
+00:00:18.002 --> 00:00:23.151
+A forest is a panel of independent analysts:
+each sketches the whole skyline from
+
+6
+00:00:23.151 --> 00:00:26.266
+slightly different comparable
+sales, all at once.
+
+7
+00:00:26.516 --> 00:00:31.794
+The firm publishes the average, and the
+averaging cancels each analyst's individual
+
+8
+00:00:31.794 --> 00:00:32.194
+noise.
+
+9
+00:00:32.426 --> 00:00:37.654
+That's bagging: in the darts picture it
+steadies the scatter of the throws, which is
+
+10
+00:00:37.654 --> 00:00:38.214
+variance.
+
+11
+00:00:38.914 --> 00:00:44.181
+Boosting is a chain instead: the first analyst
+hands in one rough estimate for every
+
+12
+00:00:44.181 --> 00:00:44.996
+neighborhood.
+
+13
+00:00:45.246 --> 00:00:50.589
+What that estimate still gets wrong is the
+residual: the actual value minus the
+
+14
+00:00:50.589 --> 00:00:51.806
+prediction so far.
+
+15
+00:00:52.056 --> 00:00:56.674
+Those gaps lift off the skyline, and they
+become the second analyst's entire
+
+16
+00:00:56.674 --> 00:00:57.282
+worksheet.
+
+17
+00:00:57.982 --> 00:01:02.965
+The second analyst doesn't redraw the skyline;
+they just add a small correction on
+
+18
+00:01:02.965 --> 00:01:03.365
+top.
+
+19
+00:01:03.458 --> 00:01:08.868
+Then the gaps the two still leave, together, go
+to the third analyst, and so on down
+
+20
+00:01:08.868 --> 00:01:09.512
+the chain.
+
+21
+00:01:09.762 --> 00:01:15.433
+For a yes-or-no outcome the idea is the same:
+the gap is the actual answer minus the
+
+22
+00:01:15.433 --> 00:01:16.918
+predicted probability.
+
+23
+00:01:17.618 --> 00:01:22.641
+Each analyst is a deliberately shallow tree,
+depth three by default, and only a
+
+24
+00:01:22.641 --> 00:01:26.392
+tenth of its correction is added:
+that's the learning rate.
+
+25
+00:01:26.642 --> 00:01:31.683
+Repeat that a hundred times, the default, and
+the fill creeps toward the outline.
+
+26
+00:01:31.933 --> 00:01:37.643
+Each step removes a mistake the team keeps
+making, so boosting reduces bias, the
+
+27
+00:01:37.643 --> 00:01:38.785
+systematic miss.
+
+28
+00:01:39.985 --> 00:01:45.220
+The price is time: each analyst waits for
+the one before, so the trees can't be
+
+29
+00:01:45.220 --> 00:01:46.545
+trained in parallel.
+
+30
+00:01:46.795 --> 00:01:51.850
+Faster versions speed up the work inside each
+tree, for example by grouping each
+
+31
+00:01:51.850 --> 00:01:55.515
+feature's values into at most two
+hundred fifty-five bins.
+
+32
+00:01:55.765 --> 00:01:58.246
+The trees still come one after another.
+
+33
+00:01:58.946 --> 00:02:04.290
+The notebook's schematic shows both shapes:
+trees side by side feeding an average,
+
+34
+00:02:04.290 --> 00:02:06.832
+and a chain of trees fitting residuals.
+
+35
+00:02:07.082 --> 00:02:11.646
+A panel averages away noise; a chain
+corrects what's still wrong.
+
+36
+00:02:11.896 --> 00:02:13.365
+See you in the next video.

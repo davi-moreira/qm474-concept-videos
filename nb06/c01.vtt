@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.610
+Before any software clears a patient, the
+Health Department's chief medical officer
+
+2
+00:00:05.610 --> 00:00:08.624
+wants to know how often it
+would send a cancer home.
+
+3
+00:00:08.874 --> 00:00:13.595
+One simple count starts to answer her,
+before MedScreen has any model at all.
+
+4
+00:00:14.295 --> 00:00:18.877
+Pour all five hundred sixty-nine patients
+into two columns, by diagnosis.
+
+5
+00:00:19.127 --> 00:00:23.599
+Three hundred fifty-seven are benign, and
+two hundred twelve are malignant.
+
+6
+00:00:23.849 --> 00:00:28.753
+That's about sixty-three to thirty-seven: a
+mild imbalance, not a rare-event
+
+7
+00:00:28.753 --> 00:00:29.269
+problem.
+
+8
+00:00:29.969 --> 00:00:33.685
+Now picture a clinic with a
+single rubber stamp: benign.
+
+9
+00:00:33.935 --> 00:00:38.575
+It stamps every one of the one hundred
+fourteen validation patients and waves them
+
+10
+00:00:38.575 --> 00:00:39.028
+through.
+
+11
+00:00:39.278 --> 00:00:44.297
+Its accuracy is zero point six two three,
+because seventy-one of those patients
+
+12
+00:00:44.297 --> 00:00:45.440
+really are benign.
+
+13
+00:00:45.690 --> 00:00:51.130
+But all forty-three malignant patients walk
+out the door, every cancer sent home.
+
+14
+00:00:51.380 --> 00:00:56.553
+That's the do-nothing floor: a real model has
+to clear it, and accuracy alone won't
+
+15
+00:00:56.553 --> 00:00:57.987
+tell you who it misses.
+
+16
+00:00:58.687 --> 00:01:03.399
+The same mix decides how you split: deal
+the patients by luck, and a small
+
+17
+00:01:03.399 --> 00:01:06.073
+validation set could drift to fifty-fifty.
+
+18
+00:01:06.323 --> 00:01:11.226
+So the notebook deals each class separately,
+and training, validation and the locked
+
+19
+00:01:11.226 --> 00:01:14.436
+test set all keep about
+thirty-seven percent malignant.
+
+20
+00:01:15.136 --> 00:01:19.530
+You might be wondering whether to reweight the
+classes, so the malignant cases count
+
+21
+00:01:19.530 --> 00:01:20.001
+for more.
+
+22
+00:01:20.251 --> 00:01:25.449
+Here the call is no: the model trains on one
+hundred twenty-seven malignant cases,
+
+23
+00:01:25.449 --> 00:01:27.224
+plenty to learn the pattern.
+
+24
+00:01:27.474 --> 00:01:32.145
+Instead, the two errors get their different
+prices at the decision threshold, the
+
+25
+00:01:32.145 --> 00:01:34.913
+cutoff that turns a
+probability into a decision.
+
+26
+00:01:35.163 --> 00:01:40.234
+That call would change if malignant cases
+were far rarer, well under ten percent.
+
+27
+00:01:40.934 --> 00:01:47.078
+One count, the class balance, sets the floor,
+shapes the split, and warns you not to
+
+28
+00:01:47.078 --> 00:01:48.614
+trust accuracy alone.
+
+29
+00:01:48.864 --> 00:01:50.332
+See you in the next video.

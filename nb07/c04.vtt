@@ -1,0 +1,148 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.679
+The State Health Department's chief medical
+officer brings you the board's pushback:
+
+2
+00:00:05.679 --> 00:00:10.267
+is the result at a threshold of zero point
+five a fluke, or does MedScreen rank
+
+3
+00:00:10.267 --> 00:00:12.532
+patients well wherever you put the cut?
+
+4
+00:00:13.232 --> 00:00:18.308
+Line up the one hundred fourteen validation
+patients by MedScreen's probability that
+
+5
+00:00:18.308 --> 00:00:20.484
+each is benign, highest on the left.
+
+6
+00:00:20.734 --> 00:00:25.523
+Teal patients truly are benign, and gold
+patients truly are malignant.
+
+7
+00:00:25.773 --> 00:00:31.318
+A good ranking puts teal ahead of gold, and
+this one nearly does: only a few sit out
+
+8
+00:00:31.318 --> 00:00:31.912
+of order.
+
+9
+00:00:32.612 --> 00:00:37.670
+Now slide a gate along the line: every
+patient to its left is cleared as benign.
+
+10
+00:00:37.920 --> 00:00:42.815
+It starts at a threshold of one, clearing
+nobody, and ends at zero, clearing
+
+11
+00:00:42.815 --> 00:00:43.459
+everybody.
+
+12
+00:00:43.709 --> 00:00:49.098
+Each benign patient it passes moves a pen one
+step up: that's benign recall, the
+
+13
+00:00:49.098 --> 00:00:51.321
+share of benign patients cleared.
+
+14
+00:00:51.571 --> 00:00:56.365
+Each malignant patient it passes moves the
+pen one step right: the share of
+
+15
+00:00:56.365 --> 00:01:00.008
+malignant patients cleared as
+benign, the missed cancers.
+
+16
+00:01:00.258 --> 00:01:05.477
+The path the pen leaves is the ROC
+curve: every threshold at once.
+
+17
+00:01:06.177 --> 00:01:11.154
+A perfect ranking climbs straight to the
+top-left corner before a single step right.
+
+18
+00:01:11.404 --> 00:01:16.351
+A coin flip wanders along the diagonal, and
+MedScreen's curve hugs the corner.
+
+19
+00:01:17.051 --> 00:01:22.923
+The area under that curve, the AUC, squeezes
+the whole picture into one number.
+
+20
+00:01:23.173 --> 00:01:28.030
+Pick one benign and one malignant patient
+at random: AUC is the chance that
+
+21
+00:01:28.030 --> 00:01:31.591
+MedScreen gives the benign one
+the higher benign score.
+
+22
+00:01:31.841 --> 00:01:36.937
+Here it's zero point nine nine seven four:
+the benign patient wins in ninety-nine
+
+23
+00:01:36.937 --> 00:01:38.761
+point seven percent of pairs.
+
+24
+00:01:39.461 --> 00:01:43.685
+You might wonder: does that mean
+ninety-nine point seven percent of patients
+
+25
+00:01:43.685 --> 00:01:46.575
+classified correctly, or
+ninety-nine percent recall?
+
+26
+00:01:46.825 --> 00:01:52.393
+It doesn't: AUC scores the ranking, and
+recall only exists once you pick a
+
+27
+00:01:52.393 --> 00:01:53.145
+threshold.
+
+28
+00:01:53.845 --> 00:01:59.594
+So keep two decisions apart: which model
+ranks best is the question AUC answers.
+
+29
+00:01:59.844 --> 00:02:05.057
+Where to put the cut is a separate decision,
+made by what each kind of error costs.
+
+30
+00:02:05.757 --> 00:02:11.255
+AUC scores the ordering across every
+threshold, not what happens at any one cut.
+
+31
+00:02:11.505 --> 00:02:12.974
+See you in the next video.

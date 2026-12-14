@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ColumnTransformer: two assembly lines, one pipeline · Notebook 09</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 09 · concept video 4 of 4</p>
+  <h1>ColumnTransformer: two assembly lines, one pipeline</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c04.vtt" default>
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>TechCorp&#x27;s chief human resources officer wants employees at risk of leaving flagged</p><p>early, before they&#x27;re already out the door.</p><p>The data on two thousand employees holds something you haven&#x27;t handled yet: columns</p><p>of words.</p><p>A model only does arithmetic, so a word like Engineering stops it cold.</p><p>You&#x27;ve already built the fix: a sorting gate that sends number columns down one line</p><p>to be rescaled, and text columns down another to be encoded.</p><p>Until now, that second line sat idle.</p><p>Now it has real work: each text column unfolds into a row of on-off switches, one</p><p>per category, with exactly one switched on for each employee.</p><p>Department becomes five switches, job level five, and remote status three.</p><p>Manager ID alone unfolds into eighty.</p><p>The switches join thirty-five rescaled number columns on one wide belt, and that</p><p>belt feeds the model.</p><p>Here&#x27;s the part that matters inside cross-validation.</p><p>The whole machine is rebuilt for every fold: the averages used for rescaling, and</p><p>the list of categories, come from that fold&#x27;s training rows only.</p><p>The held-out rows just pass through, and a category the encoder never met gets every</p><p>switch off instead of jamming the line.</p><p>So nothing the pipeline learns is touched by the rows that score it.</p><p>Five folds give five scores, on the sixteen hundred training employees.</p><p>They average zero point seven six six three, with a standard deviation of zero point</p><p>zero two two three.</p><p>A guess that carries no information scores zero point five, so this is solidly</p><p>better than managers guessing.</p><p>That makes this pipeline TechCorp&#x27;s current champion: every new idea has to beat it</p><p>on these same five folds.</p><p>Keep an eye on that eighty-switch column, because it&#x27;s going to matter a lot.</p><p>Put scaling and encoding inside one pipeline, and every fold learns its own, so the</p><p>score is one you can trust.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

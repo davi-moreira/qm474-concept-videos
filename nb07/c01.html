@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What 95.6% accuracy hides · Notebook 07</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 07 · concept video 1 of 4</p>
+  <h1>What 95.6% accuracy hides</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb07_classification_metrics_thresholding_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Your screening model, MedScreen, gets ninety-five point six percent of its</p><p>validation patients right.</p><p>The State Health Department&#x27;s chief medical officer asks a different question: how</p><p>many malignant cases did we miss?</p><p>Accuracy is one number sitting on top of a hundred and fourteen patients, so let&#x27;s</p><p>lift it.</p><p>Most were called correctly, and five were not.</p><p>Three of the five are healthy patients sent for a biopsy they didn&#x27;t need:</p><p>stressful, but they go home fine.</p><p>Two are malignant tumors that were cleared as benign, and a missed cancer can cost a</p><p>life.</p><p>Accuracy counts all five the same way: one error each.</p><p>Now picture a model that learns nothing: a rubber stamp that says benign for</p><p>everyone.</p><p>On data like ours it&#x27;s still right about sixty-three percent of the time, because</p><p>that&#x27;s the share of benign patients.</p><p>And it misses every single cancer.</p><p>Make cancer rarer, say five patients in a hundred, and watch the stamp.</p><p>Its accuracy climbs to about ninety-five percent, and it still catches no cancer at</p><p>all.</p><p>That&#x27;s the accuracy paradox: the rarer the cases that matter, the better doing</p><p>nothing looks.</p><p>So never report accuracy on its own: put beside it a number about the errors that</p><p>matter, like two of forty-three cancers missed.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,163 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.924
+Before MedScreen clears anyone, the chief
+medical officer will want to know not just
+
+2
+00:00:05.924 --> 00:00:07.876
+its verdict, but how sure it is.
+
+3
+00:00:08.126 --> 00:00:11.404
+The first real model answers her
+with more than a stamp.
+
+4
+00:00:12.104 --> 00:00:17.089
+The thirty measurements arrive on wildly
+different rulers: worst area spans about
+
+5
+00:00:17.089 --> 00:00:21.274
+four thousand units, smoothness error
+about three hundredths of one.
+
+6
+00:00:21.524 --> 00:00:26.814
+So the model is a two-stage pipeline: a scaler
+puts every measurement on one ruler,
+
+7
+00:00:26.814 --> 00:00:29.172
+then logistic regression weighs them.
+
+8
+00:00:29.422 --> 00:00:33.996
+The scaler lives inside the pipeline, so
+the same scaling is replayed on the
+
+9
+00:00:33.996 --> 00:00:36.223
+validation patients, with no leakage.
+
+10
+00:00:36.923 --> 00:00:40.070
+For every patient, the
+pipeline hands back a card.
+
+11
+00:00:40.320 --> 00:00:44.561
+The front is a stamp, the predicted
+label: benign or malignant.
+
+12
+00:00:44.811 --> 00:00:49.954
+Flip it over, and the back is a dial: the
+predicted probability that the tumor is
+
+13
+00:00:49.954 --> 00:00:50.398
+benign.
+
+14
+00:00:50.648 --> 00:00:56.107
+Two cards carry the same benign stamp, but
+one dial reads zero point five one and
+
+15
+00:00:56.107 --> 00:00:58.196
+the other zero point nine nine.
+
+16
+00:00:58.446 --> 00:01:03.328
+The first calls for urgent biopsy review;
+the second supports confident routine
+
+17
+00:01:03.328 --> 00:01:03.946
+follow-up.
+
+18
+00:01:04.646 --> 00:01:09.764
+Grade the stamps on the one hundred fourteen
+validation patients, and accuracy is
+
+19
+00:01:09.764 --> 00:01:11.343
+zero point nine five six.
+
+20
+00:01:11.593 --> 00:01:16.798
+Always stamping benign scored zero point six
+two three, so that's a lift of zero
+
+21
+00:01:16.798 --> 00:01:18.359
+point three three three.
+
+22
+00:01:18.609 --> 00:01:21.372
+That's thirty-eight more
+patients called correctly.
+
+23
+00:01:22.072 --> 00:01:26.735
+Accuracy only grades the stamps;
+log loss grades the dials.
+
+24
+00:01:26.985 --> 00:01:32.044
+Picture a weight hung on each dial: light when
+the needle is near the truth, growing
+
+25
+00:01:32.044 --> 00:01:35.116
+steeply as a confident needle
+points the wrong way.
+
+26
+00:01:35.366 --> 00:01:40.509
+Give a malignant tumor zero point nine five
+benign, and the penalty is far heavier
+
+27
+00:01:40.509 --> 00:01:42.830
+than hedging at zero point five five.
+
+28
+00:01:43.080 --> 00:01:48.751
+MedScreen's validation log loss is low, zero
+point zero eight eight: the model is
+
+29
+00:01:48.751 --> 00:01:50.501
+rarely confidently wrong.
+
+30
+00:01:51.201 --> 00:01:55.637
+You might be wondering whether that means a
+dial at zero point eight comes true
+
+31
+00:01:55.637 --> 00:01:56.704
+eight times in ten.
+
+32
+00:01:56.954 --> 00:02:01.222
+Not by itself: that's calibration,
+and it takes a separate check.
+
+33
+00:02:01.922 --> 00:02:07.092
+A label tells the clinic what the model
+decided; the probability tells it how sure
+
+34
+00:02:07.092 --> 00:02:07.912
+the model is.
+
+35
+00:02:08.162 --> 00:02:09.630
+See you in the next video.

@@ -1,0 +1,159 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.725
+The State Health Department's chief medical
+officer has one question for you: how
+
+2
+00:00:05.725 --> 00:00:07.731
+many malignant cases did we miss?
+
+3
+00:00:07.981 --> 00:00:12.477
+The answer lives in four counts from the one
+hundred fourteen validation patients,
+
+4
+00:00:12.477 --> 00:00:15.219
+and so does every other number
+the board will see.
+
+5
+00:00:15.919 --> 00:00:21.410
+You already know these four rooms: forty-one
+cancers caught, two cancers missed,
+
+6
+00:00:21.410 --> 00:00:26.078
+three unnecessary biopsies, and
+sixty-eight benign patients cleared.
+
+7
+00:00:26.328 --> 00:00:30.957
+Every metric is one bright room, divided by
+the strip of patients you choose to
+
+8
+00:00:30.957 --> 00:00:31.484
+light up.
+
+9
+00:00:32.184 --> 00:00:36.364
+First, light up the column of patients
+MedScreen cleared as benign.
+
+10
+00:00:36.614 --> 00:00:40.682
+Sixty-eight of those patients really
+are benign, and two are not.
+
+11
+00:00:40.932 --> 00:00:46.545
+That share is precision, zero point nine
+seven one: it tells a patient how far to
+
+12
+00:00:46.545 --> 00:00:47.931
+trust the all-clear.
+
+13
+00:00:48.631 --> 00:00:53.421
+Now light up a row instead: the
+seventy-one patients who truly are benign.
+
+14
+00:00:53.671 --> 00:00:58.516
+MedScreen cleared sixty-eight of them, so
+recall is zero point nine five eight.
+
+15
+00:00:58.766 --> 00:01:01.896
+The other three were sent for a
+biopsy they didn't need.
+
+16
+00:01:02.596 --> 00:01:06.431
+Move the light to the forty-three
+patients who truly are malignant.
+
+17
+00:01:06.681 --> 00:01:11.915
+MedScreen caught forty-one of them: zero
+point nine five three, and this one is
+
+18
+00:01:11.915 --> 00:01:13.174
+called specificity.
+
+19
+00:01:13.424 --> 00:01:18.191
+It's the number the oncologist cares about
+most, because it holds the two missed
+
+20
+00:01:18.191 --> 00:01:18.668
+cancers.
+
+21
+00:01:19.368 --> 00:01:24.391
+You might be wondering: everyone says recall is
+what matters in cancer screening, so
+
+22
+00:01:24.391 --> 00:01:26.484
+why is this one called specificity?
+
+23
+00:01:26.734 --> 00:01:31.782
+Because recall always means recall of the
+positive class, and scikit-learn's coding
+
+24
+00:01:31.782 --> 00:01:34.032
+makes benign the positive class here.
+
+25
+00:01:34.282 --> 00:01:39.557
+Swap the label, call malignant the positive
+class, and the same strip, forty-one of
+
+26
+00:01:39.557 --> 00:01:41.654
+forty-three, is now named recall.
+
+27
+00:01:41.904 --> 00:01:44.880
+No patient moved; only the name changed.
+
+28
+00:01:45.130 --> 00:01:50.102
+It's the number the classification report
+prints as recall on its malignant row:
+
+29
+00:01:50.102 --> 00:01:51.407
+zero point nine five.
+
+30
+00:01:52.107 --> 00:01:57.283
+So before you quote recall to the chief
+medical officer, say whose recall it is.
+
+31
+00:01:57.533 --> 00:02:02.628
+MedScreen catches forty-one of the forty-three
+malignant tumors: nobody can misread
+
+32
+00:02:02.628 --> 00:02:03.028
+that.
+
+33
+00:02:04.035 --> 00:02:08.394
+A metric only means something once you name the
+group of patients it's counted over.
+
+34
+00:02:08.644 --> 00:02:10.112
+See you in the next video.

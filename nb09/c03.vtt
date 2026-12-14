@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.391
+MedScreen's Health Department wants the
+setting on its screening model chosen on
+
+2
+00:00:05.391 --> 00:00:06.711
+principle, not by hand.
+
+3
+00:00:06.961 --> 00:00:11.700
+So picture a careful search over three knobs
+of that model, starting with the one
+
+4
+00:00:11.700 --> 00:00:12.226
+called C.
+
+5
+00:00:12.926 --> 00:00:18.635
+A grid search is a comb: every tooth is one
+combination, and every combination gets
+
+6
+00:00:18.635 --> 00:00:19.942
+its own five folds.
+
+7
+00:00:20.192 --> 00:00:25.982
+Ten values of C, two penalties and two
+solvers make forty combinations, so two
+
+8
+00:00:25.982 --> 00:00:27.392
+hundred model fits.
+
+9
+00:00:27.642 --> 00:00:32.597
+Add a fourth knob with five values and it's a
+thousand fits; add a fifth and it's
+
+10
+00:00:32.597 --> 00:00:33.454
+five thousand.
+
+11
+00:00:33.704 --> 00:00:38.715
+And the comb spends the same effort on every
+tooth, even the obviously bad ones.
+
+12
+00:00:39.415 --> 00:00:45.095
+Before you search over C, know what it is: the
+inverse of regularization strength.
+
+13
+00:00:45.345 --> 00:00:50.651
+Small C pulls the coefficients hard toward
+zero for a simpler model; large C lets
+
+14
+00:00:50.651 --> 00:00:53.009
+them grow and hug the training data.
+
+15
+00:00:53.259 --> 00:00:58.691
+What moves the model is each multiplication by
+ten, so the axis is a log scale, with
+
+16
+00:00:58.691 --> 00:01:00.760
+the default, one, in the middle.
+
+17
+00:01:01.460 --> 00:01:06.832
+Random search is a fishing net: instead of
+trying every combination, you cast twenty
+
+18
+00:01:06.832 --> 00:01:09.198
+times at random along that log scale.
+
+19
+00:01:09.448 --> 00:01:15.156
+Twenty casts times five folds is one hundred
+fits, and every power of ten gets an
+
+20
+00:01:15.156 --> 00:01:16.072
+equal chance.
+
+21
+00:01:16.322 --> 00:01:21.666
+The best catch lands at C about zero point
+zero seven eight nine, a value a grid of
+
+22
+00:01:21.666 --> 00:01:24.048
+round numbers would never have tried.
+
+23
+00:01:24.748 --> 00:01:30.087
+Its mean is zero point nine nine four five, a
+hair above the default's zero point
+
+24
+00:01:30.087 --> 00:01:31.339
+nine nine four one.
+
+25
+00:01:31.589 --> 00:01:36.619
+But the best catch is only a nominee, so it
+faces the default on the same five
+
+26
+00:01:36.619 --> 00:01:37.019
+folds.
+
+27
+00:01:37.256 --> 00:01:42.582
+The mean gain is zero point zero zero zero
+four, and its interval, corrected for
+
+28
+00:01:42.582 --> 00:01:46.776
+fold overlap, sits inside the margin
+declared before any score.
+
+29
+00:01:47.026 --> 00:01:52.028
+That's practically equivalent, at all three
+margins, so the default stays: the
+
+30
+00:01:52.028 --> 00:01:55.170
+review board keeps the model
+it already reviewed.
+
+31
+00:01:55.870 --> 00:02:01.386
+With fewer than about a hundred combinations,
+use the comb; beyond that, cast the
+
+32
+00:02:01.386 --> 00:02:04.315
+net; either way, the best
+row is a nominee.
+
+33
+00:02:04.565 --> 00:02:06.033
+See you in the next video.

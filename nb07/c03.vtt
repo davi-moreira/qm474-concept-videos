@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.779
+The State Health Department's chief medical
+officer brings you a request: the board
+
+2
+00:00:05.779 --> 00:00:07.938
+insists on one number for MedScreen.
+
+3
+00:00:08.188 --> 00:00:12.590
+You have two, precision and recall,
+so why not just average them?
+
+4
+00:00:13.290 --> 00:00:18.842
+Picture two pillars under one beam: one at a
+perfect one point zero, the other at
+
+5
+00:00:18.842 --> 00:00:20.281
+only zero point five.
+
+6
+00:00:20.531 --> 00:00:25.333
+The ordinary average sits at the middle of
+the beam, zero point seven five, which
+
+7
+00:00:25.333 --> 00:00:26.163
+sounds decent.
+
+8
+00:00:26.413 --> 00:00:31.679
+F one is the harmonic mean, an average that
+leans toward the smaller number: about
+
+9
+00:00:31.679 --> 00:00:33.028
+zero point six seven.
+
+10
+00:00:33.728 --> 00:00:38.797
+Let the weak pillar sink, and F one goes down
+with it while the ordinary average
+
+11
+00:00:38.797 --> 00:00:39.557
+lags behind.
+
+12
+00:00:39.807 --> 00:00:44.388
+Whichever side is weak, if it
+collapses, F one collapses with it.
+
+13
+00:00:45.088 --> 00:00:51.157
+Now MedScreen's real pillars: precision zero
+point nine seven one, recall zero point
+
+14
+00:00:51.157 --> 00:00:52.313
+nine five eight.
+
+15
+00:00:52.563 --> 00:00:58.004
+They stand almost level, so F one lands
+between them at zero point nine six five:
+
+16
+00:00:58.004 --> 00:01:00.154
+neither is traded for the other.
+
+17
+00:01:00.854 --> 00:01:06.153
+One caution: both pillars describe the
+benign class, and the cancers MedScreen
+
+18
+00:01:06.153 --> 00:01:07.852
+caught never enter F one.
+
+19
+00:01:08.102 --> 00:01:13.423
+So keep the chief medical officer's own number
+beside it: two of forty-three cancers
+
+20
+00:01:13.423 --> 00:01:13.866
+missed.
+
+21
+00:01:14.966 --> 00:01:19.081
+F one is high only when precision
+and recall are both high.
+
+22
+00:01:19.331 --> 00:01:20.800
+See you in the next video.

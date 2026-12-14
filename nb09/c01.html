@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid search: one cross-validation run per candidate · Notebook 09</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 09 · concept video 1 of 4</p>
+  <h1>Grid search: one cross-validation run per candidate</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      <track id="cc" kind="captions" srclang="en" label="English" src="c01.vtt" default>
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+    <button id="ccbtn" class="cc on" aria-pressed="true" title="Captions on/off (c)">CC</button>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb09_tuning_feature_engineering_project_baseline_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer is still asking how much regularization is worth</p><p>carrying.</p><p>Earlier, ordinary least squares kept its place against Ridge, but at only one</p><p>setting of the dial.</p><p>Could a different setting show a gain worth having?</p><p>The dial is called alpha: turn it up, and Ridge pulls the model&#x27;s coefficients</p><p>harder toward zero.</p><p>A grid search tries a whole list of settings: here, six of them, from zero point</p><p>zero one up to one thousand.</p><p>You&#x27;ve already seen five folds rotate to score one model: one cross-validation run.</p><p>Grid search is that same run, repeated once for every setting.</p><p>Click the dial, send the five folds through, and a new row lands in the table: five</p><p>fold scores, their mean, and their spread.</p><p>Six settings times five folds makes thirty fitted models.</p><p>Then the model HomeValue already runs goes through the very same five folds: five</p><p>more fits, and a seventh row.</p><p>Because every candidate met the identical five folds, fold three holds the same</p><p>block groups in every row.</p><p>That&#x27;s what lets you compare rows fold by fold.</p><p>Now turn the table into a picture: five small dots for the fold scores, and one</p><p>large dot for the mean.</p><p>Least squares averages zero point six zero four four, and four Ridge settings sit</p><p>within one ten-thousandth of it.</p><p>Only at alpha one thousand does the penalty start to cost accuracy: the mean drops</p><p>to zero point five seven nine two.</p><p>It&#x27;s tempting to crown the top row, but that ranking is a ranking of differences in</p><p>the fifth decimal place.</p><p>Grid search is one cross-validation run per candidate, all on the same five folds: a</p><p>description, not a decision.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed, c captions.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
