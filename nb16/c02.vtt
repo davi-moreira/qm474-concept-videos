@@ -1,0 +1,192 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.251
+The state workforce planner needs a forecast
+of retail employment for the next
+
+2
+00:00:05.251 --> 00:00:09.774
+twelve months, and she wants to see it would
+have done better before, not just this
+
+3
+00:00:09.774 --> 00:00:10.175
+once.
+
+4
+00:00:10.497 --> 00:00:15.732
+Until now you split the rows at random and
+cross-validated on shuffled folds, but
+
+5
+00:00:15.732 --> 00:00:17.930
+here the rows are months in order.
+
+6
+00:00:19.530 --> 00:00:23.744
+Shuffle the months, and a model can learn from
+a later month while it's predicting
+
+7
+00:00:23.744 --> 00:00:24.515
+an earlier one.
+
+8
+00:00:24.965 --> 00:00:29.978
+That's a leak from the future: this time no
+column carries the answer back, the
+
+9
+00:00:29.978 --> 00:00:31.437
+order of the rows does.
+
+10
+00:00:31.887 --> 00:00:36.276
+So forecasting is the one setting in the
+course where the random split doesn't
+
+11
+00:00:36.276 --> 00:00:36.676
+apply.
+
+12
+00:00:38.214 --> 00:00:42.411
+Lay the months back in order, and the split
+point becomes a date, chosen by the
+
+13
+00:00:42.411 --> 00:00:43.367
+business question.
+
+14
+00:00:43.817 --> 00:00:48.584
+The planner forecasts one year ahead, so the
+last twelve months are locked, with no
+
+15
+00:00:48.584 --> 00:00:51.283
+shuffle and no random seed
+doing the splitting.
+
+16
+00:00:51.733 --> 00:00:56.397
+Everything before them is the training
+history, nine hundred fifty-seven months.
+
+17
+00:00:56.847 --> 00:01:01.884
+And the locked year isn't even drawn, because a
+lock means you don't look, even at a
+
+18
+00:01:01.884 --> 00:01:02.364
+picture.
+
+19
+00:01:04.564 --> 00:01:07.824
+Now rehearse the planner's job
+inside the training history.
+
+20
+00:01:08.274 --> 00:01:12.207
+Pick a forecast origin: a date on
+which you pretend to stand.
+
+21
+00:01:12.657 --> 00:01:17.542
+Fit the model on everything up to that date,
+and forecast the next twelve months.
+
+22
+00:01:17.992 --> 00:01:22.042
+You can score that forecast, because those
+twelve months are still inside the
+
+23
+00:01:22.042 --> 00:01:22.936
+training history.
+
+24
+00:01:24.536 --> 00:01:30.117
+Then step one year forward and do it again,
+and again, until you have five forecast
+
+25
+00:01:30.117 --> 00:01:31.731
+origins, one year apart.
+
+26
+00:01:32.181 --> 00:01:36.897
+The training window only grows, from eight
+hundred ninety-seven months to nine
+
+27
+00:01:36.897 --> 00:01:40.706
+hundred forty-five, and each one
+contains all the earlier ones.
+
+28
+00:01:41.156 --> 00:01:45.558
+The five forecast windows tile the last
+five years of the history without
+
+29
+00:01:45.558 --> 00:01:50.020
+overlapping, and no forecast month is ever
+inside its own training window.
+
+30
+00:01:50.470 --> 00:01:55.569
+The fifth window ends exactly where the
+training history ends, so the last step
+
+31
+00:01:55.569 --> 00:01:57.053
+rehearses the real job.
+
+32
+00:01:59.253 --> 00:02:02.968
+You might be wondering whether this is just
+cross-validation with a different
+
+33
+00:02:02.968 --> 00:02:03.402
+splitter.
+
+34
+00:02:03.852 --> 00:02:08.412
+The arithmetic is the same: fit,
+predict, score, repeat.
+
+35
+00:02:08.862 --> 00:02:14.382
+But the folds obey time, so the five folds
+you know become five forecast origins,
+
+36
+00:02:14.382 --> 00:02:16.835
+each window as long as the real job.
+
+37
+00:02:17.285 --> 00:02:22.183
+Whatever tool builds the windows for you,
+check the calendar it produces: the last
+
+38
+00:02:22.183 --> 00:02:24.691
+window should end where your history ends.
+
+39
+00:02:26.291 --> 00:02:31.309
+Lock the most recent year, walk forward through
+the rest, and your model has already
+
+40
+00:02:31.309 --> 00:02:34.654
+faced, five times, the question
+the planner will ask it.
+
+41
+00:02:35.104 --> 00:02:36.573
+See you in the next video.

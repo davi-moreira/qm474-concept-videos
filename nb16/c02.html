@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time order: lock the most recent year, then walk forward · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 2 of 2</p>
+  <h1>Time order: lock the most recent year, then walk forward</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
+      <source src="c02.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The state workforce planner needs a forecast of retail employment for the next</p><p>twelve months, and she wants to see it would have done better before, not just this</p><p>once.</p><p>Until now you split the rows at random and cross-validated on shuffled folds, but</p><p>here the rows are months in order.</p><p>Shuffle the months, and a model can learn from a later month while it&#x27;s predicting</p><p>an earlier one.</p><p>That&#x27;s a leak from the future: this time no column carries the answer back, the</p><p>order of the rows does.</p><p>So forecasting is the one setting in the course where the random split doesn&#x27;t</p><p>apply.</p><p>Lay the months back in order, and the split point becomes a date, chosen by the</p><p>business question.</p><p>The planner forecasts one year ahead, so the last twelve months are locked, with no</p><p>shuffle and no random seed doing the splitting.</p><p>Everything before them is the training history, nine hundred fifty-seven months.</p><p>And the locked year isn&#x27;t even drawn, because a lock means you don&#x27;t look, even at a</p><p>picture.</p><p>Now rehearse the planner&#x27;s job inside the training history.</p><p>Pick a forecast origin: a date on which you pretend to stand.</p><p>Fit the model on everything up to that date, and forecast the next twelve months.</p><p>You can score that forecast, because those twelve months are still inside the</p><p>training history.</p><p>Then step one year forward and do it again, and again, until you have five forecast</p><p>origins, one year apart.</p><p>The training window only grows, from eight hundred ninety-seven months to nine</p><p>hundred forty-five, and each one contains all the earlier ones.</p><p>The five forecast windows tile the last five years of the history without</p><p>overlapping, and no forecast month is ever inside its own training window.</p><p>The fifth window ends exactly where the training history ends, so the last step</p><p>rehearses the real job.</p><p>You might be wondering whether this is just cross-validation with a different</p><p>splitter.</p><p>The arithmetic is the same: fit, predict, score, repeat.</p><p>But the folds obey time, so the five folds you know become five forecast origins,</p><p>each window as long as the real job.</p><p>Whatever tool builds the windows for you, check the calendar it produces: the last</p><p>window should end where your history ends.</p><p>Lock the most recent year, walk forward through the rest, and your model has already</p><p>faced, five times, the question the planner will ask it.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

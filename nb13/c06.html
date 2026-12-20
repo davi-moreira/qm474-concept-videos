@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The full champion ladder, climbed at three margins · Notebook 13</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 13 · concept video 6 of 7</p>
+  <h1>The full champion ladder, climbed at three margins</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb13_gradient_boosting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s chief financial officer wants one name: the model her company should</p><p>run.</p><p>Every model you&#x27;ve built for her now stands on one ladder, simplest at the bottom.</p><p>You&#x27;ve watched the first rungs before: the single tree couldn&#x27;t take the flag from</p><p>the linear model she runs today, and the random forest did.</p><p>On the Health Department&#x27;s ladder, the flag never left the logistic model.</p><p>The new rung is the tuned boosted model, and its mean is the highest on the ladder.</p><p>But the highest mean doesn&#x27;t decide; the flag moves only on the paired comparison.</p><p>Against the forest, the interval for its gain stops just short of her base margin:</p><p>unresolved, so the flag stays.</p><p>Now climb the whole ladder again at her small and her large margin.</p><p>All three were declared before any score: a sensitivity check, not a second pick.</p><p>The bars of gains don&#x27;t change; only the line they have to clear moves.</p><p>At the small margin, the boosted model&#x27;s whole bar clears the line, and the flag</p><p>goes up.</p><p>At the base and the large margin, it stays with the forest.</p><p>A champion that changes with the margin is margin-sensitive, and you report it that</p><p>way.</p><p>The base margin decides, so the champion is the random forest.</p><p>The review board gets the same three ladders, with the default boosted model on the</p><p>top rung.</p><p>No margin in the band promotes any challenger, so the logistic model is robust</p><p>across the band.</p><p>Its closest rival is the forest: look at the interval for its gain.</p><p>The left end is below zero, so no positive margin could make it a worthwhile gain.</p><p>At the large margin the bar fits inside the band: practically equivalent, which</p><p>keeps the simpler logistic model.</p><p>Climb simplest first, promote only on a worthwhile gain, then climb again at the</p><p>other two margins.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

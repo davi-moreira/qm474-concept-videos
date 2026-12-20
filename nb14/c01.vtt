@@ -1,0 +1,163 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.515
+Two rooms are going to ask you the same
+question: how did you pick this model?
+
+2
+00:00:05.965 --> 00:00:10.116
+One is the State Health Department's review
+board, which approves MedScreen's
+
+3
+00:00:10.116 --> 00:00:10.979
+screening model.
+
+4
+00:00:11.429 --> 00:00:16.037
+The other is HomeValue's chief financial
+officer, with the deployment council.
+
+5
+00:00:17.637 --> 00:00:21.931
+The tempting answer is: I compared the
+numbers and picked the highest one.
+
+6
+00:00:22.381 --> 00:00:27.538
+That answer breaks in six places: different
+folds for each model, a different metric
+
+7
+00:00:27.538 --> 00:00:29.993
+for each, and picking by the test score.
+
+8
+00:00:30.443 --> 00:00:35.822
+Then trying new candidates until one wins,
+crowning the largest average, and leaving
+
+9
+00:00:35.822 --> 00:00:36.975
+no written reason.
+
+10
+00:00:37.425 --> 00:00:42.690
+The protocol has a fix for each one, and every
+rule is written down before any score
+
+11
+00:00:42.690 --> 00:00:43.129
+exists.
+
+12
+00:00:44.729 --> 00:00:49.502
+Start with the roster: six candidates for
+MedScreen and seven for HomeValue, the
+
+13
+00:00:49.502 --> 00:00:51.709
+reference models you've built so far.
+
+14
+00:00:52.159 --> 00:00:56.907
+Each one carries the settings it was given
+earlier in the course, so the roster is
+
+15
+00:00:56.907 --> 00:00:59.339
+an audit trail, not a new round of tuning.
+
+16
+00:00:59.789 --> 00:01:05.024
+The dummy model is on the list, but it isn't
+competing for the job: it's the floor
+
+17
+00:01:05.024 --> 00:01:07.641
+every candidate must clear on every fold.
+
+18
+00:01:09.241 --> 00:01:14.415
+Next, the model each stakeholder runs today
+takes the champion's chair: a logistic
+
+19
+00:01:14.415 --> 00:01:18.390
+regression for MedScreen, ordinary
+least squares for HomeValue.
+
+20
+00:01:18.840 --> 00:01:23.172
+The challengers line up by operational
+burden, the lightest first, and that's the
+
+21
+00:01:23.172 --> 00:01:25.364
+order in which they'll face the champion.
+
+22
+00:01:26.964 --> 00:01:33.304
+Each case names one primary metric, and on it,
+three margins: small, base and large.
+
+23
+00:01:33.754 --> 00:01:38.973
+The base margin, zero point zero one, is the
+smallest gain worth a switch, and it's
+
+24
+00:01:38.973 --> 00:01:40.294
+the one that decides.
+
+25
+00:01:40.744 --> 00:01:45.520
+At the far end stands the deployment bar,
+for the one time the test set opens.
+
+26
+00:01:45.970 --> 00:01:51.147
+It's zero point nine five for MedScreen and
+zero point seven five for HomeValue.
+
+27
+00:01:52.747 --> 00:01:58.062
+MedScreen's board adds guardrails: recall on
+malignant cases, and the quality of the
+
+28
+00:01:58.062 --> 00:01:58.948
+probabilities.
+
+29
+00:01:59.398 --> 00:02:04.343
+A guardrail is a gate that can only close:
+it can block a promotion, but it can
+
+30
+00:02:04.343 --> 00:02:05.407
+never create one.
+
+31
+00:02:05.857 --> 00:02:10.603
+The board hasn't fixed those tolerances yet,
+so for now they're reported as checks.
+
+32
+00:02:12.203 --> 00:02:15.258
+Now seal it, before a
+single model is scored.
+
+33
+00:02:15.708 --> 00:02:20.846
+Written first, these rules are a policy;
+written after the scores, they'd be a
+
+34
+00:02:20.846 --> 00:02:21.900
+rationalization.
+
+35
+00:02:22.350 --> 00:02:23.818
+See you in the next video.

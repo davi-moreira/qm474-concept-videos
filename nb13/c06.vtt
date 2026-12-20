@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.228
+HomeValue's chief financial officer wants one
+name: the model her company should
+
+2
+00:00:06.228 --> 00:00:06.628
+run.
+
+3
+00:00:06.939 --> 00:00:11.908
+Every model you've built for her now stands on
+one ladder, simplest at the bottom.
+
+4
+00:00:13.508 --> 00:00:18.276
+You've watched the first rungs before: the
+single tree couldn't take the flag from
+
+5
+00:00:18.276 --> 00:00:21.706
+the linear model she runs today,
+and the random forest did.
+
+6
+00:00:22.156 --> 00:00:26.345
+On the Health Department's ladder, the
+flag never left the logistic model.
+
+7
+00:00:27.945 --> 00:00:32.761
+The new rung is the tuned boosted model, and
+its mean is the highest on the ladder.
+
+8
+00:00:33.211 --> 00:00:38.326
+But the highest mean doesn't decide; the flag
+moves only on the paired comparison.
+
+9
+00:00:38.776 --> 00:00:44.501
+Against the forest, the interval for its gain
+stops just short of her base margin:
+
+10
+00:00:44.501 --> 00:00:46.596
+unresolved, so the flag stays.
+
+11
+00:00:48.196 --> 00:00:52.380
+Now climb the whole ladder again at
+her small and her large margin.
+
+12
+00:00:52.830 --> 00:00:57.913
+All three were declared before any score: a
+sensitivity check, not a second pick.
+
+13
+00:00:58.363 --> 00:01:02.794
+The bars of gains don't change; only the
+line they have to clear moves.
+
+14
+00:01:03.244 --> 00:01:07.978
+At the small margin, the boosted model's
+whole bar clears the line, and the flag
+
+15
+00:01:07.978 --> 00:01:08.451
+goes up.
+
+16
+00:01:08.901 --> 00:01:12.438
+At the base and the large margin,
+it stays with the forest.
+
+17
+00:01:14.038 --> 00:01:18.714
+A champion that changes with the margin is
+margin-sensitive, and you report it that
+
+18
+00:01:18.714 --> 00:01:19.114
+way.
+
+19
+00:01:19.389 --> 00:01:23.361
+The base margin decides, so the
+champion is the random forest.
+
+20
+00:01:24.961 --> 00:01:29.544
+The review board gets the same three ladders,
+with the default boosted model on the
+
+21
+00:01:29.544 --> 00:01:30.041
+top rung.
+
+22
+00:01:30.491 --> 00:01:35.320
+No margin in the band promotes any
+challenger, so the logistic model is robust
+
+23
+00:01:35.320 --> 00:01:36.311
+across the band.
+
+24
+00:01:37.911 --> 00:01:42.034
+Its closest rival is the forest: look
+at the interval for its gain.
+
+25
+00:01:42.484 --> 00:01:47.855
+The left end is below zero, so no positive
+margin could make it a worthwhile gain.
+
+26
+00:01:48.305 --> 00:01:52.884
+At the large margin the bar fits inside the
+band: practically equivalent, which
+
+27
+00:01:52.884 --> 00:01:54.797
+keeps the simpler logistic model.
+
+28
+00:01:56.397 --> 00:02:01.955
+Climb simplest first, promote only on a
+worthwhile gain, then climb again at the
+
+29
+00:02:01.955 --> 00:02:03.205
+other two margins.
+
+30
+00:02:03.655 --> 00:02:05.123
+See you in the next video.

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The selection protocol: every rule written before any score · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 1 of 2</p>
+  <h1>The selection protocol: every rule written before any score</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Two rooms are going to ask you the same question: how did you pick this model?</p><p>One is the State Health Department&#x27;s review board, which approves MedScreen&#x27;s</p><p>screening model.</p><p>The other is HomeValue&#x27;s chief financial officer, with the deployment council.</p><p>The tempting answer is: I compared the numbers and picked the highest one.</p><p>That answer breaks in six places: different folds for each model, a different metric</p><p>for each, and picking by the test score.</p><p>Then trying new candidates until one wins, crowning the largest average, and leaving</p><p>no written reason.</p><p>The protocol has a fix for each one, and every rule is written down before any score</p><p>exists.</p><p>Start with the roster: six candidates for MedScreen and seven for HomeValue, the</p><p>reference models you&#x27;ve built so far.</p><p>Each one carries the settings it was given earlier in the course, so the roster is</p><p>an audit trail, not a new round of tuning.</p><p>The dummy model is on the list, but it isn&#x27;t competing for the job: it&#x27;s the floor</p><p>every candidate must clear on every fold.</p><p>Next, the model each stakeholder runs today takes the champion&#x27;s chair: a logistic</p><p>regression for MedScreen, ordinary least squares for HomeValue.</p><p>The challengers line up by operational burden, the lightest first, and that&#x27;s the</p><p>order in which they&#x27;ll face the champion.</p><p>Each case names one primary metric, and on it, three margins: small, base and large.</p><p>The base margin, zero point zero one, is the smallest gain worth a switch, and it&#x27;s</p><p>the one that decides.</p><p>At the far end stands the deployment bar, for the one time the test set opens.</p><p>It&#x27;s zero point nine five for MedScreen and zero point seven five for HomeValue.</p><p>MedScreen&#x27;s board adds guardrails: recall on malignant cases, and the quality of the</p><p>probabilities.</p><p>A guardrail is a gate that can only close: it can block a promotion, but it can</p><p>never create one.</p><p>The board hasn&#x27;t fixed those tolerances yet, so for now they&#x27;re reported as checks.</p><p>Now seal it, before a single model is scored.</p><p>Written first, these rules are a policy; written after the scores, they&#x27;d be a</p><p>rationalization.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

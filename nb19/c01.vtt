@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.622
+The VP of Strategy at TechCorp watches your
+champion model at work, and asks:
+
+2
+00:00:05.622 --> 00:00:07.783
+shouldn't we be using deep learning?
+
+3
+00:00:08.233 --> 00:00:13.296
+Deep learning stacks many simple layers of
+math on top of each other, and deep
+
+4
+00:00:13.296 --> 00:00:14.919
+simply means many layers.
+
+5
+00:00:15.369 --> 00:00:19.084
+Here's the surprising part:
+the core ideas are old.
+
+6
+00:00:20.684 --> 00:00:24.718
+In the nineteen-eighties, researchers
+invented the key math, including
+
+7
+00:00:24.718 --> 00:00:28.176
+backpropagation, which works out
+how to adjust every weight.
+
+8
+00:00:28.626 --> 00:00:33.596
+But computers were slow and datasets were
+tiny, so the networks stayed small.
+
+9
+00:00:34.046 --> 00:00:38.736
+Other methods, like the random forests and
+boosting you already know, usually won,
+
+10
+00:00:38.736 --> 00:00:41.367
+and neural networks faded
+into the background.
+
+11
+00:00:42.967 --> 00:00:48.649
+Then, from around twenty ten, almost the same
+math suddenly started winning: image
+
+12
+00:00:48.649 --> 00:00:50.935
+recognition, translation, speech.
+
+13
+00:00:51.385 --> 00:00:54.784
+So what changed? Three
+things arrived at once.
+
+14
+00:00:56.384 --> 00:01:01.341
+First, compute: graphics cards built for
+video games turned out to be perfect for
+
+15
+00:01:01.341 --> 00:01:03.912
+the multiplying and adding a network does.
+
+16
+00:01:04.362 --> 00:01:09.199
+The network that started this second life was
+trained on two of those cards, and now
+
+17
+00:01:09.199 --> 00:01:11.618
+a startup can rent that power by the hour.
+
+18
+00:01:12.068 --> 00:01:17.542
+Second, data: the internet produced
+enormous labeled datasets, one with about
+
+19
+00:01:17.542 --> 00:01:22.020
+fourteen million tagged images, and
+neural networks are hungry.
+
+20
+00:01:22.470 --> 00:01:27.985
+Third, frameworks: free software like PyTorch,
+which you'll use, turned thousands of
+
+21
+00:01:27.985 --> 00:01:31.334
+lines of low-level code into a
+few lines of Python.
+
+22
+00:01:32.934 --> 00:01:36.835
+You might be wondering why it took so
+long, if the math was already there.
+
+23
+00:01:37.285 --> 00:01:42.188
+It was almost enough: it still needed a few
+small tweaks, like a better on-off
+
+24
+00:01:42.188 --> 00:01:46.651
+switch, a trick called dropout, and
+another called batch normalization.
+
+25
+00:01:47.101 --> 00:01:51.873
+No single piece was the breakthrough: the
+tweaks, the compute and the data crossed
+
+26
+00:01:51.873 --> 00:01:53.328
+the finish line together.
+
+27
+00:01:54.928 --> 00:01:59.215
+Think of a framework as a fully equipped
+kitchen, which hands you four things.
+
+28
+00:01:59.665 --> 00:02:04.043
+Tensors are tables of numbers that are
+allowed to have more than two dimensions.
+
+29
+00:02:04.493 --> 00:02:09.157
+Automatic differentiation means you write one
+line, and it computes every needed
+
+30
+00:02:09.157 --> 00:02:09.798
+adjustment.
+
+31
+00:02:10.248 --> 00:02:14.716
+One more line moves your work onto a graphics
+card, and the standard layers come
+
+32
+00:02:14.716 --> 00:02:16.000
+ready to snap together.
+
+33
+00:02:17.600 --> 00:02:22.682
+Three pioneers and their research teams shared
+the Turing Award, computing's Nobel
+
+34
+00:02:22.682 --> 00:02:23.983
+Prize, for this work.
+
+35
+00:02:24.433 --> 00:02:30.028
+So when someone asks about deep learning,
+remember what it is: old math, running on
+
+36
+00:02:30.028 --> 00:02:30.904
+a new engine.
+
+37
+00:02:31.354 --> 00:02:32.822
+See you in the next video.

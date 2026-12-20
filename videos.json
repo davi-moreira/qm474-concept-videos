@@ -774,5 +774,101 @@
   "anchor": "Why does unlimited depth help a forest but not a boosted model",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c05_thumb.jpg"
+ },
+ "13_gradient_boosting_c06": {
+  "nb": "nb13",
+  "title": "The full champion ladder, climbed at three margins",
+  "length": "2:08",
+  "anchor": "7. Final Comparison",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c06_thumb.jpg"
+ },
+ "13_gradient_boosting_c07": {
+  "nb": "nb13",
+  "title": "Wins every fold, still unresolved: the switching cutoff and the CFO's call",
+  "length": "2:40",
+  "anchor": "The tuned GBM beats the forest on every fold and has the higher mean",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c07_thumb.jpg"
+ },
+ "14_model_selection_protocol_c01": {
+  "nb": "nb14",
+  "title": "The selection protocol: every rule written before any score",
+  "length": "2:27",
+  "anchor": "4. Declare the Criteria Block",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c01_thumb.jpg"
+ },
+ "14_model_selection_protocol_c02": {
+  "nb": "nb14",
+  "title": "Seven candidates, one strip: the floor, and why the top mean is optimistic",
+  "length": "2:40",
+  "anchor": "5.1 Every candidate on the same five folds",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c02_thumb.jpg"
+ },
+ "16_time_series_forecasting_c01": {
+  "nb": "nb16",
+  "title": "Trend, season and shocks: why \"repeat last year\" is a serious incumbent",
+  "length": "2:17",
+  "anchor": "2.1 Three views of the same series",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c01_thumb.jpg"
+ },
+ "16_time_series_forecasting_c02": {
+  "nb": "nb16",
+  "title": "Time order: lock the most recent year, then walk forward",
+  "length": "2:40",
+  "anchor": "3. The Structural Rule: Lock the Most Recent Year",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c02_thumb.jpg"
+ },
+ "17_data_communication_poster_c01": {
+  "nb": "nb17",
+  "title": "Ninety seconds, three questions, six principles",
+  "length": "2:13",
+  "anchor": "Why This Matters",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c01_thumb.jpg"
+ },
+ "17_data_communication_poster_c02": {
+  "nb": "nb17",
+  "title": "Tables, truncated axes and dual axes: who decides what the chart says",
+  "length": "2:16",
+  "anchor": "4. Visualization Derives From Data",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c02_thumb.jpg"
+ },
+ "18_competition_workflow_c01": {
+  "nb": "nb18",
+  "title": "A range the treasury officer can plan around: five quantiles at five horizons",
+  "length": "2:25",
+  "anchor": "1. Why This Matters: A Range the Treasury Officer Can Plan Around",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c01_thumb.jpg"
+ },
+ "18_competition_workflow_c02": {
+  "nb": "nb18",
+  "title": "The information cutoff: a forecast may only know the past",
+  "length": "2:10",
+  "anchor": "2. Pull the Data with an Explicit Information Cutoff",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c02_thumb.jpg"
+ },
+ "19_deep_learning_c01": {
+  "nb": "nb19",
+  "title": "Old math, new engine: why neural networks took off when they did",
+  "length": "2:36",
+  "anchor": "Here is the surprising part: the core ideas are **old**",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c01.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c01_thumb.jpg"
+ },
+ "19_deep_learning_c02": {
+  "nb": "nb19",
+  "title": "A neural network: weighted votes, an on/off switch, and layers",
+  "length": "2:29",
+  "anchor": "3. Neural Networks: Build Your Intuition",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c02.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c02_thumb.jpg"
  }
 }

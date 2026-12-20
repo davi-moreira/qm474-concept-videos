@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.919
+The tuned boosted model beat HomeValue's
+random forest on all five folds, yet the
+
+2
+00:00:06.919 --> 00:00:08.600
+forest stayed champion.
+
+3
+00:00:09.050 --> 00:00:12.442
+So the chief financial officer asks
+why she isn't switching.
+
+4
+00:00:14.042 --> 00:00:19.149
+Five gains land on a ruler, all right of zero,
+and the paired comparison draws its
+
+5
+00:00:19.149 --> 00:00:23.322
+interval around their mean, corrected
+for fold overlap, as a plank.
+
+6
+00:00:23.772 --> 00:00:29.681
+It runs from plus zero point zero zero nine
+one to plus zero point zero two seven
+
+7
+00:00:29.681 --> 00:00:30.081
+one.
+
+8
+00:00:30.423 --> 00:00:36.367
+Her margin, zero point zero one, was declared
+before any score; the plank's left end
+
+9
+00:00:36.367 --> 00:00:37.711
+stops a hair short.
+
+10
+00:00:38.161 --> 00:00:41.009
+That's unresolved, so the forest stays.
+
+11
+00:00:42.609 --> 00:00:48.102
+Now a reading aid, not a negotiation:
+imagine a different margin, declared in
+
+12
+00:00:48.102 --> 00:00:48.673
+advance.
+
+13
+00:00:49.123 --> 00:00:54.288
+Slide it left past the plank's left end, and
+the whole plank clears it: better by a
+
+14
+00:00:54.288 --> 00:00:55.408
+worthwhile amount.
+
+15
+00:00:55.858 --> 00:01:00.752
+Slide it right past the right end, and the
+plank fits inside the band: practically
+
+16
+00:01:00.752 --> 00:01:01.408
+equivalent.
+
+17
+00:01:03.008 --> 00:01:07.564
+The plank's left end is the switching cutoff,
+and past its right end the verdict
+
+18
+00:01:07.564 --> 00:01:11.722
+turns to practically equivalent: both are
+read straight off the interval.
+
+19
+00:01:12.172 --> 00:01:17.471
+Her small margin sits left of the cutoff; her
+base and large margins sit between the
+
+20
+00:01:17.471 --> 00:01:18.039
+two ends.
+
+21
+00:01:18.489 --> 00:01:23.528
+Then the line returns to zero point zero one:
+for this decision, that's the margin
+
+22
+00:01:23.528 --> 00:01:24.327
+she declared.
+
+23
+00:01:25.927 --> 00:01:30.917
+The rule's part ends there; whether zero point
+zero one was the right margin is her
+
+24
+00:01:30.917 --> 00:01:33.081
+business call about switching costs.
+
+25
+00:01:34.681 --> 00:01:37.979
+We keep the forest, for three
+reasons in her terms.
+
+26
+00:01:38.429 --> 00:01:44.043
+Folds share training rows, so five wins come
+more easily than five independent
+
+27
+00:01:44.043 --> 00:01:48.001
+trials would: fold wins
+describe; the interval decides.
+
+28
+00:01:48.451 --> 00:01:53.777
+The boosted score is optimistic: the best of
+twenty-seven grid cells on these folds,
+
+29
+00:01:53.777 --> 00:01:55.425
+against an untuned forest.
+
+30
+00:01:55.875 --> 00:02:01.014
+And switching costs re-validation and
+retraining that a gain this uncertain may not
+
+31
+00:02:01.014 --> 00:02:01.414
+repay.
+
+32
+00:02:02.986 --> 00:02:08.068
+It's cheap to revisit: the boosted model stays
+on record as the first candidate for
+
+33
+00:02:08.068 --> 00:02:09.293
+the next evaluation.
+
+34
+00:02:09.743 --> 00:02:14.311
+New data that lifts the plank's left end
+above her margin, or a smaller margin
+
+35
+00:02:14.311 --> 00:02:16.829
+declared in advance, would
+change the call.
+
+36
+00:02:18.429 --> 00:02:23.233
+The champion statement written for her names
+the forest, says where the verdict
+
+37
+00:02:23.233 --> 00:02:27.915
+flips, and lists the boosted model as a
+candidate, not an automatic fallback.
+
+38
+00:02:30.515 --> 00:02:35.334
+When the champion depends on the margin,
+say so, and say where the line sits.
+
+39
+00:02:35.784 --> 00:02:37.253
+See you in the next video.

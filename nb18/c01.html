@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A range the treasury officer can plan around: five quantiles at five horizons · Notebook 18</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 18 · concept video 1 of 2</p>
+  <h1>A range the treasury officer can plan around: five quantiles at five horizons</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c01.jpg">
+      <source src="c01.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c01.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb18_competition_workflow_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c02.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Every week, the treasury officer of the state pension fund decides how much cash to</p><p>hold against a fall in its stock portfolio.</p><p>She doesn&#x27;t need you to call the market.</p><p>She wants the level the S and P five hundred return will stay above nine times out</p><p>of ten.</p><p>And the level it will stay below nine times out of ten, and the middle.</p><p>From today&#x27;s close, the index could take many different paths over the next four</p><p>weeks.</p><p>You might be wondering why we don&#x27;t just forecast the one number where it will land.</p><p>Because that single most likely number is the hardest part of the forecast to get</p><p>right.</p><p>As you saw earlier in the course, the direction of the next month is close to a coin</p><p>flip, so one number is mostly luck.</p><p>So instead of one number, you describe the whole range, with quantiles.</p><p>Stand twenty trading days ahead, and mark the level that one path in ten ends below:</p><p>that&#x27;s the ten percent quantile.</p><p>The return stays above it nine times out of ten.</p><p>The ninety percent quantile is the level it stays below nine times out of ten.</p><p>Add the median in the middle and the two quarter marks around it, and you have five</p><p>quantiles.</p><p>She plans for the next trading day, and for one, two, three and four weeks ahead.</p><p>That&#x27;s five horizons: one, five, ten, fifteen and twenty trading days.</p><p>Join the five quantiles at each horizon, and you get a fan that widens the further</p><p>ahead you look.</p><p>Five quantiles at five horizons: twenty-five numbers, and that&#x27;s the competition&#x27;s</p><p>forecast.</p><p>Each number is a cumulative log return in percent: how far the index has moved from</p><p>the starting close.</p><p>A value of one point five means the index ended about one and a half percent above</p><p>that close.</p><p>The scoring rule rewards a range that is honest and tight.</p><p>Honest means the truth falls below your ten percent quantile about one time in ten.</p><p>Tight means the range is no wider than it needs to be.</p><p>And that&#x27;s a skill you can build and test.</p><p>A range the treasury officer can plan around beats a single number nobody can hit.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

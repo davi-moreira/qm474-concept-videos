@@ -1,0 +1,178 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.388
+HomeValue's chief financial officer now has
+every candidate model scored on the same
+
+2
+00:00:06.388 --> 00:00:07.094
+five folds.
+
+3
+00:00:07.544 --> 00:00:12.503
+Each one gets five fold scores, a mean and a
+spread, and her eye goes straight to
+
+4
+00:00:12.503 --> 00:00:13.666
+the biggest number.
+
+5
+00:00:15.266 --> 00:00:19.038
+Start with the dummy, which always
+predicts the average house value.
+
+6
+00:00:19.488 --> 00:00:24.012
+Its R squared sits at about zero on
+every fold, and that's the floor.
+
+7
+00:00:24.462 --> 00:00:29.539
+Every real candidate clears it on all five
+folds, so the modeling work is buying
+
+8
+00:00:29.539 --> 00:00:30.300
+real signal.
+
+9
+00:00:31.900 --> 00:00:36.809
+Now zoom in: the small dots are fold
+scores, and the big dot is the mean.
+
+10
+00:00:37.259 --> 00:00:42.599
+The three linear models cluster near zero
+point six zero, and the depth-five tree
+
+11
+00:00:42.599 --> 00:00:44.379
+reaches zero point six one.
+
+12
+00:00:44.829 --> 00:00:49.853
+Then comes a jump: the forest at zero point
+eight zero, and the tuned gradient
+
+13
+00:00:49.853 --> 00:00:53.524
+boosting model at zero point
+eight two, the highest mean.
+
+14
+00:00:53.974 --> 00:00:58.558
+In dollars, the forest's typical error is
+about fifty-one thousand, against
+
+15
+00:00:58.558 --> 00:01:02.409
+seventy-two thousand for the linear
+model HomeValue runs today.
+
+16
+00:01:04.009 --> 00:01:09.217
+MedScreen's review board gets the same
+picture, with its own floor: a dummy at zero
+
+17
+00:01:09.217 --> 00:01:11.852
+point five, no better than random ranking.
+
+18
+00:01:12.302 --> 00:01:17.626
+Zoom in, and the incumbent logistic regression
+has the highest mean, with two folds
+
+19
+00:01:17.626 --> 00:01:20.320
+already at zero point nine nine nine five.
+
+20
+00:01:20.770 --> 00:01:25.379
+The depth-three tree trails well behind,
+with by far the widest spread.
+
+21
+00:01:25.829 --> 00:01:31.613
+Notice what's missing: no interval around any
+single model's score, and nothing here
+
+22
+00:01:31.613 --> 00:01:32.646
+ranks or picks.
+
+23
+00:01:34.246 --> 00:01:39.822
+So why not ship the highest mean? Picture seven
+runners with exactly the same skill.
+
+24
+00:01:40.272 --> 00:01:45.303
+Each result is skill plus a gust of luck, so
+somebody finishes in front, and that
+
+25
+00:01:45.303 --> 00:01:46.918
+runner got a little lucky.
+
+26
+00:01:47.368 --> 00:01:52.262
+Add more runners, and the winner's luck gets
+bigger: that's the optimizer's curse.
+
+27
+00:01:52.712 --> 00:01:56.922
+So the largest of seven means is
+optimistic almost by construction.
+
+28
+00:01:57.372 --> 00:02:02.232
+The tuned model carries a second dose, because
+a search picked its settings on folds
+
+29
+00:02:02.232 --> 00:02:02.868
+like these.
+
+30
+00:02:04.468 --> 00:02:09.539
+And switching models isn't a contest: it
+costs re-validation, retraining, and
+
+31
+00:02:09.539 --> 00:02:11.054
+explaining a new model.
+
+32
+00:02:11.504 --> 00:02:16.264
+So the question changes, from who scored
+highest, to whether a challenger beats
+
+33
+00:02:16.264 --> 00:02:18.313
+today's model by enough to matter.
+
+34
+00:02:18.763 --> 00:02:23.366
+The strip can't answer that: it describes
+how each model scored, while the
+
+35
+00:02:23.366 --> 00:02:26.290
+supporting metrics and the
+fit time never vote.
+
+36
+00:02:27.890 --> 00:02:33.037
+Read the strip as evidence: every candidate
+clears the floor, and the top mean is
+
+37
+00:02:33.037 --> 00:02:34.753
+the one luck flatters most.
+
+38
+00:02:35.203 --> 00:02:36.672
+See you in the next video.

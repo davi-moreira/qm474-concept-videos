@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The information cutoff: a forecast may only know the past · Notebook 18</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 18 · concept video 2 of 2</p>
+  <h1>The information cutoff: a forecast may only know the past</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c02.jpg">
+      <source src="c02.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c02.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c01.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb18_competition_workflow_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Every week, the pension fund&#x27;s treasury officer decides how much cash to hold</p><p>against a fall in its stocks.</p><p>The range you hand her is only worth something if it was made without knowing the</p><p>answer.</p><p>So your notebook draws one line in time, the information cutoff: the last close your</p><p>forecast is allowed to know.</p><p>It&#x27;s the most important line in your competition notebook.</p><p>The loader that pulls the daily closes works like a gatekeeper: it refuses to return</p><p>anything after the cutoff.</p><p>And if a later day ever slips through, the code stops with a message: data after the</p><p>information cutoff.</p><p>At the cutoff used here, the gate lets through two thousand two hundred twenty</p><p>trading days of closes.</p><p>Each pair of closes becomes a daily log return, roughly the percent change from one</p><p>day to the following one.</p><p>Over the whole window, those returns average zero point zero four seven percent a</p><p>day, with a standard deviation of one point two zero five.</p><p>The same rule is built into every forecaster.</p><p>Each one is a function that takes only two things: the daily returns up to the</p><p>origin close, and a horizon.</p><p>It hands back five quantiles.</p><p>It never receives a date or the full series, so it can&#x27;t peek at the future, even by</p><p>accident.</p><p>Even the ruler that scales your score obeys the cutoff.</p><p>It&#x27;s the standard deviation of the last two hundred fifty-two daily returns: zero</p><p>point eight zero eight percent at this cutoff.</p><p>That&#x27;s well below the one point two zero five of the whole window, because the past</p><p>year was calmer.</p><p>So the scale is computed from the recent year at each origin, never from all of</p><p>history.</p><p>For the live forecast, you move the cutoff and change nothing else.</p><p>Then you run everything again, behind the new gate.</p><p>Draw the line first, and what comes out is a forecast, not hindsight.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
