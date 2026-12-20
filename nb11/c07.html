@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A limit declared first: the tree HomeValue&#x27;s legal team can read · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 7 of 7</p>
+  <h1>A limit declared first: the tree HomeValue&#x27;s legal team can read</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s legal team set one condition for a single tree, and the depth sweep</p><p>shows what it costs.</p><p>On the held-out folds, the depth ten tree scores about zero point six eight, and the</p><p>depth five tree about zero point six one.</p><p>That edge of about zero point zero seven R squared is measured on rows the trees</p><p>never saw, so it is not overfitting credit.</p><p>So why carry depth five?</p><p>Because the limit came first: before any score existed, the legal team said at most</p><p>five questions per path.</p><p>They must defend each quoted price in court, and beyond five questions, nobody reads</p><p>the tree aloud.</p><p>MedScreen&#x27;s review board has a condition too: the flowchart must fit on one page, so</p><p>at most three questions per path.</p><p>Now bring the depth ten tree to that limit.</p><p>A tree with hundreds of leaves fails the legal team&#x27;s test, however well it scores.</p><p>So it is not an eligible single-tree deliverable.</p><p>This is a judgment call, and you have three options.</p><p>One: drop the cap, and ship the more accurate but unreadable tree.</p><p>Two: keep the cap, and accept the lower accuracy.</p><p>Three: keep the cap for the readable tree, and look for the accuracy in a different</p><p>kind of model.</p><p>The call is the third.</p><p>Look at what settles what.</p><p>The cross-validation score settles the accuracy question, and on the held-out folds,</p><p>depth ten scores higher.</p><p>What no score can settle is whether a single tree nobody can read aloud is still the</p><p>product the legal team asked for.</p><p>And that condition does not depend on the size of the gain: it was set before any</p><p>score existed.</p><p>What would change the call?</p><p>The legal team accepting a different kind of explanation: say, a printed list of the</p><p>questions behind each individual quote.</p><p>That would make deeper single trees eligible.</p><p>MedScreen&#x27;s three-question limit shows no visible cost.</p><p>Depth three scores an accuracy of about zero point nine three zero, against zero</p><p>point nine three two at depth five.</p><p>So the accuracy is not abandoned, only moved, and a condition declared before the</p><p>scores is part of the decision.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

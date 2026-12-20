@@ -1,0 +1,179 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.885
+HomeValue's legal team set one condition for
+a single tree, and the depth sweep
+
+2
+00:00:05.885 --> 00:00:07.122
+shows what it costs.
+
+3
+00:00:07.572 --> 00:00:12.887
+On the held-out folds, the depth ten tree
+scores about zero point six eight, and the
+
+4
+00:00:12.887 --> 00:00:15.481
+depth five tree about zero point six one.
+
+5
+00:00:15.931 --> 00:00:21.160
+That edge of about zero point zero seven R
+squared is measured on rows the trees
+
+6
+00:00:21.160 --> 00:00:23.970
+never saw, so it is not
+overfitting credit.
+
+7
+00:00:24.420 --> 00:00:26.389
+So why carry depth five?
+
+8
+00:00:28.389 --> 00:00:34.030
+Because the limit came first: before any score
+existed, the legal team said at most
+
+9
+00:00:34.030 --> 00:00:35.661
+five questions per path.
+
+10
+00:00:36.111 --> 00:00:41.046
+They must defend each quoted price in court,
+and beyond five questions, nobody reads
+
+11
+00:00:41.046 --> 00:00:41.927
+the tree aloud.
+
+12
+00:00:42.377 --> 00:00:48.020
+MedScreen's review board has a condition too:
+the flowchart must fit on one page, so
+
+13
+00:00:48.020 --> 00:00:50.237
+at most three questions per path.
+
+14
+00:00:51.837 --> 00:00:54.452
+Now bring the depth ten
+tree to that limit.
+
+15
+00:00:54.902 --> 00:01:00.422
+A tree with hundreds of leaves fails the legal
+team's test, however well it scores.
+
+16
+00:01:00.872 --> 00:01:04.142
+So it is not an eligible
+single-tree deliverable.
+
+17
+00:01:06.142 --> 00:01:09.214
+This is a judgment call, and
+you have three options.
+
+18
+00:01:09.664 --> 00:01:14.052
+One: drop the cap, and ship the more
+accurate but unreadable tree.
+
+19
+00:01:14.502 --> 00:01:18.077
+Two: keep the cap, and accept
+the lower accuracy.
+
+20
+00:01:18.527 --> 00:01:23.416
+Three: keep the cap for the readable tree, and
+look for the accuracy in a different
+
+21
+00:01:23.416 --> 00:01:24.241
+kind of model.
+
+22
+00:01:24.691 --> 00:01:26.434
+The call is the third.
+
+23
+00:01:28.634 --> 00:01:30.288
+Look at what settles what.
+
+24
+00:01:30.738 --> 00:01:35.760
+The cross-validation score settles the accuracy
+question, and on the held-out folds,
+
+25
+00:01:35.760 --> 00:01:37.195
+depth ten scores higher.
+
+26
+00:01:37.645 --> 00:01:42.694
+What no score can settle is whether a single
+tree nobody can read aloud is still the
+
+27
+00:01:42.694 --> 00:01:44.677
+product the legal team asked for.
+
+28
+00:01:45.127 --> 00:01:50.014
+And that condition does not depend on the
+size of the gain: it was set before any
+
+29
+00:01:50.014 --> 00:01:50.859
+score existed.
+
+30
+00:01:52.459 --> 00:01:53.893
+What would change the call?
+
+31
+00:01:54.343 --> 00:01:59.643
+The legal team accepting a different kind of
+explanation: say, a printed list of the
+
+32
+00:01:59.643 --> 00:02:02.103
+questions behind each individual quote.
+
+33
+00:02:02.553 --> 00:02:05.241
+That would make deeper
+single trees eligible.
+
+34
+00:02:05.691 --> 00:02:09.219
+MedScreen's three-question limit
+shows no visible cost.
+
+35
+00:02:09.669 --> 00:02:14.937
+Depth three scores an accuracy of about zero
+point nine three zero, against zero
+
+36
+00:02:14.937 --> 00:02:17.242
+point nine three two at depth five.
+
+37
+00:02:18.842 --> 00:02:23.933
+So the accuracy is not abandoned, only moved,
+and a condition declared before the
+
+38
+00:02:23.933 --> 00:02:25.881
+scores is part of the decision.
+
+39
+00:02:26.331 --> 00:02:27.799
+See you in the next video.

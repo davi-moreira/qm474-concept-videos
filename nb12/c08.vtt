@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.648
+HomeValue's CFO wants one chart for her memo:
+what does the forest rely on most?
+
+2
+00:00:07.098 --> 00:00:11.666
+Permutation importance is the one you'll most
+often put in front of a non-technical
+
+3
+00:00:11.666 --> 00:00:12.161
+audience.
+
+4
+00:00:13.761 --> 00:00:18.131
+Start with a fitted forest, and a set of
+rows it didn't see while it was built.
+
+5
+00:00:18.581 --> 00:00:24.176
+Take one column, say median income, and shuffle
+its values across those rows, like a
+
+6
+00:00:24.176 --> 00:00:25.108
+deck of cards.
+
+7
+00:00:25.558 --> 00:00:30.393
+The column is still there, with the same range
+and the same shape, but its link to
+
+8
+00:00:30.393 --> 00:00:31.631
+the target is broken.
+
+9
+00:00:32.081 --> 00:00:35.011
+Rows now hold each other's
+incomes, at random.
+
+10
+00:00:36.611 --> 00:00:41.423
+Now score the same forest again on the
+shuffled rows; nothing is refitted.
+
+11
+00:00:41.873 --> 00:00:47.273
+If the column carried real signal, the score
+drops noticeably; if it was noise, the
+
+12
+00:00:47.273 --> 00:00:48.639
+score barely changes.
+
+13
+00:00:49.089 --> 00:00:52.579
+That drop in score is the column's
+permutation importance.
+
+14
+00:00:54.579 --> 00:00:57.889
+Here, all of this happens
+inside the five folds.
+
+15
+00:00:58.339 --> 00:01:03.482
+In each fold, the forest is fit on the training
+rows, and the shuffle is done on the
+
+16
+00:01:03.482 --> 00:01:04.339
+held-out rows.
+
+17
+00:01:04.789 --> 00:01:10.374
+Five folds give five drops: their mean is the
+bar, and their fold-to-fold spread is
+
+18
+00:01:10.374 --> 00:01:11.181
+the whisker.
+
+19
+00:01:11.631 --> 00:01:15.452
+That whisker is spread across folds,
+not a confidence interval.
+
+20
+00:01:15.902 --> 00:01:20.445
+And the test set stays locked until the one
+time it is opened later in the course.
+
+21
+00:01:22.045 --> 00:01:25.502
+Here's HomeValue's chart: all
+eight features, sorted.
+
+22
+00:01:25.952 --> 00:01:30.946
+Shuffling median income drops R squared by
+about zero point seven nine, most of the
+
+23
+00:01:30.946 --> 00:01:33.653
+forest's R squared of about
+zero point eight.
+
+24
+00:01:34.103 --> 00:01:39.765
+Then come latitude, longitude and occupancy;
+the top four sit many fold standard
+
+25
+00:01:39.765 --> 00:01:43.162
+deviations above zero, so
+their order is stable.
+
+26
+00:01:43.612 --> 00:01:48.623
+One sentence must go with the chart: the
+forest relies on income, but a forest
+
+27
+00:01:48.623 --> 00:01:51.964
+rebuilt without income
+compensates through location.
+
+28
+00:01:52.414 --> 00:01:57.340
+So most important to this model is not
+the same as cannot be replaced.
+
+29
+00:01:58.940 --> 00:02:04.186
+The review board at MedScreen gets a very
+different picture, on its own, much finer
+
+30
+00:02:04.186 --> 00:02:04.586
+axis.
+
+31
+00:02:04.952 --> 00:02:10.582
+The longest bar, worst area, is only zero
+point zero zero six seven, with a fold
+
+32
+00:02:10.582 --> 00:02:12.904
+spread about as large as the bar.
+
+33
+00:02:13.354 --> 00:02:18.064
+The forest is near the ceiling, and the thirty
+measurements are highly correlated,
+
+34
+00:02:18.064 --> 00:02:21.281
+so scrambling one lets the trees
+lean on its neighbours.
+
+35
+00:02:21.731 --> 00:02:25.528
+So the ranking among these bars would
+reshuffle on different folds.
+
+36
+00:02:25.978 --> 00:02:30.770
+The size-and-shape measurements carry the
+signal as a group, and no single feature
+
+37
+00:02:30.770 --> 00:02:31.764
+is irreplaceable.
+
+38
+00:02:33.364 --> 00:02:38.007
+So report the bars with their fold-to-fold
+spread, and say plainly when the spread
+
+39
+00:02:38.007 --> 00:02:39.762
+is as large as the differences.
+
+40
+00:02:40.212 --> 00:02:41.680
+See you in the next video.

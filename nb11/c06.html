@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depth from underfitting to memorizing: the train-CV gap as a warning light · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 6 of 7</p>
+  <h1>Depth from underfitting to memorizing: the train-CV gap as a warning light</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>MedScreen and HomeValue each have a single tree, at depth three.</p><p>The obvious next question: what happens at depth one, depth five, or with no depth</p><p>cap at all?</p><p>Think of depth as a dial, and at every setting record two numbers: the training</p><p>score and the CV score.</p><p>Start with MedScreen and its four hundred fifty-five training patients.</p><p>At depth one, CV accuracy is about zero point nine one.</p><p>Turn the dial, and it rises to zero point nine three at depth three, then barely</p><p>moves.</p><p>Training keeps marching toward one: perfect on its own training rows from depth ten.</p><p>Now the same dial for HomeValue, with a training set roughly thirty-six times</p><p>larger.</p><p>CV R squared climbs from about zero point three one to a peak of zero point six</p><p>eight at depth ten.</p><p>Then it falls back to about zero point six one, while training reaches one with no</p><p>cap at all.</p><p>Now look at the space between the two scores: the train-CV gap.</p><p>It tells you how much the tree memorizes its own training rows, and it grows with</p><p>depth.</p><p>For MedScreen it reaches zero point zero seven three, and for HomeValue zero point</p><p>three nine with no cap.</p><p>That makes the gap a good warning light for memorization.</p><p>But the gap is a diagnostic, not a verdict.</p><p>A deeper tree with a bigger gap can still score higher on the held-out folds.</p><p>The CV score is still the number that says how well the tree predicts new rows.</p><p>You might wonder why one CV curve stays flat and the other falls.</p><p>With four hundred fifty-five patients, the leaves are already small after three</p><p>questions, and extra depth mostly memorizes.</p><p>With over sixteen thousand block groups, the tree keeps gaining until depth ten, and</p><p>only past it do tiny leaves fit noise.</p><p>Bigger training sets support deeper trees.</p><p>One more thing: the bars around each CV point.</p><p>They show the spread across the five folds, not a confidence interval, and they</p><p>decide nothing.</p><p>For MedScreen, depth five scores zero point zero zero two above depth three, tiny</p><p>next to a fold-to-fold spread of zero point zero two four.</p><p>Same shape, different scale: training climbs toward one and the gap grows, while CV</p><p>rises, peaks, then flattens or falls.</p><p>The CV curve tells you where accuracy peaks, and the stakeholder&#x27;s readability</p><p>condition tells you how deep a single tree is allowed to be.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

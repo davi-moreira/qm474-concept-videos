@@ -655,6 +655,22 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c05.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c05_thumb.jpg"
  },
+ "11_decision_trees_c06": {
+  "nb": "nb11",
+  "title": "Depth from underfitting to memorizing: the train-CV gap as a warning light",
+  "length": "2:51",
+  "anchor": "6. The Overfitting Problem",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c06_thumb.jpg"
+ },
+ "11_decision_trees_c07": {
+  "nb": "nb11",
+  "title": "A limit declared first: the tree HomeValue's legal team can read",
+  "length": "2:32",
+  "anchor": "so why carry depth 5",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c07_thumb.jpg"
+ },
  "12_random_forests_importance_c01": {
   "nb": "nb12",
   "title": "Bagging: many trees, each on its own bootstrap sample",
@@ -702,6 +718,22 @@
   "anchor": "7. Feature Importance",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c06.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c06_thumb.jpg"
+ },
+ "12_random_forests_importance_c07": {
+  "nb": "nb12",
+  "title": "The removal rule: keep what you run",
+  "length": "2:22",
+  "anchor": "Should the review board stop using",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c07_thumb.jpg"
+ },
+ "12_random_forests_importance_c08": {
+  "nb": "nb12",
+  "title": "Permutation importance on held-out folds: the chart for stakeholders",
+  "length": "2:45",
+  "anchor": "8. Permutation Importance",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c08_thumb.jpg"
  },
  "13_gradient_boosting_c01": {
   "nb": "nb13",

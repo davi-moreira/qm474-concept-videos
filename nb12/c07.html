@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The removal rule: keep what you run · Notebook 12</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 12 · concept video 7 of 8</p>
+  <h1>The removal rule: keep what you run</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO asks whether to stop paying for income data, and the review board at</p><p>MedScreen asks whether to stop using worst area.</p><p>Earlier in the course, a removal was judged on one split with this same rule; here</p><p>it&#x27;s a paired comparison on five folds.</p><p>The rule&#x27;s default is: you keep what you run.</p><p>The full forest holds the champion&#x27;s seat, and the forest without the column is the</p><p>challenger.</p><p>The challenger takes over if it&#x27;s better by a worthwhile amount.</p><p>Or if the two are practically equivalent, and dropping the column saves a stated</p><p>cost, like buying it or collecting it.</p><p>Take worst area: on the same five folds, the gains from removing it are tiny, and</p><p>they point both ways.</p><p>The interval corrected for fold overlap sits inside the band at all three margins:</p><p>practically equivalent.</p><p>So it could go; but it comes from the same digitized image as the other twenty-nine</p><p>measurements, so removing it saves the board nothing.</p><p>One key turns, the other doesn&#x27;t, and the rule keeps worst area.</p><p>Now median income: without it, the mean gain is plus zero point zero one three.</p><p>But a positive mean is not a reason to drop a column.</p><p>The five gains are uneven, so the interval runs from minus zero point zero one two</p><p>to plus zero point zero three eight.</p><p>The interval is too wide to settle it: it crosses the margin at all three declared</p><p>widths, so the outcome is unresolved.</p><p>The evidence shows neither that income can be dropped nor that it matters once</p><p>location is in the model.</p><p>Unresolved keeps the full forest, even if the census data had a price tag.</p><p>What the rule leaves open is whether a real saving exists.</p><p>A licence fee for income data, or a privacy rule, would change the call for a column</p><p>that comes out practically equivalent.</p><p>For now, the call is to keep both columns, because neither removal clears the bar</p><p>the rule sets.</p><p>A column leaves only on a worthwhile gain, or on equivalence plus a stated saving;</p><p>until then, you keep what you run.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

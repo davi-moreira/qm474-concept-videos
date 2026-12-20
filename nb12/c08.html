@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permutation importance on held-out folds: the chart for stakeholders · Notebook 12</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 12 · concept video 8 of 8</p>
+  <h1>Permutation importance on held-out folds: the chart for stakeholders</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO wants one chart for her memo: what does the forest rely on most?</p><p>Permutation importance is the one you&#x27;ll most often put in front of a non-technical</p><p>audience.</p><p>Start with a fitted forest, and a set of rows it didn&#x27;t see while it was built.</p><p>Take one column, say median income, and shuffle its values across those rows, like a</p><p>deck of cards.</p><p>The column is still there, with the same range and the same shape, but its link to</p><p>the target is broken.</p><p>Rows now hold each other&#x27;s incomes, at random.</p><p>Now score the same forest again on the shuffled rows; nothing is refitted.</p><p>If the column carried real signal, the score drops noticeably; if it was noise, the</p><p>score barely changes.</p><p>That drop in score is the column&#x27;s permutation importance.</p><p>Here, all of this happens inside the five folds.</p><p>In each fold, the forest is fit on the training rows, and the shuffle is done on the</p><p>held-out rows.</p><p>Five folds give five drops: their mean is the bar, and their fold-to-fold spread is</p><p>the whisker.</p><p>That whisker is spread across folds, not a confidence interval.</p><p>And the test set stays locked until the one time it is opened later in the course.</p><p>Here&#x27;s HomeValue&#x27;s chart: all eight features, sorted.</p><p>Shuffling median income drops R squared by about zero point seven nine, most of the</p><p>forest&#x27;s R squared of about zero point eight.</p><p>Then come latitude, longitude and occupancy; the top four sit many fold standard</p><p>deviations above zero, so their order is stable.</p><p>One sentence must go with the chart: the forest relies on income, but a forest</p><p>rebuilt without income compensates through location.</p><p>So most important to this model is not the same as cannot be replaced.</p><p>The review board at MedScreen gets a very different picture, on its own, much finer</p><p>axis.</p><p>The longest bar, worst area, is only zero point zero zero six seven, with a fold</p><p>spread about as large as the bar.</p><p>The forest is near the ceiling, and the thirty measurements are highly correlated,</p><p>so scrambling one lets the trees lean on its neighbours.</p><p>So the ranking among these bars would reshuffle on different folds.</p><p>The size-and-shape measurements carry the signal as a group, and no single feature</p><p>is irreplaceable.</p><p>So report the bars with their fold-to-fold spread, and say plainly when the spread</p><p>is as large as the differences.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
