@@ -671,6 +671,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c07_thumb.jpg"
  },
+ "11_decision_trees_c08": {
+  "nb": "nb11",
+  "title": "The tree against the current champion: fold wins describe, the interval decides",
+  "length": "3:04",
+  "anchor": "7. Tree vs nb09 Reference",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c08_thumb.jpg"
+ },
  "12_random_forests_importance_c01": {
   "nb": "nb12",
   "title": "Bagging: many trees, each on its own bootstrap sample",
@@ -734,6 +742,14 @@
   "anchor": "8. Permutation Importance",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c08_thumb.jpg"
+ },
+ "12_random_forests_importance_c09": {
+  "nb": "nb12",
+  "title": "The champion ladder: one promotion, one incumbent that stays",
+  "length": "2:49",
+  "anchor": "9. Comprehensive Model Comparison",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb12/c09_thumb.jpg"
  },
  "13_gradient_boosting_c01": {
   "nb": "nb13",

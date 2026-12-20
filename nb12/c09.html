@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The champion ladder: one promotion, one incumbent that stays · Notebook 12</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 12 · concept video 9 of 9</p>
+  <h1>The champion ladder: one promotion, one incumbent that stays</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb12_random_forests_importance_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The review board at MedScreen and HomeValue&#x27;s CFO now ask the same thing: which</p><p>model should we run?</p><p>The answer comes from a ladder, climbed one rung at a time.</p><p>The model each one runs today stands at the foot, holding the champion&#x27;s flag.</p><p>Challengers climb in order of complexity, the single tree, then the forest, and each</p><p>faces the current champion on the same five folds.</p><p>The flag changes hands only if the interval of the gain sits entirely above the</p><p>margin declared before any score: better by a worthwhile amount.</p><p>Unresolved, or practically equivalent, and the flag stays where it is.</p><p>MedScreen first: the single tree climbs, unresolved, as you saw earlier in the</p><p>course, and the flag stays.</p><p>Then the default forest climbs, with a mean gain of minus zero point zero zero six.</p><p>The interval corrected for fold overlap runs from minus zero point zero one nine to</p><p>plus zero point zero zero seven.</p><p>It reaches past the base margin on one side and stops short on the other:</p><p>unresolved, so the logistic model stays.</p><p>At the large margin the label reads practically equivalent, but the champion is the</p><p>same at all three margins.</p><p>Notice how little room there was: two of the logistic model&#x27;s five folds already</p><p>score zero point nine nine nine five.</p><p>On those folds, no model can gain more than about zero point zero zero zero five.</p><p>A challenger that cannot show a worthwhile gain leaves the simpler model in place:</p><p>that is a result, not a failure.</p><p>And its coefficients give the oncologists a model they can explain to a patient.</p><p>Now HomeValue: the single tree climbs, unresolved again, so linear regression keeps</p><p>the flag.</p><p>Then the forest climbs, and its five gains run from plus zero point one eight three</p><p>to plus zero point two one one.</p><p>The lower end of the interval clears even the large margin nine times over.</p><p>Better by a worthwhile amount, at all three margins: the flag is handed over to the</p><p>default forest.</p><p>Here is the sentence the CFO can use.</p><p>Against the model we run today, on the same five folds, the forest raises R squared</p><p>by about zero point two zero.</p><p>With an interval corrected for fold overlap of zero point one eight to zero point</p><p>two two, far above the zero point zero one we set before comparing.</p><p>Two ladders, one rule: the flag moves only on a worthwhile gain, and a champion that</p><p>stays is a result too.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

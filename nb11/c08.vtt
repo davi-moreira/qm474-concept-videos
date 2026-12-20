@@ -1,0 +1,200 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.228
+MedScreen's review board and HomeValue's chief
+financial officer each run a current
+
+2
+00:00:06.228 --> 00:00:10.638
+champion, and each tree now challenges
+it on the identical five folds.
+
+3
+00:00:11.088 --> 00:00:16.741
+The margin band was declared before any score:
+small, base and large, and the base
+
+4
+00:00:16.741 --> 00:00:17.775
+margin decides.
+
+5
+00:00:19.375 --> 00:00:25.214
+Start with MedScreen, scored by ROC AUC, with
+the logistic regression as champion.
+
+6
+00:00:25.664 --> 00:00:31.215
+Subtract fold by fold, tree minus
+champion: a hard fold is hard for both.
+
+7
+00:00:31.665 --> 00:00:36.957
+The tree trails on all five folds, by a mean
+of minus zero point zero five four.
+
+8
+00:00:37.407 --> 00:00:42.439
+Five losing folds out of five: surely the
+champion is better by a worthwhile amount?
+
+9
+00:00:44.039 --> 00:00:48.926
+But fold wins are description, never the
+verdict: a challenger can win all five
+
+10
+00:00:48.926 --> 00:00:50.782
+folds and still be unresolved.
+
+11
+00:00:51.232 --> 00:00:55.776
+The decision comes from the interval around
+the mean gain, corrected for fold
+
+12
+00:00:55.776 --> 00:00:56.248
+overlap.
+
+13
+00:00:57.848 --> 00:01:03.423
+Look at fold one: on only about ninety-one
+held-out patients, one very bad fold
+
+14
+00:01:03.423 --> 00:01:05.046
+makes the gains uneven.
+
+15
+00:01:05.496 --> 00:01:10.723
+So the interval runs from minus zero point
+one four three to plus zero point zero
+
+16
+00:01:10.723 --> 00:01:11.433
+three five.
+
+17
+00:01:11.883 --> 00:01:17.823
+It crosses both minus zero point zero one and
+plus zero point zero one: unresolved,
+
+18
+00:01:17.823 --> 00:01:20.900
+at the small, base and
+large margins alike.
+
+19
+00:01:22.900 --> 00:01:28.085
+HomeValue is the mirror image, scored by R
+squared, with ordinary least squares as
+
+20
+00:01:28.085 --> 00:01:28.654
+champion.
+
+21
+00:01:29.104 --> 00:01:34.975
+Here the tree wins four folds of five, with a
+mean gain of plus zero point zero zero
+
+22
+00:01:34.975 --> 00:01:35.375
+six.
+
+23
+00:01:35.705 --> 00:01:41.446
+The interval runs from minus zero point zero
+one one to plus zero point zero two
+
+24
+00:01:41.446 --> 00:01:41.846
+four.
+
+25
+00:01:42.255 --> 00:01:47.456
+It reaches above the margin, so a worthwhile
+gain is not ruled out, but it also
+
+26
+00:01:47.456 --> 00:01:50.880
+reaches below zero, so the
+evidence cannot show one.
+
+27
+00:01:51.330 --> 00:01:56.063
+Unresolved again, at every margin:
+robust across the band.
+
+28
+00:01:58.063 --> 00:02:03.356
+Unresolved means the evidence cannot tell, so
+you apply the default you declared:
+
+29
+00:02:03.356 --> 00:02:05.120
+the current champion stays.
+
+30
+00:02:05.570 --> 00:02:10.215
+The review board keeps the logistic
+regression, and HomeValue keeps ordinary least
+
+31
+00:02:10.215 --> 00:02:13.274
+squares, in words the chief
+financial officer can use:
+
+32
+00:02:13.724 --> 00:02:18.907
+The evidence does not show a gain large
+enough to justify the tree, so under our
+
+33
+00:02:18.907 --> 00:02:21.369
+policy we keep ordinary least squares.
+
+34
+00:02:21.819 --> 00:02:26.970
+The tree is not shown to be worse, and it is
+not shown to be equivalent; the five
+
+35
+00:02:26.970 --> 00:02:28.560
+folds simply cannot tell.
+
+36
+00:02:30.160 --> 00:02:35.343
+Each model's own row stays a description:
+five fold scores, their mean and their
+
+37
+00:02:35.343 --> 00:02:37.870
+standard deviation, with no error bars.
+
+38
+00:02:38.320 --> 00:02:43.140
+The interval goes where it belongs: around
+the per-fold gain, read against the
+
+39
+00:02:43.140 --> 00:02:44.376
+margin you declared.
+
+40
+00:02:45.976 --> 00:02:51.319
+Zero wins of five, or four wins of five, and
+the same outcome: only better by a
+
+41
+00:02:51.319 --> 00:02:53.957
+worthwhile amount changes the champion.
+
+42
+00:02:54.407 --> 00:02:57.973
+Fold signs describe; the interval decides.
+
+43
+00:02:58.423 --> 00:02:59.891
+See you in the next video.

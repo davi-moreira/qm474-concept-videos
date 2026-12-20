@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.477
+The review board at MedScreen and
+HomeValue's CFO now ask the same thing: which
+
+2
+00:00:06.477 --> 00:00:07.863
+model should we run?
+
+3
+00:00:08.313 --> 00:00:12.125
+The answer comes from a ladder,
+climbed one rung at a time.
+
+4
+00:00:13.725 --> 00:00:18.357
+The model each one runs today stands at the
+foot, holding the champion's flag.
+
+5
+00:00:18.807 --> 00:00:24.115
+Challengers climb in order of complexity, the
+single tree, then the forest, and each
+
+6
+00:00:24.115 --> 00:00:27.274
+faces the current champion on
+the same five folds.
+
+7
+00:00:27.724 --> 00:00:32.691
+The flag changes hands only if the interval
+of the gain sits entirely above the
+
+8
+00:00:32.691 --> 00:00:36.714
+margin declared before any score:
+better by a worthwhile amount.
+
+9
+00:00:37.164 --> 00:00:41.619
+Unresolved, or practically equivalent,
+and the flag stays where it is.
+
+10
+00:00:43.219 --> 00:00:48.345
+MedScreen first: the single tree climbs,
+unresolved, as you saw earlier in the
+
+11
+00:00:48.345 --> 00:00:50.119
+course, and the flag stays.
+
+12
+00:00:50.569 --> 00:00:56.497
+Then the default forest climbs, with a mean
+gain of minus zero point zero zero six.
+
+13
+00:00:56.947 --> 00:01:02.481
+The interval corrected for fold overlap runs
+from minus zero point zero one nine to
+
+14
+00:01:02.481 --> 00:01:04.614
+plus zero point zero zero seven.
+
+15
+00:01:05.064 --> 00:01:09.876
+It reaches past the base margin on one
+side and stops short on the other:
+
+16
+00:01:09.876 --> 00:01:12.512
+unresolved, so the logistic model stays.
+
+17
+00:01:12.962 --> 00:01:17.770
+At the large margin the label reads
+practically equivalent, but the champion is the
+
+18
+00:01:17.770 --> 00:01:19.276
+same at all three margins.
+
+19
+00:01:20.876 --> 00:01:26.080
+Notice how little room there was: two of the
+logistic model's five folds already
+
+20
+00:01:26.080 --> 00:01:28.487
+score zero point nine nine nine five.
+
+21
+00:01:28.937 --> 00:01:34.363
+On those folds, no model can gain more than
+about zero point zero zero zero five.
+
+22
+00:01:34.813 --> 00:01:39.869
+A challenger that cannot show a worthwhile
+gain leaves the simpler model in place:
+
+23
+00:01:39.869 --> 00:01:41.842
+that is a result, not a failure.
+
+24
+00:01:42.292 --> 00:01:46.690
+And its coefficients give the oncologists a
+model they can explain to a patient.
+
+25
+00:01:48.290 --> 00:01:54.098
+Now HomeValue: the single tree climbs,
+unresolved again, so linear regression keeps
+
+26
+00:01:54.098 --> 00:01:54.728
+the flag.
+
+27
+00:01:55.178 --> 00:02:00.467
+Then the forest climbs, and its five gains run
+from plus zero point one eight three
+
+28
+00:02:00.467 --> 00:02:02.443
+to plus zero point two one one.
+
+29
+00:02:02.893 --> 00:02:07.573
+The lower end of the interval clears even
+the large margin nine times over.
+
+30
+00:02:08.023 --> 00:02:13.403
+Better by a worthwhile amount, at all three
+margins: the flag is handed over to the
+
+31
+00:02:13.403 --> 00:02:14.375
+default forest.
+
+32
+00:02:15.975 --> 00:02:18.363
+Here is the sentence the CFO can use.
+
+33
+00:02:18.813 --> 00:02:24.188
+Against the model we run today, on the same
+five folds, the forest raises R squared
+
+34
+00:02:24.188 --> 00:02:26.066
+by about zero point two zero.
+
+35
+00:02:26.516 --> 00:02:31.348
+With an interval corrected for fold overlap
+of zero point one eight to zero point
+
+36
+00:02:31.348 --> 00:02:35.345
+two two, far above the zero point zero
+one we set before comparing.
+
+37
+00:02:36.945 --> 00:02:42.690
+Two ladders, one rule: the flag moves only on a
+worthwhile gain, and a champion that
+
+38
+00:02:42.690 --> 00:02:44.195
+stays is a result too.
+
+39
+00:02:44.645 --> 00:02:46.113
+See you in the next video.
