@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero-shot routing: your labels at run time, a weak vote, and a sample check · Notebook 19</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 19 · concept video 10 of 11</p>
+  <h1>Zero-shot routing: your labels at run time, a weak vote, and a sample check</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c10.jpg">
+      <source src="c10.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c10.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c09.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb19_deep_learning_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c11.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>TechCorp&#x27;s support queue fills with tickets, and every one of them belongs to one of</p><p>TechCorp&#x27;s own four teams.</p><p>Billing, Technical Support, Account Management, or Sales.</p><p>Normally, a router for your own categories would demand a labeled training set.</p><p>Zero-shot classification removes that requirement.</p><p>You hand the model the ticket, and your own list of labels, at run time.</p><p>Under the hood, a model called BART turns each label into a statement, like: this</p><p>example is Billing.</p><p>It was fine-tuned to judge whether one sentence follows from another, so it scores</p><p>how strongly the ticket supports each statement.</p><p>Now route five incoming tickets.</p><p>The double charge goes to Billing, the app crash to Technical Support, and the three</p><p>new users to Account Management, at zero point seven one.</p><p>Those three landed where a support lead would send them.</p><p>The expired password link also goes to Account Management, a defensible call that</p><p>some teams would give to Technical Support.</p><p>The pricing question is a miss: it lands in Billing at zero point four three, and</p><p>Sales should own it.</p><p>Notice how modest every top score is, between zero point three eight and zero point</p><p>seven one.</p><p>The model is choosing among labels it was never trained on, so a top score like that</p><p>is a weak vote, not a verdict.</p><p>Still, you wrote zero training examples: you only named the categories.</p><p>Adding a new category, like Cancellations, is a one-line edit, not a new labeling</p><p>project.</p><p>And if one queue keeps losing tickets it should win, reword its label, for example</p><p>Sales and Pricing: the wording alone can change the answers.</p><p>Then check a sample of its labels against what your team would do, before you trust</p><p>it.</p><p>You might be wondering: if it needs no training data, why build models at all?</p><p>Zero-shot is convenient, but not free: the model is huge, and slower.</p><p>A focused classifier trained on your own labeled data is usually more accurate, and</p><p>far cheaper to run at scale.</p><p>So treat zero-shot routing as a first pass: name your labels, read each score as a</p><p>weak vote, and check a sample.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

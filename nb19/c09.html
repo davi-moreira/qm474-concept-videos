@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confident is not correct: softmax, hallucination, and a 99 % mistake · Notebook 19</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 19 · concept video 9 of 11</p>
+  <h1>Confident is not correct: softmax, hallucination, and a 99 % mistake</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb19_deep_learning_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c10.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Every classifier you build for TechCorp hands you a label and, next to it, a</p><p>confidence.</p><p>It&#x27;s tempting to act the moment that confidence reads ninety-nine percent.</p><p>But every prediction carries two separate things: how sure the model is, and whether</p><p>it&#x27;s right.</p><p>In the clothing lab, softmax turned the network&#x27;s raw scores into probabilities that</p><p>add up to one hundred percent.</p><p>Those numbers always look like probabilities, but nothing guarantees that a</p><p>network&#x27;s ninety-five percent comes true ninety-five times in a hundred.</p><p>Modern neural networks are often overconfident.</p><p>So before anyone acts on that number, it needs the check you already know: a</p><p>reliability curve and the Brier score.</p><p>Language models add a risk with its own name: hallucination.</p><p>A language model predicts plausible text, not true text, so it can state false</p><p>things with total confidence.</p><p>An invented citation, a made-up number, or a policy that doesn&#x27;t exist all arrive in</p><p>the same fluent voice.</p><p>Always verify anything that matters.</p><p>Now try it on six customer reviews, with a small language model that learned from</p><p>movie-review sentences.</p><p>It labels each review positive or negative, with a confidence.</p><p>It&#x27;s a classifier, like your logistic regression, except the input is raw English</p><p>instead of numeric columns.</p><p>The three complaints come back negative at one hundred percent, and the plain praise</p><p>comes back positive at ninety-nine.</p><p>Now look at the first review: the dashboard is fast, and the support team fixed my</p><p>issue in minutes.</p><p>That&#x27;s plainly a happy customer, yet the model labels it negative at ninety-nine</p><p>percent.</p><p>One plausible reason: in movie reviews, talk of an issue that needed fixing usually</p><p>signals a complaint.</p><p>And the mixed review, a little confusing but loved the product, lands on positive at</p><p>one hundred percent, with no doubt at all.</p><p>So the confidence tells you how sure the model is, not how right it is.</p><p>The model got five of six right with zero feature engineering, yet its one miss</p><p>carried the same ninety-nine percent as one of its hits.</p><p>Before anyone at TechCorp acts on these labels, read a sample of them against your</p><p>own judgment.</p><p>A confident score is not a correct one.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

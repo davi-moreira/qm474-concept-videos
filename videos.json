@@ -1031,6 +1031,38 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c08_thumb.jpg"
  },
+ "17_data_communication_poster_c09": {
+  "nb": "nb17",
+  "title": "The paired-gain chart: one row per comparison, read against the margin",
+  "length": "2:25",
+  "anchor": "Putting the comparison on the poster: the paired-gain chart and the champion statement",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c09_thumb.jpg"
+ },
+ "17_data_communication_poster_c10": {
+  "nb": "nb17",
+  "title": "Showing an unresolved, margin-sensitive result honestly",
+  "length": "2:40",
+  "anchor": "Putting the comparison on the poster: the paired-gain chart and the champion statement",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c10.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c10_thumb.jpg"
+ },
+ "17_data_communication_poster_c11": {
+  "nb": "nb17",
+  "title": "Read at three feet, on the first try: legibility, captions and what to cut",
+  "length": "2:57",
+  "anchor": "16. Effective Figures and Tables on a Poster",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c11.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c11_thumb.jpg"
+ },
+ "17_data_communication_poster_c12": {
+  "nb": "nb17",
+  "title": "One arc, three lengths: the abstract, the conclusion and the pitch",
+  "length": "2:51",
+  "anchor": "18. Conclusion and Future Work",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c12.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c12_thumb.jpg"
+ },
  "18_competition_workflow_c01": {
   "nb": "nb18",
   "title": "A range the treasury officer can plan around: five quantiles at five horizons",
@@ -1095,6 +1127,22 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c08_thumb.jpg"
  },
+ "18_competition_workflow_c09": {
+  "nb": "nb18",
+  "title": "The rule decides: the benchmark keeps the job, and the near miss stays a near miss",
+  "length": "2:48",
+  "anchor": "The block table shows how the gains were earned",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c09_thumb.jpg"
+ },
+ "18_competition_workflow_c10": {
+  "nb": "nb18",
+  "title": "Ship a file anyone can regenerate: validated, reproducible, no look-ahead",
+  "length": "2:40",
+  "anchor": "7. From Backtest to Submission Files",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c10.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c10_thumb.jpg"
+ },
  "19_deep_learning_c01": {
   "nb": "nb19",
   "title": "Old math, new engine: why neural networks took off when they did",
@@ -1158,5 +1206,29 @@
   "anchor": "6.1 What an LLM actually is",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c08_thumb.jpg"
+ },
+ "19_deep_learning_c09": {
+  "nb": "nb19",
+  "title": "Confident is not correct: softmax, hallucination, and a 99 % mistake",
+  "length": "2:35",
+  "anchor": "6.3a Is this customer happy or angry?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c09_thumb.jpg"
+ },
+ "19_deep_learning_c10": {
+  "nb": "nb19",
+  "title": "Zero-shot routing: your labels at run time, a weak vote, and a sample check",
+  "length": "2:28",
+  "anchor": "6.3b Routing support tickets with zero training",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c10.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c10_thumb.jpg"
+ },
+ "19_deep_learning_c11": {
+  "nb": "nb19",
+  "title": "Hosted models: the key stays out, JSON comes back, and the local-or-hosted call",
+  "length": "2:50",
+  "anchor": "6.4 Scaling Up: Calling a Hosted LLM via API",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c11.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c11_thumb.jpg"
  }
 }

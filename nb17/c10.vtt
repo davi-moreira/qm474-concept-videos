@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.597
+The HomeValue CFO sees that the tuned boosting
+model scored higher on average, yet
+
+2
+00:00:06.597 --> 00:00:08.440
+you kept the random forest.
+
+3
+00:00:08.890 --> 00:00:11.849
+So how do you show that on a
+poster, honestly?
+
+4
+00:00:13.449 --> 00:00:18.727
+The rule already settled the decision:
+unresolved keeps the model you run, so the
+
+5
+00:00:18.727 --> 00:00:19.574
+forest stays.
+
+6
+00:00:20.024 --> 00:00:24.910
+What's open is the presentation: drop the
+row, relabel it, or show it with its
+
+7
+00:00:24.910 --> 00:00:27.165
+outcome and the margin in her money.
+
+8
+00:00:28.765 --> 00:00:32.764
+Dropping the row removes evidence a
+judge needs to check your champion.
+
+9
+00:00:33.214 --> 00:00:37.973
+And a label that calls the boosting model
+better, with a caveat, invites the reader
+
+10
+00:00:37.973 --> 00:00:39.120
+to see a hidden win.
+
+11
+00:00:40.720 --> 00:00:45.198
+So take the third option: put her
+margin on a scale, in her dollars.
+
+12
+00:00:45.648 --> 00:00:50.138
+The margin she set before comparing is
+worth about one thousand three hundred
+
+13
+00:00:50.138 --> 00:00:53.228
+seventeen dollars less typical
+error per block group.
+
+14
+00:00:53.678 --> 00:00:58.313
+The low end of the interval around the boosting
+model's gain is worth only about one
+
+15
+00:00:58.313 --> 00:01:00.134
+thousand two hundred one dollars.
+
+16
+00:01:00.584 --> 00:01:04.560
+So the evidence doesn't clear the
+bar, and the forest stays.
+
+17
+00:01:06.160 --> 00:01:09.914
+But this call is margin-sensitive,
+so say what would change it.
+
+18
+00:01:10.364 --> 00:01:15.245
+Had she declared the smaller margin, worth
+about six hundred fifty-four dollars, the
+
+19
+00:01:15.245 --> 00:01:17.163
+boosting model would be promoted.
+
+20
+00:01:17.613 --> 00:01:22.321
+So a CFO who would switch models for that
+amount should reopen the comparison.
+
+21
+00:01:23.921 --> 00:01:27.180
+Beside the chart goes the
+four-point champion statement.
+
+22
+00:01:27.630 --> 00:01:31.472
+Champion: the model you recommend,
+and for whose decision.
+
+23
+00:01:31.922 --> 00:01:37.036
+Evidence: the outcome against the model it
+replaced, on the same five folds, with
+
+24
+00:01:37.036 --> 00:01:39.435
+the gain, its interval and the margin.
+
+25
+00:01:39.885 --> 00:01:45.115
+Checks: the closest rival, and whether the
+choice holds at a smaller and a larger
+
+26
+00:01:45.115 --> 00:01:45.567
+margin.
+
+27
+00:01:46.017 --> 00:01:50.572
+And what would change our mind: the
+runner-up as a candidate for a future
+
+28
+00:01:50.572 --> 00:01:52.943
+evaluation, not an automatic fallback.
+
+29
+00:01:54.543 --> 00:01:58.828
+If your best challenger comes out
+unresolved, the evidence line changes.
+
+30
+00:01:59.278 --> 00:02:04.599
+It reads: the evidence does not show a gain
+large enough to justify the challenger,
+
+31
+00:02:04.599 --> 00:02:07.228
+so under our policy we keep the baseline.
+
+32
+00:02:07.678 --> 00:02:10.815
+That's a complete result:
+the baseline can win.
+
+33
+00:02:12.415 --> 00:02:17.841
+If she acts on a range, like a price band, the
+champion's prediction range gets its
+
+34
+00:02:17.841 --> 00:02:18.495
+own panel.
+
+35
+00:02:18.945 --> 00:02:23.552
+It answers how far off one prediction
+could be, not which model is better.
+
+36
+00:02:24.002 --> 00:02:28.020
+And never draw an interval around one
+model's cross-validation score.
+
+37
+00:02:29.620 --> 00:02:34.373
+Show the unresolved row, put the margin in her
+money, and say what would change the
+
+38
+00:02:34.373 --> 00:02:34.773
+call.
+
+39
+00:02:35.109 --> 00:02:36.578
+See you in the next video.

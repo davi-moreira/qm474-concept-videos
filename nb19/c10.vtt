@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.822
+TechCorp's support queue fills with tickets,
+and every one of them belongs to one of
+
+2
+00:00:05.822 --> 00:00:07.314
+TechCorp's own four teams.
+
+3
+00:00:07.764 --> 00:00:11.562
+Billing, Technical Support,
+Account Management, or Sales.
+
+4
+00:00:12.012 --> 00:00:16.701
+Normally, a router for your own categories
+would demand a labeled training set.
+
+5
+00:00:18.301 --> 00:00:21.382
+Zero-shot classification
+removes that requirement.
+
+6
+00:00:21.832 --> 00:00:26.075
+You hand the model the ticket, and your
+own list of labels, at run time.
+
+7
+00:00:26.525 --> 00:00:31.877
+Under the hood, a model called BART turns
+each label into a statement, like: this
+
+8
+00:00:31.877 --> 00:00:33.132
+example is Billing.
+
+9
+00:00:33.582 --> 00:00:38.081
+It was fine-tuned to judge whether one
+sentence follows from another, so it scores
+
+10
+00:00:38.081 --> 00:00:40.714
+how strongly the ticket
+supports each statement.
+
+11
+00:00:42.314 --> 00:00:44.521
+Now route five incoming tickets.
+
+12
+00:00:44.971 --> 00:00:49.954
+The double charge goes to Billing, the app
+crash to Technical Support, and the three
+
+13
+00:00:49.954 --> 00:00:53.335
+new users to Account Management,
+at zero point seven one.
+
+14
+00:00:53.785 --> 00:00:56.571
+Those three landed where a
+support lead would send them.
+
+15
+00:00:57.021 --> 00:01:01.624
+The expired password link also goes to
+Account Management, a defensible call that
+
+16
+00:01:01.624 --> 00:01:04.067
+some teams would give to
+Technical Support.
+
+17
+00:01:05.667 --> 00:01:10.790
+The pricing question is a miss: it lands in
+Billing at zero point four three, and
+
+18
+00:01:10.790 --> 00:01:12.055
+Sales should own it.
+
+19
+00:01:12.505 --> 00:01:17.989
+Notice how modest every top score is, between
+zero point three eight and zero point
+
+20
+00:01:17.989 --> 00:01:18.650
+seven one.
+
+21
+00:01:19.100 --> 00:01:24.456
+The model is choosing among labels it was never
+trained on, so a top score like that
+
+22
+00:01:24.456 --> 00:01:26.369
+is a weak vote, not a verdict.
+
+23
+00:01:28.569 --> 00:01:33.220
+Still, you wrote zero training examples:
+you only named the categories.
+
+24
+00:01:33.670 --> 00:01:39.192
+Adding a new category, like Cancellations, is
+a one-line edit, not a new labeling
+
+25
+00:01:39.192 --> 00:01:39.737
+project.
+
+26
+00:01:40.187 --> 00:01:45.413
+And if one queue keeps losing tickets it
+should win, reword its label, for example
+
+27
+00:01:45.413 --> 00:01:49.237
+Sales and Pricing: the wording
+alone can change the answers.
+
+28
+00:01:49.687 --> 00:01:54.493
+Then check a sample of its labels against what
+your team would do, before you trust
+
+29
+00:01:54.493 --> 00:01:54.893
+it.
+
+30
+00:01:56.267 --> 00:02:00.767
+You might be wondering: if it needs no
+training data, why build models at all?
+
+31
+00:02:01.217 --> 00:02:06.570
+Zero-shot is convenient, but not free:
+the model is huge, and slower.
+
+32
+00:02:07.020 --> 00:02:11.886
+A focused classifier trained on your own
+labeled data is usually more accurate, and
+
+33
+00:02:11.886 --> 00:02:13.527
+far cheaper to run at scale.
+
+34
+00:02:15.127 --> 00:02:20.562
+So treat zero-shot routing as a first pass:
+name your labels, read each score as a
+
+35
+00:02:20.562 --> 00:02:22.551
+weak vote, and check a sample.
+
+36
+00:02:23.001 --> 00:02:24.469
+See you in the next video.

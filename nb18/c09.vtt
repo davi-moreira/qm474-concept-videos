@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:04.788
+The backtest is done, and the treasury
+officer opens the envelope.
+
+2
+00:00:05.238 --> 00:00:08.985
+The rule she wrote before any
+score existed now decides.
+
+3
+00:00:10.885 --> 00:00:15.717
+The challengers walk up in the declared
+order, and lock one asks for a mean gain
+
+4
+00:00:15.717 --> 00:00:17.046
+above the base margin.
+
+5
+00:00:17.496 --> 00:00:23.029
+That's zero point zero one, and they reach
+zero point zero zero seven, zero point
+
+6
+00:00:23.029 --> 00:00:26.035
+zero zero nine and zero
+point zero zero six.
+
+7
+00:00:26.485 --> 00:00:31.697
+None clears it, so at the base margin, and at
+the large one, the benchmark keeps the
+
+8
+00:00:31.697 --> 00:00:32.097
+job.
+
+9
+00:00:33.545 --> 00:00:38.425
+But suppose the line had been the small
+margin: zero point zero zero five.
+
+10
+00:00:38.875 --> 00:00:42.363
+Then lock two matters: where
+was each gain earned?
+
+11
+00:00:42.813 --> 00:00:48.160
+The volatility challenger was ahead in only
+two of four half-year blocks, and not
+
+12
+00:00:48.160 --> 00:00:50.140
+the latest, so it still fails.
+
+13
+00:00:50.590 --> 00:00:55.749
+The drift challenger was ahead in three, the
+latest included, so it would take the
+
+14
+00:00:55.749 --> 00:00:56.149
+job.
+
+15
+00:00:56.451 --> 00:01:01.278
+The decision is margin-sensitive, and the
+closest rival is a bet on direction.
+
+16
+00:01:02.878 --> 00:01:05.998
+Now look at the market over
+those four half-years.
+
+17
+00:01:06.448 --> 00:01:11.488
+It rose in three, and in the other it
+fell just zero point seven percent.
+
+18
+00:01:13.088 --> 00:01:15.473
+So what does she do with a near miss?
+
+19
+00:01:15.923 --> 00:01:18.621
+It's a judgment call, and she
+keeps the benchmark.
+
+20
+00:01:19.071 --> 00:01:24.098
+Changing the margin after seeing which model it
+favors is exactly the move a written
+
+21
+00:01:24.098 --> 00:01:25.474
+rule exists to prevent.
+
+22
+00:01:27.074 --> 00:01:32.243
+The runner-up moves the center, a bet that
+the market keeps rising, and these two
+
+23
+00:01:32.243 --> 00:01:33.392
+years mostly rose.
+
+24
+00:01:33.842 --> 00:01:38.407
+No half-year fell by more than one percent,
+the one test of whether that bet
+
+25
+00:01:38.407 --> 00:01:40.810
+survives when the cash buffer is needed.
+
+26
+00:01:42.410 --> 00:01:48.368
+The volatility challenger rests on a real
+regularity: calm and stormy days cluster.
+
+27
+00:01:48.818 --> 00:01:53.909
+But its edge came in the two middle half-years
+and nearly vanished in the latest, a
+
+28
+00:01:53.909 --> 00:01:54.706
+calm stretch.
+
+29
+00:01:55.156 --> 00:02:00.104
+So both are named as candidates, and the rule
+runs again with each new half-year.
+
+30
+00:02:01.704 --> 00:02:05.371
+Her decision goes down as a
+champion statement in four parts.
+
+31
+00:02:05.821 --> 00:02:10.723
+Champion: the random-walk benchmark, for
+the fund's weekly cash-buffer range.
+
+32
+00:02:11.173 --> 00:02:16.041
+Evidence: on the same weekly origins, no
+challenger cleared the rule at the base
+
+33
+00:02:16.041 --> 00:02:19.145
+margin, and the gains are
+described, not certified.
+
+34
+00:02:19.595 --> 00:02:24.639
+Checks: it's margin-sensitive, and every
+eighty percent band held seventy-nine to
+
+35
+00:02:24.639 --> 00:02:26.631
+eighty-nine percent of outcomes.
+
+36
+00:02:27.081 --> 00:02:31.806
+What would change her mind: a drift term that
+stays ahead through a half-year when
+
+37
+00:02:31.806 --> 00:02:32.786
+the market falls.
+
+38
+00:02:34.786 --> 00:02:38.871
+Keeping the benchmark, and saying so
+plainly, is an honest result.
+
+39
+00:02:39.321 --> 00:02:42.681
+If your own backtest says
+the same, say so.
+
+40
+00:02:43.131 --> 00:02:44.600
+See you in the next video.

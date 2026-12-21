@@ -1,0 +1,159 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.129
+HomeValue's CFO wants to know how much better
+the new model is than the one she runs
+
+2
+00:00:06.129 --> 00:00:06.529
+today.
+
+3
+00:00:06.945 --> 00:00:11.470
+That calls for a picture of gains, not of
+scores: the paired-gain chart.
+
+4
+00:00:13.070 --> 00:00:17.271
+Start with her margin: the smallest gain
+that would be worth switching for.
+
+5
+00:00:17.721 --> 00:00:23.102
+She set it at zero point zero one before anyone
+compared anything, so it goes on the
+
+6
+00:00:23.102 --> 00:00:25.664
+chart first, as a gray band around zero.
+
+7
+00:00:27.264 --> 00:00:31.014
+Then add one row per comparison,
+in the order you ran them.
+
+8
+00:00:31.464 --> 00:00:36.546
+The dot is the challenger's mean gain over
+the model it faced, on the same five
+
+9
+00:00:36.546 --> 00:00:36.946
+folds.
+
+10
+00:00:37.382 --> 00:00:41.882
+The bar is the interval around that
+gain, corrected for fold overlap.
+
+11
+00:00:42.332 --> 00:00:46.342
+Ridge sits on zero, inside the
+band: practically equivalent.
+
+12
+00:00:46.792 --> 00:00:52.382
+Lasso and the decision tree have bars that
+cross the band's edge: unresolved, so
+
+13
+00:00:52.382 --> 00:00:53.780
+today's model stays.
+
+14
+00:00:55.380 --> 00:01:00.446
+The random forest's whole bar lands far
+beyond the band: better by a worthwhile
+
+15
+00:01:00.446 --> 00:01:02.177
+amount, the one accent row.
+
+16
+00:01:02.627 --> 00:01:05.626
+From here on, the forest is
+the model to beat.
+
+17
+00:01:06.076 --> 00:01:11.833
+The tuned boosting model's bar starts just
+short of the edge and runs well past it:
+
+18
+00:01:11.833 --> 00:01:14.052
+unresolved, so the forest stays.
+
+19
+00:01:14.502 --> 00:01:19.901
+A call that close belongs on the poster in
+words: the choice is margin-sensitive.
+
+20
+00:01:22.101 --> 00:01:26.321
+Now give the chart a title that states
+the conclusion, not the topic.
+
+21
+00:01:26.771 --> 00:01:30.747
+Only the random forest earned a
+worthwhile gain over today's model.
+
+22
+00:01:32.347 --> 00:01:34.931
+Two design choices keep this chart honest.
+
+23
+00:01:35.381 --> 00:01:40.528
+It shows gains, not two models' separate
+scores, so your reader never has to judge
+
+24
+00:01:40.528 --> 00:01:42.223
+two overlapping error bars.
+
+25
+00:01:42.673 --> 00:01:47.839
+And the margin is drawn right on the chart, so
+everyone can see that a threshold set
+
+26
+00:01:47.839 --> 00:01:49.561
+in advance decided each row.
+
+27
+00:01:51.161 --> 00:01:52.956
+Which comparisons earn a row?
+
+28
+00:01:53.406 --> 00:01:58.705
+Show your ladder in the order you ran it,
+unresolved rows included, plus one row per
+
+29
+00:01:58.705 --> 00:02:01.543
+search: its best setting
+against the default.
+
+30
+00:02:01.993 --> 00:02:06.337
+Don't add every grid setting: dozens of
+rows would bury the decision.
+
+31
+00:02:06.787 --> 00:02:11.842
+With more than about six rows, keep the
+promotion and the closest rival, and put the
+
+32
+00:02:11.842 --> 00:02:13.707
+full table behind your QR code.
+
+33
+00:02:15.307 --> 00:02:19.929
+The test is simple: can a reader rebuild
+your champion from the chart alone?
+
+34
+00:02:20.379 --> 00:02:21.847
+See you in the next video.

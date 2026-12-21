@@ -1,0 +1,199 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.305
+The HomeValue CFO will read your poster from
+three feet away, on the first try.
+
+2
+00:00:06.755 --> 00:00:11.813
+She can't squint at a tiny axis label,
+hover for a tooltip, or scroll back to
+
+3
+00:00:11.813 --> 00:00:12.995
+re-read a caption.
+
+4
+00:00:14.595 --> 00:00:19.905
+Here's the test: print one panel at full
+size, tape it to the wall, and step back
+
+5
+00:00:19.905 --> 00:00:20.626
+three feet.
+
+6
+00:00:21.076 --> 00:00:24.472
+If you can't read the axis label
+from there, neither can she.
+
+7
+00:00:24.922 --> 00:00:29.650
+So nothing goes below eighteen point at
+print size, figure labels and captions
+
+8
+00:00:29.650 --> 00:00:30.196
+included.
+
+9
+00:00:30.646 --> 00:00:35.074
+Keep the template's text styles:
+change the words, not the sizes.
+
+10
+00:00:36.674 --> 00:00:41.350
+Next, the whole poster: print a
+thumbnail at twenty-five percent scale.
+
+11
+00:00:41.800 --> 00:00:46.110
+In under ten seconds, you should still see
+the headline, the method, and the
+
+12
+00:00:46.110 --> 00:00:46.961
+recommendation.
+
+13
+00:00:47.411 --> 00:00:52.924
+If you can't, one of three layers is
+failing: layout, typography, or content.
+
+14
+00:00:53.374 --> 00:00:59.253
+They fail independently, usually typography
+first, content second, layout third.
+
+15
+00:01:00.853 --> 00:01:06.133
+Now the budget: fewer than six hundred words,
+and roughly sixty percent graphics,
+
+16
+00:01:06.133 --> 00:01:07.372
+forty percent text.
+
+17
+00:01:07.822 --> 00:01:11.180
+Plan five or six small
+figures, each with one job.
+
+18
+00:01:11.630 --> 00:01:16.992
+Two exploratory plots, the dot strip, the
+paired-gain chart, one diagnostic, and a
+
+19
+00:01:16.992 --> 00:01:19.542
+small pipeline graphic in your methods.
+
+20
+00:01:19.992 --> 00:01:23.177
+Past six, they start fighting
+each other for attention.
+
+21
+00:01:24.777 --> 00:01:29.887
+On each figure, label every axis, and use one
+accent color for the data that makes
+
+22
+00:01:29.887 --> 00:01:30.572
+your point.
+
+23
+00:01:31.022 --> 00:01:35.042
+Then write captions that state the
+conclusion, not the topic.
+
+24
+00:01:35.492 --> 00:01:38.497
+A topic caption just
+repeats the axis label.
+
+25
+00:01:38.947 --> 00:01:44.069
+A conclusion caption tells her what to think:
+only the random forest's gain over
+
+26
+00:01:44.069 --> 00:01:46.118
+today's model clears our margin.
+
+27
+00:01:46.568 --> 00:01:50.693
+A table earns its place only when she
+must look up an exact value.
+
+28
+00:01:52.293 --> 00:01:55.430
+In your results block, show
+three things, in order.
+
+29
+00:01:55.880 --> 00:02:00.589
+First, the headline number: your champion's
+cross-validated mean with its fold
+
+30
+00:02:00.589 --> 00:02:03.608
+standard deviation, next to
+its single test score.
+
+31
+00:02:04.058 --> 00:02:08.980
+Second, the comparison: the paired-gain
+chart, on the same five folds.
+
+32
+00:02:09.430 --> 00:02:13.263
+Third, one diagnostic showing you
+took the result seriously.
+
+33
+00:02:14.863 --> 00:02:18.520
+Your notebooks hold dozens of
+results, so what goes?
+
+34
+00:02:18.970 --> 00:02:24.068
+Ask one question of each item: would your
+stakeholder decide differently, or trust
+
+35
+00:02:24.068 --> 00:02:25.933
+the decision less, without it?
+
+36
+00:02:26.383 --> 00:02:31.549
+A calibration plot stays if your stakeholder
+acts on the probabilities; a second
+
+37
+00:02:31.549 --> 00:02:33.873
+histogram of the same variable goes.
+
+38
+00:02:34.323 --> 00:02:39.543
+When in doubt, don't delete it: move it
+behind a QR code with a one-line label.
+
+39
+00:02:39.993 --> 00:02:44.855
+Treat that code as a bonus, not a crutch:
+most readers will never scan it.
+
+40
+00:02:46.455 --> 00:02:51.267
+So step back three feet, keep what changes the
+decision, and send the rest through
+
+41
+00:02:51.267 --> 00:02:51.795
+the door.
+
+42
+00:02:52.245 --> 00:02:53.713
+See you in the next video.

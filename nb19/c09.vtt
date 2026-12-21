@@ -1,0 +1,184 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.843
+Every classifier you build for TechCorp
+hands you a label and, next to it, a
+
+2
+00:00:05.843 --> 00:00:06.544
+confidence.
+
+3
+00:00:06.994 --> 00:00:11.063
+It's tempting to act the moment that
+confidence reads ninety-nine percent.
+
+4
+00:00:11.513 --> 00:00:16.734
+But every prediction carries two separate
+things: how sure the model is, and whether
+
+5
+00:00:16.734 --> 00:00:17.418
+it's right.
+
+6
+00:00:19.018 --> 00:00:23.865
+In the clothing lab, softmax turned the
+network's raw scores into probabilities that
+
+7
+00:00:23.865 --> 00:00:25.596
+add up to one hundred percent.
+
+8
+00:00:26.046 --> 00:00:30.383
+Those numbers always look like
+probabilities, but nothing guarantees that a
+
+9
+00:00:30.383 --> 00:00:34.547
+network's ninety-five percent comes true
+ninety-five times in a hundred.
+
+10
+00:00:34.997 --> 00:00:37.919
+Modern neural networks are
+often overconfident.
+
+11
+00:00:38.369 --> 00:00:43.268
+So before anyone acts on that number, it
+needs the check you already know: a
+
+12
+00:00:43.268 --> 00:00:45.717
+reliability curve and the Brier score.
+
+13
+00:00:47.317 --> 00:00:51.342
+Language models add a risk with its
+own name: hallucination.
+
+14
+00:00:51.792 --> 00:00:56.967
+A language model predicts plausible text,
+not true text, so it can state false
+
+15
+00:00:56.967 --> 00:00:58.891
+things with total confidence.
+
+16
+00:00:59.341 --> 00:01:05.115
+An invented citation, a made-up number, or a
+policy that doesn't exist all arrive in
+
+17
+00:01:05.115 --> 00:01:06.627
+the same fluent voice.
+
+18
+00:01:07.077 --> 00:01:09.581
+Always verify anything that matters.
+
+19
+00:01:11.181 --> 00:01:15.914
+Now try it on six customer reviews, with a
+small language model that learned from
+
+20
+00:01:15.914 --> 00:01:17.258
+movie-review sentences.
+
+21
+00:01:17.708 --> 00:01:21.528
+It labels each review positive or
+negative, with a confidence.
+
+22
+00:01:21.978 --> 00:01:26.926
+It's a classifier, like your logistic
+regression, except the input is raw English
+
+23
+00:01:26.926 --> 00:01:28.576
+instead of numeric columns.
+
+24
+00:01:29.026 --> 00:01:33.844
+The three complaints come back negative at one
+hundred percent, and the plain praise
+
+25
+00:01:33.844 --> 00:01:35.852
+comes back positive at ninety-nine.
+
+26
+00:01:37.452 --> 00:01:42.399
+Now look at the first review: the dashboard is
+fast, and the support team fixed my
+
+27
+00:01:42.399 --> 00:01:43.424
+issue in minutes.
+
+28
+00:01:43.874 --> 00:01:48.888
+That's plainly a happy customer, yet the
+model labels it negative at ninety-nine
+
+29
+00:01:48.888 --> 00:01:49.389
+percent.
+
+30
+00:01:49.839 --> 00:01:55.215
+One plausible reason: in movie reviews, talk
+of an issue that needed fixing usually
+
+31
+00:01:55.215 --> 00:01:56.510
+signals a complaint.
+
+32
+00:01:56.960 --> 00:02:02.160
+And the mixed review, a little confusing but
+loved the product, lands on positive at
+
+33
+00:02:02.160 --> 00:02:04.760
+one hundred percent, with no doubt at all.
+
+34
+00:02:06.960 --> 00:02:11.260
+So the confidence tells you how sure the
+model is, not how right it is.
+
+35
+00:02:11.710 --> 00:02:16.586
+The model got five of six right with zero
+feature engineering, yet its one miss
+
+36
+00:02:16.586 --> 00:02:20.042
+carried the same ninety-nine
+percent as one of its hits.
+
+37
+00:02:20.492 --> 00:02:25.258
+Before anyone at TechCorp acts on these
+labels, read a sample of them against your
+
+38
+00:02:25.258 --> 00:02:26.014
+own judgment.
+
+39
+00:02:27.614 --> 00:02:30.204
+A confident score is not a correct one.
+
+40
+00:02:30.654 --> 00:02:32.122
+See you in the next video.

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hosted models: the key stays out, JSON comes back, and the local-or-hosted call · Notebook 19</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 19 · concept video 11 of 11</p>
+  <h1>Hosted models: the key stays out, JSON comes back, and the local-or-hosted call</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c11.jpg">
+      <source src="c11.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c11.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c10.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb19_deep_learning_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>TechCorp&#x27;s support team wants automatic ticket triage.</p><p>Its small local models are free and private, but they give one label per ticket; for</p><p>more, you call a hosted model.</p><p>You send your text over an API, a data center runs a giant model, and the reply</p><p>comes back.</p><p>The code is almost identical across providers: only the address, one header, and the</p><p>model name change.</p><p>The free options include Purdue&#x27;s GenAI Studio and the Gemini API.</p><p>A hosted model needs a key, and you treat it like a password.</p><p>So never type it into a cell: you hand this notebook in, and anyone who opens it</p><p>would see the key.</p><p>Instead, it lives in Colab&#x27;s Secrets panel, and the notebook reads it from there.</p><p>Without a key, the demo simply skips.</p><p>The payoff: in a single call, a hosted model can return a complete triage record.</p><p>The department, the customer&#x27;s sentiment, an urgency level, a one-line summary, and</p><p>a drafted reply.</p><p>The trick is to ask for the answer as JSON, with the exact format and key names.</p><p>Hand over the exact department list, and offer Unknown as an honest way out.</p><p>Keep the temperature at zero for clean output: prose is for humans, and JSON is for</p><p>code.</p><p>Your code reads each record like a dictionary, and messy tickets become a table you</p><p>can sort.</p><p>So, local or hosted? No rule in this course settles it: the choice trades three</p><p>things that land on different people.</p><p>Privacy: local keeps the tickets on TechCorp&#x27;s machines, while hosted sends</p><p>customers&#x27; words to a third party.</p><p>If a ticket holds an account number, the customer and TechCorp&#x27;s legal team carry</p><p>that risk.</p><p>Quality: hosted frontier models are markedly better at messy text, and return the</p><p>full record, not one label.</p><p>Cost and scale: local is free per ticket but slower, and someone must maintain it;</p><p>an API is fast but billed per token.</p><p>Here&#x27;s the call: start local for any ticket that contains customer data.</p><p>Measure the quality gap on a sample of tickets with personal details removed.</p><p>Move to hosted only after legal and the IT team approve the data flow, and the</p><p>measured gain pays the token bill.</p><p>What would change the call is a vendor contract that keeps the data inside</p><p>TechCorp&#x27;s own cloud account, which removes most of the privacy cost.</p><p>So keep the key out of the notebook, ask for JSON, and treat local or hosted as a</p><p>judgment you can defend.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

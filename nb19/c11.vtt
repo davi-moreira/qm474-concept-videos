@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:04.421
+TechCorp's support team wants
+automatic ticket triage.
+
+2
+00:00:04.871 --> 00:00:10.268
+Its small local models are free and private,
+but they give one label per ticket; for
+
+3
+00:00:10.268 --> 00:00:12.195
+more, you call a hosted model.
+
+4
+00:00:13.795 --> 00:00:18.886
+You send your text over an API, a data
+center runs a giant model, and the reply
+
+5
+00:00:18.886 --> 00:00:19.595
+comes back.
+
+6
+00:00:20.045 --> 00:00:25.365
+The code is almost identical across providers:
+only the address, one header, and the
+
+7
+00:00:25.365 --> 00:00:26.505
+model name change.
+
+8
+00:00:26.955 --> 00:00:31.626
+The free options include Purdue's
+GenAI Studio and the Gemini API.
+
+9
+00:00:33.226 --> 00:00:37.040
+A hosted model needs a key, and you
+treat it like a password.
+
+10
+00:00:37.490 --> 00:00:42.505
+So never type it into a cell: you hand this
+notebook in, and anyone who opens it
+
+11
+00:00:42.505 --> 00:00:43.633
+would see the key.
+
+12
+00:00:44.083 --> 00:00:48.935
+Instead, it lives in Colab's Secrets panel,
+and the notebook reads it from there.
+
+13
+00:00:49.385 --> 00:00:51.929
+Without a key, the demo simply skips.
+
+14
+00:00:53.529 --> 00:00:58.965
+The payoff: in a single call, a hosted model
+can return a complete triage record.
+
+15
+00:00:59.415 --> 00:01:04.937
+The department, the customer's sentiment, an
+urgency level, a one-line summary, and
+
+16
+00:01:04.937 --> 00:01:06.002
+a drafted reply.
+
+17
+00:01:07.602 --> 00:01:12.848
+The trick is to ask for the answer as JSON,
+with the exact format and key names.
+
+18
+00:01:13.298 --> 00:01:18.125
+Hand over the exact department list, and
+offer Unknown as an honest way out.
+
+19
+00:01:18.575 --> 00:01:24.256
+Keep the temperature at zero for clean output:
+prose is for humans, and JSON is for
+
+20
+00:01:24.256 --> 00:01:24.656
+code.
+
+21
+00:01:25.048 --> 00:01:29.866
+Your code reads each record like a dictionary,
+and messy tickets become a table you
+
+22
+00:01:29.866 --> 00:01:30.388
+can sort.
+
+23
+00:01:31.988 --> 00:01:37.134
+So, local or hosted? No rule in this course
+settles it: the choice trades three
+
+24
+00:01:37.134 --> 00:01:39.544
+things that land on different people.
+
+25
+00:01:39.994 --> 00:01:44.835
+Privacy: local keeps the tickets on
+TechCorp's machines, while hosted sends
+
+26
+00:01:44.835 --> 00:01:47.029
+customers' words to a third party.
+
+27
+00:01:47.479 --> 00:01:52.197
+If a ticket holds an account number, the
+customer and TechCorp's legal team carry
+
+28
+00:01:52.197 --> 00:01:52.779
+that risk.
+
+29
+00:01:53.229 --> 00:01:58.843
+Quality: hosted frontier models are markedly
+better at messy text, and return the
+
+30
+00:01:58.843 --> 00:02:00.714
+full record, not one label.
+
+31
+00:02:01.164 --> 00:02:07.255
+Cost and scale: local is free per ticket but
+slower, and someone must maintain it;
+
+32
+00:02:07.255 --> 00:02:09.929
+an API is fast but billed per token.
+
+33
+00:02:11.529 --> 00:02:16.023
+Here's the call: start local for any
+ticket that contains customer data.
+
+34
+00:02:16.473 --> 00:02:20.789
+Measure the quality gap on a sample of
+tickets with personal details removed.
+
+35
+00:02:21.239 --> 00:02:26.074
+Move to hosted only after legal and the IT
+team approve the data flow, and the
+
+36
+00:02:26.074 --> 00:02:28.182
+measured gain pays the token bill.
+
+37
+00:02:28.632 --> 00:02:32.927
+What would change the call is a vendor
+contract that keeps the data inside
+
+38
+00:02:32.927 --> 00:02:36.932
+TechCorp's own cloud account, which
+removes most of the privacy cost.
+
+39
+00:02:38.532 --> 00:02:43.764
+So keep the key out of the notebook, ask for
+JSON, and treat local or hosted as a
+
+40
+00:02:43.764 --> 00:02:45.314
+judgment you can defend.
+
+41
+00:02:45.764 --> 00:02:47.232
+See you in the next video.

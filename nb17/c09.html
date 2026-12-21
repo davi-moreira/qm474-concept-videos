@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The paired-gain chart: one row per comparison, read against the margin · Notebook 17</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 17 · concept video 9 of 12</p>
+  <h1>The paired-gain chart: one row per comparison, read against the margin</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb17_data_communication_poster_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c10.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>HomeValue&#x27;s CFO wants to know how much better the new model is than the one she runs</p><p>today.</p><p>That calls for a picture of gains, not of scores: the paired-gain chart.</p><p>Start with her margin: the smallest gain that would be worth switching for.</p><p>She set it at zero point zero one before anyone compared anything, so it goes on the</p><p>chart first, as a gray band around zero.</p><p>Then add one row per comparison, in the order you ran them.</p><p>The dot is the challenger&#x27;s mean gain over the model it faced, on the same five</p><p>folds.</p><p>The bar is the interval around that gain, corrected for fold overlap.</p><p>Ridge sits on zero, inside the band: practically equivalent.</p><p>Lasso and the decision tree have bars that cross the band&#x27;s edge: unresolved, so</p><p>today&#x27;s model stays.</p><p>The random forest&#x27;s whole bar lands far beyond the band: better by a worthwhile</p><p>amount, the one accent row.</p><p>From here on, the forest is the model to beat.</p><p>The tuned boosting model&#x27;s bar starts just short of the edge and runs well past it:</p><p>unresolved, so the forest stays.</p><p>A call that close belongs on the poster in words: the choice is margin-sensitive.</p><p>Now give the chart a title that states the conclusion, not the topic.</p><p>Only the random forest earned a worthwhile gain over today&#x27;s model.</p><p>Two design choices keep this chart honest.</p><p>It shows gains, not two models&#x27; separate scores, so your reader never has to judge</p><p>two overlapping error bars.</p><p>And the margin is drawn right on the chart, so everyone can see that a threshold set</p><p>in advance decided each row.</p><p>Which comparisons earn a row?</p><p>Show your ladder in the order you ran it, unresolved rows included, plus one row per</p><p>search: its best setting against the default.</p><p>Don&#x27;t add every grid setting: dozens of rows would bury the decision.</p><p>With more than about six rows, keep the promotion and the closest rival, and put the</p><p>full table behind your QR code.</p><p>The test is simple: can a reader rebuild your champion from the chart alone?</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>
