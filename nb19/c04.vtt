@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.578
+Five passes of plain SGD left the clothing
+network at sixty-four point one percent
+
+2
+00:00:06.578 --> 00:00:07.870
+on the test photos.
+
+3
+00:00:08.320 --> 00:00:12.816
+Before you conclude that a network can't
+learn a task, look at how it takes its
+
+4
+00:00:12.816 --> 00:00:13.216
+steps.
+
+5
+00:00:14.757 --> 00:00:19.327
+In the training loop, the optimizer is the
+coach that decides how every weight
+
+6
+00:00:19.327 --> 00:00:19.727
+moves.
+
+7
+00:00:20.129 --> 00:00:25.917
+The coach so far, stochastic gradient
+descent, or SGD, uses one step setting, the
+
+8
+00:00:25.917 --> 00:00:28.561
+same learning rate, for every weight.
+
+9
+00:00:29.011 --> 00:00:34.758
+It feels which way is downhill, takes a small
+step, and repeats, pass after pass.
+
+10
+00:00:36.358 --> 00:00:38.272
+Adam is a different coach.
+
+11
+00:00:38.722 --> 00:00:43.184
+It adapts the step for each weight, from the
+recent history of that weight's own
+
+12
+00:00:43.184 --> 00:00:43.742
+gradients.
+
+13
+00:00:44.192 --> 00:00:49.399
+The notebook changes nothing else: a fresh
+copy of the same network, the same data,
+
+14
+00:00:49.399 --> 00:00:51.783
+the same learning rate, the same loss.
+
+15
+00:00:52.233 --> 00:00:56.279
+And Adam gets only one pass through
+the training photos, not five.
+
+16
+00:00:58.479 --> 00:01:01.796
+Now read the scoreboard, on the
+ten thousand test photos.
+
+17
+00:01:02.246 --> 00:01:07.550
+SGD, after five passes: sixty-four
+point one percent correct.
+
+18
+00:01:08.000 --> 00:01:12.075
+Adam, after one pass:
+eighty-three point three percent.
+
+19
+00:01:12.525 --> 00:01:18.122
+The average test loss agrees: zero point four
+four seven for Adam against one point
+
+20
+00:01:18.122 --> 00:01:20.685
+zero eight seven, and lower is better.
+
+21
+00:01:22.285 --> 00:01:27.182
+Notice where those numbers come from: the test
+photos, never the training batches.
+
+22
+00:01:27.632 --> 00:01:32.160
+You might be wondering whether printing the
+test score after every pass is peeking.
+
+23
+00:01:32.610 --> 00:01:37.762
+It's harmless here only because nothing is
+chosen from it: the number of passes was
+
+24
+00:01:37.762 --> 00:01:38.817
+fixed in advance.
+
+25
+00:01:39.267 --> 00:01:44.457
+Use those scores to decide when to stop, or
+which pass's weights to keep, and the
+
+26
+00:01:44.457 --> 00:01:46.892
+exam quietly becomes a validation set.
+
+27
+00:01:49.092 --> 00:01:54.084
+And this was a demonstration, not a model
+choice: the rest of the lab keeps the SGD
+
+28
+00:01:54.084 --> 00:01:54.484
+model.
+
+29
+00:01:54.895 --> 00:01:59.644
+There are other levers too: more passes,
+or, as the notebook notes, a network
+
+30
+00:01:59.644 --> 00:02:04.147
+designed for images that routinely clears
+ninety percent on this dataset.
+
+31
+00:02:05.747 --> 00:02:10.411
+So before you decide a network can't learn a
+task, check the optimizer and the
+
+32
+00:02:10.411 --> 00:02:13.400
+number of passes, and judge it
+on the test photos.
+
+33
+00:02:13.850 --> 00:02:15.318
+See you in the next video.

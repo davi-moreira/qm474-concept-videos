@@ -1,0 +1,176 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.538
+A HomeValue analyst adds one more column to
+the table: an appraisal recorded after
+
+2
+00:00:06.538 --> 00:00:07.213
+each sale.
+
+3
+00:00:07.663 --> 00:00:11.831
+The cross-validation score jumps, and
+nothing on the screen looks wrong.
+
+4
+00:00:13.431 --> 00:00:18.156
+Remember the relay: each analyst corrects a
+little of what the team still gets
+
+5
+00:00:18.156 --> 00:00:18.556
+wrong.
+
+6
+00:00:18.969 --> 00:00:24.068
+With the honest columns, the default boosted
+model's five fold scores average zero
+
+7
+00:00:24.068 --> 00:00:25.436
+point seven nine zero.
+
+8
+00:00:27.036 --> 00:00:32.051
+Now the new column joins the table: it was
+built from the sale price itself, the
+
+9
+00:00:32.051 --> 00:00:33.493
+answer plus some noise.
+
+10
+00:00:33.943 --> 00:00:39.044
+Its correlation with the answer is zero
+point eight nine three: high, but not
+
+11
+00:00:39.044 --> 00:00:40.435
+suspiciously perfect.
+
+12
+00:00:40.885 --> 00:00:45.181
+The first few analysts lean on it, and
+most of the gap is gone at once.
+
+13
+00:00:45.631 --> 00:00:49.145
+Every later analyst is fitting the
+little the leak left over.
+
+14
+00:00:50.745 --> 00:00:56.533
+On the same five folds, the mean rises to zero
+point eight nine nine, and every fold
+
+15
+00:00:56.533 --> 00:00:57.153
+improves.
+
+16
+00:00:57.603 --> 00:01:02.572
+In the paired comparison, the interval
+corrected for fold overlap sits wholly above
+
+17
+00:01:02.572 --> 00:01:05.086
+even the large margin declared beforehand.
+
+18
+00:01:05.536 --> 00:01:10.776
+So it prints better by a worthwhile amount,
+robust across the band: the course's own
+
+19
+00:01:10.776 --> 00:01:12.710
+decision rule would promote it.
+
+20
+00:01:14.310 --> 00:01:19.531
+Why doesn't cross-validation object? A leak
+that slips in through a pipeline is
+
+21
+00:01:19.531 --> 00:01:21.910
+fixed by refitting inside each fold.
+
+22
+00:01:22.360 --> 00:01:27.321
+This one is a real column, sitting in every
+fold's training rows and in its held-out
+
+23
+00:01:27.321 --> 00:01:27.721
+rows.
+
+24
+00:01:28.066 --> 00:01:32.852
+So each held-out score rewards the leak
+exactly as the training score does, and
+
+25
+00:01:32.852 --> 00:01:34.245
+nothing is miscomputed.
+
+26
+00:01:35.845 --> 00:01:41.153
+One clue shows up: the new column takes
+eighty-eight percent of the importance, and
+
+27
+00:01:41.153 --> 00:01:45.757
+median income, the honest model's leading
+feature, drops to six percent.
+
+28
+00:01:46.207 --> 00:01:51.433
+That's a smoke detector, not a verdict: one
+feature that suddenly dominates is a
+
+29
+00:01:51.433 --> 00:01:51.956
+suspect.
+
+30
+00:01:53.556 --> 00:01:58.111
+What settles it is a timeline: when does
+each column's value become known?
+
+31
+00:01:58.561 --> 00:02:03.784
+HomeValue prices the home first; the sale
+comes later, and this appraisal later
+
+32
+00:02:03.784 --> 00:02:04.184
+still.
+
+33
+00:02:04.631 --> 00:02:09.768
+At pricing time the column doesn't exist, and a
+model built around it has nothing to
+
+34
+00:02:09.768 --> 00:02:10.257
+lean on.
+
+35
+00:02:12.357 --> 00:02:16.916
+Would a random forest have caught this? No:
+it would lean on the column too.
+
+36
+00:02:17.366 --> 00:02:22.545
+The defense is the same for every model: find
+the leak before any model sees it.
+
+37
+00:02:22.995 --> 00:02:28.001
+A leak raises the score and wins the paired
+comparison; it doesn't announce itself.
+
+38
+00:02:28.451 --> 00:02:29.919
+See you in the next video.

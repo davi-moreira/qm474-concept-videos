@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:04.442
+The network you'll build in this
+notebook starts out untrained.
+
+2
+00:00:04.892 --> 00:00:09.148
+Shown its first test photo, an ankle
+boot, it answers trouser.
+
+3
+00:00:09.598 --> 00:00:14.544
+Its nearly six hundred seventy thousand
+weights are still random, so it can only
+
+4
+00:00:14.544 --> 00:00:14.944
+guess.
+
+5
+00:00:15.365 --> 00:00:19.484
+Training is how the very same network
+learns to get that photo right.
+
+6
+00:00:21.084 --> 00:00:26.029
+The training data is sixty thousand labeled
+photos, and a conveyor belt hands them
+
+7
+00:00:26.029 --> 00:00:28.260
+to the model in stacks of sixty-four.
+
+8
+00:00:28.710 --> 00:00:33.469
+The belt reshuffles the order on every
+pass, so the model can't memorize the
+
+9
+00:00:33.469 --> 00:00:34.033
+sequence.
+
+10
+00:00:34.483 --> 00:00:39.687
+Ten thousand more photos are kept aside as
+the test set, the model's honest exam.
+
+11
+00:00:41.287 --> 00:00:43.047
+Here's one turn of the loop.
+
+12
+00:00:43.497 --> 00:00:48.157
+A stack runs forward through the network,
+and the loss measures how wrong its
+
+13
+00:00:48.157 --> 00:00:51.848
+answers were: one number, lower is
+better, like a golf score.
+
+14
+00:00:52.298 --> 00:00:56.039
+It punishes the model harder the
+more confidently it's wrong.
+
+15
+00:00:56.489 --> 00:01:01.564
+Then backpropagation works out which direction
+is downhill for every weight at once.
+
+16
+00:01:02.014 --> 00:01:07.083
+And the optimizer takes one small step that
+way, sized by the learning rate, zero
+
+17
+00:01:07.083 --> 00:01:08.335
+point zero zero one.
+
+18
+00:01:09.935 --> 00:01:15.163
+Then the next stack arrives and the loop
+repeats: more than nine hundred steps make
+
+19
+00:01:15.163 --> 00:01:17.115
+one full pass, called an epoch.
+
+20
+00:01:17.565 --> 00:01:21.536
+You'll run five epochs, a number
+fixed before training starts.
+
+21
+00:01:21.986 --> 00:01:26.736
+The loss on the first stack is about two point
+three, and it falls as the steps add
+
+22
+00:01:26.736 --> 00:01:27.136
+up.
+
+23
+00:01:27.358 --> 00:01:31.994
+After each pass, the model sits the exam
+without changing a single weight.
+
+24
+00:01:32.444 --> 00:01:37.609
+Test accuracy climbs: forty-six point two
+percent, then fifty-nine point nine,
+
+25
+00:01:37.609 --> 00:01:42.311
+sixty-one point eight, sixty-three point
+two, and sixty-four point one.
+
+26
+00:01:43.911 --> 00:01:47.802
+You might be wondering whether sixty-four
+percent means something is broken.
+
+27
+00:01:48.252 --> 00:01:53.026
+It doesn't: random guessing across ten
+categories would land near ten percent, so
+
+28
+00:01:53.026 --> 00:01:55.737
+this model has clearly
+learned something real.
+
+29
+00:01:56.187 --> 00:02:00.622
+Good enough to show the idea works, and
+tuned and ready for production, are two
+
+30
+00:02:00.622 --> 00:02:03.148
+different bars, and you've
+cleared the first.
+
+31
+00:02:04.748 --> 00:02:09.621
+Now show the trained model that same first
+photo: this time, it says ankle boot.
+
+32
+00:02:10.071 --> 00:02:15.314
+What changed? Only the weights: the
+structure, the layers and the path the data
+
+33
+00:02:15.314 --> 00:02:16.708
+travels, never moved.
+
+34
+00:02:17.158 --> 00:02:21.681
+Those learned weights are what you save, and
+loading pours them back into a fresh
+
+35
+00:02:21.681 --> 00:02:22.909
+copy of the blueprint.
+
+36
+00:02:25.109 --> 00:02:30.196
+That's deep learning in one sentence: a fixed
+structure, learned weights, and a loss
+
+37
+00:02:30.196 --> 00:02:32.800
+quietly pulling those
+weights toward right.
+
+38
+00:02:33.250 --> 00:02:34.719
+See you in the next video.

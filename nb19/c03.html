@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The training loop: guess, measure, step downhill, repeat · Notebook 19</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 19 · concept video 3 of 4</p>
+  <h1>The training loop: guess, measure, step downhill, repeat</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c03.jpg">
+      <source src="c03.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c03.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c02.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb19_deep_learning_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c04.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The network you&#x27;ll build in this notebook starts out untrained.</p><p>Shown its first test photo, an ankle boot, it answers trouser.</p><p>Its nearly six hundred seventy thousand weights are still random, so it can only</p><p>guess.</p><p>Training is how the very same network learns to get that photo right.</p><p>The training data is sixty thousand labeled photos, and a conveyor belt hands them</p><p>to the model in stacks of sixty-four.</p><p>The belt reshuffles the order on every pass, so the model can&#x27;t memorize the</p><p>sequence.</p><p>Ten thousand more photos are kept aside as the test set, the model&#x27;s honest exam.</p><p>Here&#x27;s one turn of the loop.</p><p>A stack runs forward through the network, and the loss measures how wrong its</p><p>answers were: one number, lower is better, like a golf score.</p><p>It punishes the model harder the more confidently it&#x27;s wrong.</p><p>Then backpropagation works out which direction is downhill for every weight at once.</p><p>And the optimizer takes one small step that way, sized by the learning rate, zero</p><p>point zero zero one.</p><p>Then the next stack arrives and the loop repeats: more than nine hundred steps make</p><p>one full pass, called an epoch.</p><p>You&#x27;ll run five epochs, a number fixed before training starts.</p><p>The loss on the first stack is about two point three, and it falls as the steps add</p><p>up.</p><p>After each pass, the model sits the exam without changing a single weight.</p><p>Test accuracy climbs: forty-six point two percent, then fifty-nine point nine,</p><p>sixty-one point eight, sixty-three point two, and sixty-four point one.</p><p>You might be wondering whether sixty-four percent means something is broken.</p><p>It doesn&#x27;t: random guessing across ten categories would land near ten percent, so</p><p>this model has clearly learned something real.</p><p>Good enough to show the idea works, and tuned and ready for production, are two</p><p>different bars, and you&#x27;ve cleared the first.</p><p>Now show the trained model that same first photo: this time, it says ankle boot.</p><p>What changed? Only the weights: the structure, the layers and the path the data</p><p>travels, never moved.</p><p>Those learned weights are what you save, and loading pours them back into a fresh</p><p>copy of the blueprint.</p><p>That&#x27;s deep learning in one sentence: a fixed structure, learned weights, and a loss</p><p>quietly pulling those weights toward right.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

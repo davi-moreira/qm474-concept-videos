@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.686
+HomeValue's chief financial officer and the
+deployment council want one model, and
+
+2
+00:00:05.686 --> 00:00:07.858
+the champion's chair is already taken.
+
+3
+00:00:08.308 --> 00:00:13.036
+It belongs to the model HomeValue runs
+today, ordinary least squares, until a
+
+4
+00:00:13.036 --> 00:00:14.264
+challenger earns it.
+
+5
+00:00:14.714 --> 00:00:19.492
+The challengers wait in the order you
+declared, the lightest first, and each one
+
+6
+00:00:19.492 --> 00:00:22.000
+faces the champion on the same five folds.
+
+7
+00:00:23.600 --> 00:00:28.344
+Each challenger brings one thing: the interval
+for its gain over the champion, from
+
+8
+00:00:28.344 --> 00:00:29.602
+the paired comparison.
+
+9
+00:00:30.052 --> 00:00:35.287
+Ridge goes first, and its interval shrinks to
+a dot at zero, well inside the base
+
+10
+00:00:35.287 --> 00:00:37.226
+margin of zero point zero one.
+
+11
+00:00:37.676 --> 00:00:42.693
+That's practically equivalent, so the simpler
+model, the one already in the chair,
+
+12
+00:00:42.693 --> 00:00:43.093
+stays.
+
+13
+00:00:44.660 --> 00:00:49.873
+Lasso and the depth-five tree come next, and
+each interval lies across a margin line
+
+14
+00:00:49.873 --> 00:00:51.176
+instead of beyond it.
+
+15
+00:00:51.626 --> 00:00:56.846
+Both are unresolved, so you apply the
+default you declared: the champion stays.
+
+16
+00:00:58.446 --> 00:01:03.657
+Then the default random forest steps up, and
+its gain is so large that the picture
+
+17
+00:01:03.657 --> 00:01:04.674
+has to zoom out.
+
+18
+00:01:05.124 --> 00:01:10.545
+The whole interval, from about zero point one
+eight to zero point two two, sits far
+
+19
+00:01:10.545 --> 00:01:11.655
+above the margin.
+
+20
+00:01:12.105 --> 00:01:17.237
+That's better by a worthwhile amount, the only
+outcome that promotes, so the chair
+
+21
+00:01:17.237 --> 00:01:18.113
+changes hands.
+
+22
+00:01:19.713 --> 00:01:24.607
+The tuned boosting model has the highest
+average on the roster, but it faces the
+
+23
+00:01:24.607 --> 00:01:26.993
+forest now, not ordinary least squares.
+
+24
+00:01:27.443 --> 00:01:32.721
+Its interval starts at zero point zero zero
+nine one, a hair short of the margin.
+
+25
+00:01:33.171 --> 00:01:38.399
+That's unresolved: the evidence does not show
+a gain large enough to justify the
+
+26
+00:01:38.399 --> 00:01:41.209
+tuned model, so HomeValue
+keeps the forest.
+
+27
+00:01:41.659 --> 00:01:45.652
+The call would flip at the small
+margin, so you report it to her as
+
+28
+00:01:45.652 --> 00:01:46.665
+margin-sensitive.
+
+29
+00:01:48.265 --> 00:01:52.754
+MedScreen's ladder is quicker to tell:
+four challengers face the logistic
+
+30
+00:01:52.754 --> 00:01:55.583
+regression, and all four
+intervals cross zero.
+
+31
+00:01:56.033 --> 00:02:01.465
+None lies wholly above the margin, so none
+is promoted: each one is unresolved.
+
+32
+00:02:01.915 --> 00:02:07.418
+Fit time can't settle the first pair either:
+under the ladder, fit time never votes.
+
+33
+00:02:07.868 --> 00:02:13.011
+So the review board keeps the explainable
+model: the evidence does not show a gain
+
+34
+00:02:13.011 --> 00:02:15.708
+large enough to justify a
+more complex one.
+
+35
+00:02:17.308 --> 00:02:22.052
+Now freeze both champions: the logistic
+regression for MedScreen and the default
+
+36
+00:02:22.052 --> 00:02:23.712
+random forest for HomeValue.
+
+37
+00:02:24.162 --> 00:02:28.874
+Each goes forward with its five fold scores,
+their mean and standard deviation, and
+
+38
+00:02:28.874 --> 00:02:31.202
+nothing after this point selects a model.
+
+39
+00:02:33.602 --> 00:02:38.629
+Climb from today's model, promote only on a
+worthwhile gain, and then freeze the
+
+40
+00:02:38.629 --> 00:02:39.194
+champion.
+
+41
+00:02:39.644 --> 00:02:41.112
+See you in the next video.

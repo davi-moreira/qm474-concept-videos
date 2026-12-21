@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The one-standard-error heuristic nominates a depth · Notebook 11</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 11 · concept video 9 of 9</p>
+  <h1>The one-standard-error heuristic nominates a depth</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb11_decision_trees_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>Several depths score within a hair of the best one, so which do you nominate?</p><p>The course&#x27;s rule settles what happens after the nomination, but it leaves open how</p><p>to pick the nominee.</p><p>There are three honest options: the best mean, the deepest depth the readability cap</p><p>allows, and the one-standard-error heuristic.</p><p>Here is an illustrative curve: one cross-validation mean for each depth, from one to</p><p>eight.</p><p>Each bar is the spread across the five folds, not a confidence interval.</p><p>The highest mean stands out, but the best mean is optimistic: it won on these very</p><p>folds.</p><p>So the heuristic hangs a bar a little below the best.</p><p>Take the best depth&#x27;s standard deviation across the folds, and divide it by the</p><p>square root of five.</p><p>That&#x27;s its standard error, and the bar hangs one standard error below the best mean.</p><p>Now walk the depths, starting from the simplest.</p><p>The first few fall short of the bar.</p><p>Then one clears it: it&#x27;s the simplest depth whose mean is at least the best mean</p><p>minus one standard error.</p><p>That depth is the nominee, and on this curve it sits two steps shallower than the</p><p>best.</p><p>Why lean toward the simpler depth? Because the two possible mistakes cost different</p><p>amounts.</p><p>The best mean often points at a deeper tree than the data support, and that costs a</p><p>flowchart nobody can read aloud.</p><p>A nominee that&#x27;s a little too shallow costs almost nothing, because the next step</p><p>will expose a real loss.</p><p>And a nomination is not a verdict.</p><p>As with any nominee, it faces the depth you carry forward in the paired comparison,</p><p>on the same five folds.</p><p>It replaces that depth only on a worthwhile gain.</p><p>Treat the heuristic as a rule of thumb, not a test: its standard error assumes</p><p>independent folds, so it understates the uncertainty.</p><p>What would change the call?</p><p>A stakeholder who values accuracy over readability: then you nominate the best mean,</p><p>and let the paired comparison judge it.</p><p>Or a curve so flat that every depth sits within one standard error: then the</p><p>readability cap decides.</p><p>So the heuristic nominates, and the paired comparison decides.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

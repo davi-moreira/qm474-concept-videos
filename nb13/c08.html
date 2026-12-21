@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A leak that boosting builds on and cross-validation cannot catch · Notebook 13</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 13 · concept video 8 of 8</p>
+  <h1>A leak that boosting builds on and cross-validation cannot catch</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb13_gradient_boosting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>A HomeValue analyst adds one more column to the table: an appraisal recorded after</p><p>each sale.</p><p>The cross-validation score jumps, and nothing on the screen looks wrong.</p><p>Remember the relay: each analyst corrects a little of what the team still gets</p><p>wrong.</p><p>With the honest columns, the default boosted model&#x27;s five fold scores average zero</p><p>point seven nine zero.</p><p>Now the new column joins the table: it was built from the sale price itself, the</p><p>answer plus some noise.</p><p>Its correlation with the answer is zero point eight nine three: high, but not</p><p>suspiciously perfect.</p><p>The first few analysts lean on it, and most of the gap is gone at once.</p><p>Every later analyst is fitting the little the leak left over.</p><p>On the same five folds, the mean rises to zero point eight nine nine, and every fold</p><p>improves.</p><p>In the paired comparison, the interval corrected for fold overlap sits wholly above</p><p>even the large margin declared beforehand.</p><p>So it prints better by a worthwhile amount, robust across the band: the course&#x27;s own</p><p>decision rule would promote it.</p><p>Why doesn&#x27;t cross-validation object? A leak that slips in through a pipeline is</p><p>fixed by refitting inside each fold.</p><p>This one is a real column, sitting in every fold&#x27;s training rows and in its held-out</p><p>rows.</p><p>So each held-out score rewards the leak exactly as the training score does, and</p><p>nothing is miscomputed.</p><p>One clue shows up: the new column takes eighty-eight percent of the importance, and</p><p>median income, the honest model&#x27;s leading feature, drops to six percent.</p><p>That&#x27;s a smoke detector, not a verdict: one feature that suddenly dominates is a</p><p>suspect.</p><p>What settles it is a timeline: when does each column&#x27;s value become known?</p><p>HomeValue prices the home first; the sale comes later, and this appraisal later</p><p>still.</p><p>At pricing time the column doesn&#x27;t exist, and a model built around it has nothing to</p><p>lean on.</p><p>Would a random forest have caught this? No: it would lean on the column too.</p><p>The defense is the same for every model: find the leak before any model sees it.</p><p>A leak raises the score and wins the paired comparison; it doesn&#x27;t announce itself.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -679,6 +679,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c08.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c08_thumb.jpg"
  },
+ "11_decision_trees_c09": {
+  "nb": "nb11",
+  "title": "The one-standard-error heuristic nominates a depth",
+  "length": "2:34",
+  "anchor": "Nominate and Test a Classification Tree Depth",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb11/c09_thumb.jpg"
+ },
  "12_random_forests_importance_c01": {
   "nb": "nb12",
   "title": "Bagging: many trees, each on its own bootstrap sample",
@@ -807,6 +815,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c07.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c07_thumb.jpg"
  },
+ "13_gradient_boosting_c08": {
+  "nb": "nb13",
+  "title": "A leak that boosting builds on and cross-validation cannot catch",
+  "length": "2:33",
+  "anchor": "8. The Leakage Trap",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb13/c08_thumb.jpg"
+ },
  "14_model_selection_protocol_c01": {
   "nb": "nb14",
   "title": "The selection protocol: every rule written before any score",
@@ -822,6 +838,14 @@
   "anchor": "5.1 Every candidate on the same five folds",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c02_thumb.jpg"
+ },
+ "14_model_selection_protocol_c03": {
+  "nb": "nb14",
+  "title": "Climb from today's model, then freeze the champion",
+  "length": "2:44",
+  "anchor": "5.2 Climb the ladder",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c03_thumb.jpg"
  },
  "16_time_series_forecasting_c01": {
   "nb": "nb16",
@@ -839,6 +863,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c02_thumb.jpg"
  },
+ "16_time_series_forecasting_c03": {
+  "nb": "nb16",
+  "title": "Six forecasters on the same five origins: read the table row by row",
+  "length": "2:40",
+  "anchor": "Read the table row by row before reading the averages",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c03_thumb.jpg"
+ },
  "17_data_communication_poster_c01": {
   "nb": "nb17",
   "title": "Ninety seconds, three questions, six principles",
@@ -854,6 +886,22 @@
   "anchor": "4. Visualization Derives From Data",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c02_thumb.jpg"
+ },
+ "17_data_communication_poster_c03": {
+  "nb": "nb17",
+  "title": "Pies, 3D and the 1.7-point gap: lengths beat angles",
+  "length": "2:17",
+  "anchor": "4.5 Fewer Pie Charts",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c03_thumb.jpg"
+ },
+ "17_data_communication_poster_c04": {
+  "nb": "nb17",
+  "title": "The data-ink ratio: seven deletions, not one number lost",
+  "length": "2:41",
+  "anchor": "5. Less Is More: Separate Signal From Noise",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c04_thumb.jpg"
  },
  "18_competition_workflow_c01": {
   "nb": "nb18",
@@ -871,6 +919,14 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c02_thumb.jpg"
  },
+ "18_competition_workflow_c03": {
+  "nb": "nb18",
+  "title": "The pinball loss: a bill that charges each quantile for the wrong side, scaled to a typical move",
+  "length": "2:37",
+  "anchor": "3. The Score: Pinball Loss, Scaled to a Typical Move",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c03_thumb.jpg"
+ },
  "19_deep_learning_c01": {
   "nb": "nb19",
   "title": "Old math, new engine: why neural networks took off when they did",
@@ -886,5 +942,21 @@
   "anchor": "3. Neural Networks: Build Your Intuition",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c02.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c02_thumb.jpg"
+ },
+ "19_deep_learning_c03": {
+  "nb": "nb19",
+  "title": "The training loop: guess, measure, step downhill, repeat",
+  "length": "2:38",
+  "anchor": "4.3 Train the model",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c03.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c03_thumb.jpg"
+ },
+ "19_deep_learning_c04": {
+  "nb": "nb19",
+  "title": "Swap the optimizer: one pass of Adam against five of SGD",
+  "length": "2:19",
+  "anchor": "4.3b Swap the optimizer: Adam",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c04_thumb.jpg"
  }
 }

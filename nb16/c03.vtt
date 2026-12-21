@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.918
+Before a single error is computed, the state
+workforce planner writes down how the
+
+2
+00:00:05.918 --> 00:00:07.418
+forecasts will be judged.
+
+3
+00:00:07.868 --> 00:00:12.930
+The metric is the mean absolute error over the
+twelve forecast months, in thousands
+
+4
+00:00:12.930 --> 00:00:15.675
+of employees, the unit the
+legislature reads.
+
+5
+00:00:16.125 --> 00:00:21.601
+And the incumbent is the method she uses
+today, Seasonal-Naive: repeat last year's
+
+6
+00:00:21.601 --> 00:00:23.003
+value for each month.
+
+7
+00:00:24.603 --> 00:00:27.903
+Five challengers line up in order
+of operational burden.
+
+8
+00:00:28.353 --> 00:00:33.106
+Naive repeats the last month, and Drift
+extends the straight line from the first
+
+9
+00:00:33.106 --> 00:00:34.176
+month to the last.
+
+10
+00:00:34.626 --> 00:00:40.069
+Exponential smoothing, E T S in the table,
+carries a damped trend and a monthly
+
+11
+00:00:40.069 --> 00:00:43.308
+pattern, both re-weighted
+toward recent months.
+
+12
+00:00:43.758 --> 00:00:47.744
+SARIMA models this month's change from
+last month's and last year's.
+
+13
+00:00:48.194 --> 00:00:52.648
+And a Ridge regression predicts next month's
+change from the last twelve changes,
+
+14
+00:00:52.648 --> 00:00:54.572
+rolled forward one month at a time.
+
+15
+00:00:56.172 --> 00:01:01.263
+Every candidate now faces the same five
+origins, and you read the table row by row
+
+16
+00:01:01.263 --> 00:01:03.063
+before you read the averages.
+
+17
+00:01:03.513 --> 00:01:08.446
+The incumbent's error shrinks from three
+hundred two point six thousand at the first
+
+18
+00:01:08.446 --> 00:01:10.795
+origin to forty point seven at the last.
+
+19
+00:01:11.245 --> 00:01:16.264
+Repeating last year's level is exactly one
+year of growth behind, so its error is
+
+20
+00:01:16.264 --> 00:01:17.875
+roughly the year's growth.
+
+21
+00:01:18.325 --> 00:01:23.071
+That's large while retail was still
+growing, and small once hiring flattened.
+
+22
+00:01:24.671 --> 00:01:29.673
+Naive averages two hundred thirty-five point
+three and Drift one hundred ninety-six
+
+23
+00:01:29.673 --> 00:01:33.832
+point three, both worse than the
+incumbent's one hundred eighty-five.
+
+24
+00:01:34.282 --> 00:01:37.294
+Naive ignores the seasonal swing entirely.
+
+25
+00:01:37.744 --> 00:01:42.644
+Drift ignores it too, while extending the
+average slope of the whole history, which
+
+26
+00:01:42.644 --> 00:01:44.888
+no longer describes the recent decade.
+
+27
+00:01:46.488 --> 00:01:51.366
+The three models that learn both the trend and
+the seasonal pattern have much lower
+
+28
+00:01:51.366 --> 00:01:52.248
+average errors.
+
+29
+00:01:52.698 --> 00:01:57.968
+Seventy-one point one for exponential
+smoothing, sixty point two for SARIMA, and
+
+30
+00:01:57.968 --> 00:02:01.393
+fifty-three point seven for
+Ridge on lagged changes.
+
+31
+00:02:02.993 --> 00:02:04.762
+But notice the fourth origin.
+
+32
+00:02:05.212 --> 00:02:09.841
+All three did worse than Seasonal-Naive
+there: one hundred eleven, one hundred
+
+33
+00:02:09.841 --> 00:02:14.707
+thirty-seven point six and one hundred
+sixty-four point five, against ninety-eight
+
+34
+00:02:14.707 --> 00:02:15.360
+point nine.
+
+35
+00:02:15.810 --> 00:02:18.018
+The averages alone would hide that.
+
+36
+00:02:18.468 --> 00:02:23.532
+The standard deviations across origins run
+from eighteen point eight to one hundred
+
+37
+00:02:23.532 --> 00:02:27.436
+ten point six: one origin can look
+very different from the next.
+
+38
+00:02:29.636 --> 00:02:34.781
+So read a walk-forward table one origin at a
+time before you trust any average.
+
+39
+00:02:35.231 --> 00:02:36.700
+See you in the next video.
