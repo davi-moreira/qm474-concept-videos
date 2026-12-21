@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log returns: the market&#x27;s direction is noise, the size of its moves is not · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 7 of 9</p>
+  <h1>Log returns: the market&#x27;s direction is noise, the size of its moves is not</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The treasury officer of the state pension fund moves cash between bonds and stocks</p><p>every month.</p><p>The officer&#x27;s question: where will the S and P five hundred be a month from now?</p><p>And if nobody can say, how far could the market move?</p><p>For a stock index, forecasters model the daily log return, which is close to the</p><p>day&#x27;s percentage change.</p><p>It doesn&#x27;t depend on the index level: a one percent day is a one percent day near</p><p>twenty-seven hundred or near seven thousand.</p><p>And returns add up: the return over a week is simply the sum of its daily returns.</p><p>Over two thousand two hundred twenty trading days, the index rose from about two</p><p>thousand seven hundred to about seven thousand five hundred eighty.</p><p>Yet the average day added only zero point zero four seven percent.</p><p>The typical size of a day&#x27;s move, the standard deviation, is one point two zero five</p><p>percent: about twenty-five times the drift.</p><p>And fifty-four point five percent of the days were up.</p><p>Draw the daily returns like a seismograph, and you see something the price line</p><p>hides.</p><p>There are quiet stretches and turbulent stretches, and the turbulence arrives in</p><p>clusters, like weather.</p><p>The largest one-day fall was twelve point eight percent, and the largest rise was</p><p>nine point one percent.</p><p>Now the key question, answered with autocorrelation: how much one day&#x27;s value echoes</p><p>in the next day&#x27;s.</p><p>First, shout a day&#x27;s direction into the chamber.</p><p>The echo comes back faint, and it flips sign.</p><p>Minus zero point one four four, then plus zero point zero nine six, then three more</p><p>near zero.</p><p>The day&#x27;s direction says little about the next day&#x27;s.</p><p>Now shout the size of the day&#x27;s move, ignoring its sign.</p><p>This echo keeps ringing: zero point three five six, then zero point three nine six,</p><p>and five days on, still zero point three two.</p><p>A big move, in either direction, makes a big move the next day more likely.</p><p>That&#x27;s volatility clustering, and it&#x27;s the forecastable part of the stock market.</p><p>You might be wondering why a good model can&#x27;t find the pattern in direction.</p><p>If a reliable pattern existed, traders would trade on it until it disappeared.</p><p>Calm periods and turbulent periods, though, each last for a while.</p><p>So the data can answer the treasury officer&#x27;s second question: not which way the</p><p>market will move, but how far it could.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

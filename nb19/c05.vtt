@@ -1,0 +1,176 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.312
+The shape of your data, far more than how
+fashionable a method is, decides which
+
+2
+00:00:06.312 --> 00:00:07.640
+neural network fits.
+
+3
+00:00:08.090 --> 00:00:10.903
+Three families cover almost
+everything you'll meet.
+
+4
+00:00:12.503 --> 00:00:17.118
+First, the kind of data that lives happily in
+a spreadsheet, where each row is a
+
+5
+00:00:17.118 --> 00:00:18.329
+flat list of numbers.
+
+6
+00:00:18.779 --> 00:00:24.111
+That's the job of the plain stack of layers
+you just built, called a multilayer
+
+7
+00:00:24.111 --> 00:00:25.393
+perceptron, or MLP.
+
+8
+00:00:25.843 --> 00:00:31.227
+A perceptron is a single artificial neuron,
+and an MLP is simply many of them
+
+9
+00:00:31.227 --> 00:00:32.485
+stacked in layers.
+
+10
+00:00:32.935 --> 00:00:37.457
+It accepts any flat list of numbers, so
+it's the general-purpose option.
+
+11
+00:00:39.057 --> 00:00:45.173
+Second, images, and the family built for
+them: the convolutional network, or CNN.
+
+12
+00:00:45.623 --> 00:00:48.818
+It slides small pattern
+detectors across the picture.
+
+13
+00:00:49.268 --> 00:00:53.734
+So it can recognize a sleeve whether it
+sits dead center or in the corner.
+
+14
+00:00:54.184 --> 00:00:58.229
+That's why a CNN would comfortably beat the
+plain network you trained on the
+
+15
+00:00:58.229 --> 00:00:59.080
+clothing photos.
+
+16
+00:00:59.530 --> 00:01:04.747
+Product-photo tagging, medical-scan reading
+and self-driving-car vision all run on
+
+17
+00:01:04.747 --> 00:01:05.511
+this family.
+
+18
+00:01:07.111 --> 00:01:13.512
+Third, data that arrives in order, where
+position carries meaning: text, audio, and
+
+19
+00:01:13.512 --> 00:01:14.438
+time series.
+
+20
+00:01:14.888 --> 00:01:19.627
+A recurrent network feeds its own output back
+in as it steps through the sequence,
+
+21
+00:01:19.627 --> 00:01:21.477
+which gives it a form of memory.
+
+22
+00:01:21.927 --> 00:01:26.603
+The transformer is the modern member of this
+family, and it's the engine behind the
+
+23
+00:01:26.603 --> 00:01:27.561
+chatbots you use.
+
+24
+00:01:29.161 --> 00:01:34.046
+All three sit at the far, most flexible end of
+a curve you met at the start of this
+
+25
+00:01:34.046 --> 00:01:34.458
+course.
+
+26
+00:01:34.908 --> 00:01:39.837
+With enough data they can bend to fit
+almost any pattern, but the bill is
+
+27
+00:01:39.837 --> 00:01:43.145
+interpretability: a black box
+is hard to explain.
+
+28
+00:01:43.595 --> 00:01:48.072
+And a churn model your retention team can
+understand and trust is the one that
+
+29
+00:01:48.072 --> 00:01:49.392
+actually gets acted on.
+
+30
+00:01:50.992 --> 00:01:56.214
+So when TechCorp's VP of Strategy asks
+whether you should be using deep learning,
+
+31
+00:01:56.214 --> 00:01:58.470
+the grown-up answer is: it depends.
+
+32
+00:01:58.920 --> 00:02:02.373
+And for most tabular business
+data, the answer is no.
+
+33
+00:02:02.823 --> 00:02:08.249
+On typical medium-sized tables, benchmark
+studies still find tree ensembles ahead of
+
+34
+00:02:08.249 --> 00:02:09.283
+neural networks.
+
+35
+00:02:09.733 --> 00:02:12.933
+You wouldn't rent a freight truck to
+deliver a single envelope.
+
+36
+00:02:15.133 --> 00:02:19.754
+Match the network to the shape of your data,
+and prefer the simplest model that does
+
+37
+00:02:19.754 --> 00:02:20.194
+the job.
+
+38
+00:02:20.644 --> 00:02:22.113
+See you in the next video.

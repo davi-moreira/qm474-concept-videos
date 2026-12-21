@@ -1,0 +1,187 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.022
+The treasury officer of the state pension fund
+moves cash between bonds and stocks
+
+2
+00:00:06.022 --> 00:00:06.757
+every month.
+
+3
+00:00:07.207 --> 00:00:12.165
+The officer's question: where will the S and
+P five hundred be a month from now?
+
+4
+00:00:12.615 --> 00:00:15.882
+And if nobody can say, how far
+could the market move?
+
+5
+00:00:17.482 --> 00:00:22.326
+For a stock index, forecasters model the
+daily log return, which is close to the
+
+6
+00:00:22.326 --> 00:00:23.779
+day's percentage change.
+
+7
+00:00:24.229 --> 00:00:29.076
+It doesn't depend on the index level: a one
+percent day is a one percent day near
+
+8
+00:00:29.076 --> 00:00:31.709
+twenty-seven hundred or
+near seven thousand.
+
+9
+00:00:32.159 --> 00:00:37.637
+And returns add up: the return over a week is
+simply the sum of its daily returns.
+
+10
+00:00:39.237 --> 00:00:43.897
+Over two thousand two hundred twenty trading
+days, the index rose from about two
+
+11
+00:00:43.897 --> 00:00:47.799
+thousand seven hundred to about seven
+thousand five hundred eighty.
+
+12
+00:00:48.249 --> 00:00:52.656
+Yet the average day added only zero
+point zero four seven percent.
+
+13
+00:00:53.106 --> 00:00:58.871
+The typical size of a day's move, the standard
+deviation, is one point two zero five
+
+14
+00:00:58.871 --> 00:01:01.822
+percent: about twenty-five
+times the drift.
+
+15
+00:01:02.272 --> 00:01:05.299
+And fifty-four point five
+percent of the days were up.
+
+16
+00:01:06.899 --> 00:01:11.613
+Draw the daily returns like a seismograph,
+and you see something the price line
+
+17
+00:01:11.613 --> 00:01:12.013
+hides.
+
+18
+00:01:12.421 --> 00:01:17.097
+There are quiet stretches and turbulent
+stretches, and the turbulence arrives in
+
+19
+00:01:17.097 --> 00:01:18.441
+clusters, like weather.
+
+20
+00:01:18.891 --> 00:01:23.828
+The largest one-day fall was twelve point
+eight percent, and the largest rise was
+
+21
+00:01:23.828 --> 00:01:25.230
+nine point one percent.
+
+22
+00:01:26.830 --> 00:01:32.335
+Now the key question, answered with
+autocorrelation: how much one day's value echoes
+
+23
+00:01:32.335 --> 00:01:33.515
+in the next day's.
+
+24
+00:01:33.965 --> 00:01:36.913
+First, shout a day's
+direction into the chamber.
+
+25
+00:01:37.363 --> 00:01:40.409
+The echo comes back faint,
+and it flips sign.
+
+26
+00:01:40.859 --> 00:01:47.227
+Minus zero point one four four, then plus zero
+point zero nine six, then three more
+
+27
+00:01:47.227 --> 00:01:47.994
+near zero.
+
+28
+00:01:48.444 --> 00:01:51.358
+The day's direction says little
+about the next day's.
+
+29
+00:01:52.958 --> 00:01:56.484
+Now shout the size of the day's
+move, ignoring its sign.
+
+30
+00:01:56.934 --> 00:02:03.232
+This echo keeps ringing: zero point three five
+six, then zero point three nine six,
+
+31
+00:02:03.232 --> 00:02:06.646
+and five days on, still
+zero point three two.
+
+32
+00:02:07.096 --> 00:02:12.047
+A big move, in either direction, makes a
+big move the next day more likely.
+
+33
+00:02:12.497 --> 00:02:16.882
+That's volatility clustering, and it's the
+forecastable part of the stock market.
+
+34
+00:02:18.482 --> 00:02:22.709
+You might be wondering why a good model
+can't find the pattern in direction.
+
+35
+00:02:23.159 --> 00:02:27.821
+If a reliable pattern existed, traders would
+trade on it until it disappeared.
+
+36
+00:02:28.271 --> 00:02:32.305
+Calm periods and turbulent periods,
+though, each last for a while.
+
+37
+00:02:33.905 --> 00:02:38.770
+So the data can answer the treasury officer's
+second question: not which way the
+
+38
+00:02:38.770 --> 00:02:41.141
+market will move, but how far it could.
+
+39
+00:02:41.591 --> 00:02:43.059
+See you in the next video.

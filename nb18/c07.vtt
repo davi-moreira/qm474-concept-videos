@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.738
+At one calm origin, a half-width range beat
+the benchmark: zero point one five four
+
+2
+00:00:06.738 --> 00:00:09.780
+seven against zero point
+one seven two four.
+
+3
+00:00:10.230 --> 00:00:16.267
+The live round is also just one origin, so ask
+the backtest: how much of one week is
+
+4
+00:00:16.267 --> 00:00:16.667
+luck?
+
+5
+00:00:18.226 --> 00:00:23.244
+Here are the volatility challenger's paired
+gains at all one hundred four weekly
+
+6
+00:00:23.244 --> 00:00:24.875
+origins, oldest to latest.
+
+7
+00:00:25.325 --> 00:00:30.678
+A bar above zero is a week it beat the
+benchmark, and a bar below zero is a week it
+
+8
+00:00:30.678 --> 00:00:31.078
+lost.
+
+9
+00:00:31.451 --> 00:00:37.419
+Walk a spotlight along, one week at a time:
+sixty-three weeks won, forty-one lost.
+
+10
+00:00:37.869 --> 00:00:40.796
+That's sixty point six
+percent of single weeks.
+
+11
+00:00:42.396 --> 00:00:47.564
+So a method that's better on average still
+loses about two single weeks in five.
+
+12
+00:00:48.014 --> 00:00:51.830
+Land on one week only, and you could
+easily be looking at a loss.
+
+13
+00:00:53.830 --> 00:00:58.858
+Now average half a year of weeks: slide a
+twenty-six-week window along the same
+
+14
+00:00:58.858 --> 00:00:59.258
+strip.
+
+15
+00:00:59.690 --> 00:01:04.254
+Its average gain is above zero in
+sixty-one of the seventy-nine windows:
+
+16
+00:01:04.254 --> 00:01:06.283
+seventy-seven point two percent.
+
+17
+00:01:06.733 --> 00:01:10.143
+Averaging makes the method's
+advantage much easier to see.
+
+18
+00:01:10.593 --> 00:01:15.346
+But neighbouring windows share most of their
+weeks, so these aren't seventy-nine
+
+19
+00:01:15.346 --> 00:01:16.415
+independent tries.
+
+20
+00:01:18.015 --> 00:01:20.486
+The other two challengers
+move the same way.
+
+21
+00:01:20.936 --> 00:01:25.526
+The drift challenger goes from sixty-two
+point five percent of single weeks to
+
+22
+00:01:25.526 --> 00:01:27.938
+seventy-two point two percent of windows.
+
+23
+00:01:28.388 --> 00:01:33.324
+The empirical quantiles go from fifty-eight
+point seven to sixty-four point six.
+
+24
+00:01:34.924 --> 00:01:39.414
+The live round is a single origin:
+one week of five horizons.
+
+25
+00:01:39.864 --> 00:01:45.025
+Think of it as one more bar on this strip, and
+nobody knows yet which side of zero
+
+26
+00:01:45.025 --> 00:01:45.780
+it lands on.
+
+27
+00:01:46.230 --> 00:01:50.441
+So the method is what you control;
+one week is mostly luck.
+
+28
+00:01:52.441 --> 00:01:57.455
+The market's direction is mostly luck; the
+honesty of your range is skill.
+
+29
+00:01:57.905 --> 00:01:59.373
+See you in the next video.

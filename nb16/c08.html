@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can anything beat the random walk? An edge confined to one half-year · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 8 of 9</p>
+  <h1>Can anything beat the random walk? An edge confined to one half-year</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c09.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The treasury officer of the state pension fund asks where the S and P five hundred</p><p>will be a month from now.</p><p>The method to beat is the random walk: the best guess is today&#x27;s level, a forecast</p><p>of zero return.</p><p>Three challengers are declared first: Drift, an autoregression on returns, and a</p><p>Ridge regression on lagged returns.</p><p>Each forecasts from a hundred four weekly origins, scored by mean absolute error in</p><p>percentage points.</p><p>The officer&#x27;s rule is the familiar gate with two locks.</p><p>A mean gain above the base margin, and a lead in at least three of four half-year</p><p>blocks, including the most recent.</p><p>Every challenger beats the random walk on average: Drift&#x27;s mean gain, the largest,</p><p>is zero point zero nine seven.</p><p>But each gain&#x27;s standard deviation is four to seven times its mean, and each</p><p>challenger won only sixty-four or sixty-five of the hundred four origins.</p><p>Those similar win counts are the clue: all three lean toward a positive return.</p><p>The market mostly rose over these two years, so anything leaning upward won a little</p><p>more often than it lost.</p><p>The running totals climb in bursts and fall back in sell-offs.</p><p>And neighbouring windows overlap, so a hundred four origins carry far less</p><p>independent information than the count suggests.</p><p>So cut the window into four half-year blocks, as the rule requires.</p><p>Drift led by zero point two nine eight in one half-year in the middle, and by less</p><p>than the small margin in the other three.</p><p>Lock one stays shut: its mean gain sits a hair below the base margin.</p><p>Lock two stays shut: ahead in one block of four, and not in the most recent</p><p>half-year.</p><p>Small, base or large, no margin opens the gate.</p><p>About three quarters of Drift&#x27;s total gain was earned in a single half-year, and how</p><p>much weight that deserves is a judgment call.</p><p>The officer sizes a cash buffer against a fall, and a drift forecast leans the other</p><p>way, toward a rise.</p><p>When it&#x27;s wrong, it&#x27;s wrong exactly when the buffer matters, and the loss lands on</p><p>retirees through forced selling.</p><p>So the officer keeps the random walk, with the burden of proof on the bet.</p><p>Going further, a second opinion, not the course&#x27;s decision rule: the Diebold-Mariano</p><p>test for comparing two forecasters.</p><p>It agrees: Drift&#x27;s gain isn&#x27;t large next to how much the weekly differences bounce</p><p>around, and the rule written in advance still decides.</p><p>An edge confined to one half-year is a bet on a rising market, and nothing here</p><p>reads the market&#x27;s direction.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

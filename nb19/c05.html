@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match the network to the shape of the data · Notebook 19</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 19 · concept video 5 of 8</p>
+  <h1>Match the network to the shape of the data</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb19_deep_learning_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The shape of your data, far more than how fashionable a method is, decides which</p><p>neural network fits.</p><p>Three families cover almost everything you&#x27;ll meet.</p><p>First, the kind of data that lives happily in a spreadsheet, where each row is a</p><p>flat list of numbers.</p><p>That&#x27;s the job of the plain stack of layers you just built, called a multilayer</p><p>perceptron, or MLP.</p><p>A perceptron is a single artificial neuron, and an MLP is simply many of them</p><p>stacked in layers.</p><p>It accepts any flat list of numbers, so it&#x27;s the general-purpose option.</p><p>Second, images, and the family built for them: the convolutional network, or CNN.</p><p>It slides small pattern detectors across the picture.</p><p>So it can recognize a sleeve whether it sits dead center or in the corner.</p><p>That&#x27;s why a CNN would comfortably beat the plain network you trained on the</p><p>clothing photos.</p><p>Product-photo tagging, medical-scan reading and self-driving-car vision all run on</p><p>this family.</p><p>Third, data that arrives in order, where position carries meaning: text, audio, and</p><p>time series.</p><p>A recurrent network feeds its own output back in as it steps through the sequence,</p><p>which gives it a form of memory.</p><p>The transformer is the modern member of this family, and it&#x27;s the engine behind the</p><p>chatbots you use.</p><p>All three sit at the far, most flexible end of a curve you met at the start of this</p><p>course.</p><p>With enough data they can bend to fit almost any pattern, but the bill is</p><p>interpretability: a black box is hard to explain.</p><p>And a churn model your retention team can understand and trust is the one that</p><p>actually gets acted on.</p><p>So when TechCorp&#x27;s VP of Strategy asks whether you should be using deep learning,</p><p>the grown-up answer is: it depends.</p><p>And for most tabular business data, the answer is no.</p><p>On typical medium-sized tables, benchmark studies still find tree ensembles ahead of</p><p>neural networks.</p><p>You wouldn&#x27;t rent a freight truck to deliver a single envelope.</p><p>Match the network to the shape of your data, and prefer the simplest model that does</p><p>the job.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

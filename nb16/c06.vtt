@@ -1,0 +1,196 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.896
+The legislature asked the state workforce
+planner for a range, not just a line.
+
+2
+00:00:06.346 --> 00:00:11.412
+So every forecast gets a band: here, an
+eighty percent band for the next twelve
+
+3
+00:00:11.412 --> 00:00:11.861
+months.
+
+4
+00:00:13.461 --> 00:00:18.044
+Calibration comes first: an eighty percent
+band should contain the truth about
+
+5
+00:00:18.044 --> 00:00:19.630
+eighty percent of the time.
+
+6
+00:00:20.080 --> 00:00:25.552
+Sharpness comes second: among calibrated
+bands, the narrower one is more useful.
+
+7
+00:00:26.002 --> 00:00:31.121
+It's the check you ran on a probability, now
+run on a band, at the five walk-forward
+
+8
+00:00:31.121 --> 00:00:31.609
+origins.
+
+9
+00:00:33.209 --> 00:00:38.585
+The Seasonal-Naive band is a tunnel of constant
+width, set by the spread of the last
+
+10
+00:00:38.585 --> 00:00:40.889
+ten years of year-over-year changes.
+
+11
+00:00:41.339 --> 00:00:46.772
+Drop in what really happened: all sixty
+walk-forward months land inside, one hundred
+
+12
+00:00:46.772 --> 00:00:49.036
+percent against a target of eighty.
+
+13
+00:00:49.486 --> 00:00:54.785
+Only then read the width: eight hundred three
+to eight hundred forty-seven thousand
+
+14
+00:00:54.785 --> 00:00:56.445
+employees, at every month.
+
+15
+00:00:58.045 --> 00:01:03.725
+The SARIMA band flares like a trumpet, because
+uncertainty compounds month by month.
+
+16
+00:01:04.175 --> 00:01:08.675
+It starts about ninety-eight thousand wide and
+passes five hundred thousand by the
+
+17
+00:01:08.675 --> 00:01:09.443
+twelfth month.
+
+18
+00:01:09.893 --> 00:01:14.649
+It contains ninety-two percent of the months,
+falling to sixty-seven percent at the
+
+19
+00:01:14.649 --> 00:01:15.451
+fourth origin.
+
+20
+00:01:15.901 --> 00:01:20.917
+Both bands are above eighty percent, so
+neither is overconfident; both are
+
+21
+00:01:20.917 --> 00:01:21.798
+conservative.
+
+22
+00:01:22.248 --> 00:01:27.623
+The honest summary for the planner: her band
+is safe but very wide, the price of
+
+23
+00:01:27.623 --> 00:01:30.377
+modeling neither trend nor recent shocks.
+
+24
+00:01:31.977 --> 00:01:36.113
+You might be wondering why not use
+conformal prediction, with its guarantee.
+
+25
+00:01:36.563 --> 00:01:41.783
+That guarantee assumes any row could have
+been any other row, and a time series
+
+26
+00:01:41.783 --> 00:01:45.549
+breaks that on purpose: next
+month depends on this month.
+
+27
+00:01:45.999 --> 00:01:50.738
+So the walk-forward origins are the
+time-respecting stand-in for that guarantee.
+
+28
+00:01:52.338 --> 00:01:57.518
+Now the ceremony: the planner has committed
+to Seasonal-Naive and to its band.
+
+29
+00:01:57.968 --> 00:02:01.359
+The locked year opens once,
+for that model only.
+
+30
+00:02:01.809 --> 00:02:06.504
+All twelve months fall inside the band, and
+the error is forty-seven point one
+
+31
+00:02:06.504 --> 00:02:07.648
+thousand employees.
+
+32
+00:02:08.098 --> 00:02:12.895
+That's below the walk-forward mean of one
+hundred eighty-five, plus or minus
+
+33
+00:02:12.895 --> 00:02:17.123
+twenty-five, and the word below only
+describes: it decides nothing.
+
+34
+00:02:18.723 --> 00:02:21.986
+Read this as information, not vindication.
+
+35
+00:02:22.436 --> 00:02:27.281
+The locked year was a flat year, when
+repeating last year works best, just as the
+
+36
+00:02:27.281 --> 00:02:28.597
+last origin suggested.
+
+37
+00:02:29.047 --> 00:02:33.452
+So she reports it with the walk-forward
+range: in a growth year, the error would
+
+38
+00:02:33.452 --> 00:02:36.865
+look more like two hundred
+twenty-five to three hundred three.
+
+39
+00:02:37.315 --> 00:02:41.658
+And she does not reopen the comparison because
+the locked year happened to be kind.
+
+40
+00:02:43.258 --> 00:02:48.255
+Check a band for calibration first and
+sharpness second, then open the locked year
+
+41
+00:02:48.255 --> 00:02:50.022
+once and report what it says.
+
+42
+00:02:50.472 --> 00:02:51.941
+See you in the next video.

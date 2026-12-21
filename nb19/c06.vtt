@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.622
+At TechCorp, every new problem brings the same
+temptation: build a neural network.
+
+2
+00:00:07.072 --> 00:00:12.007
+So before anyone builds one, the team
+needs a way to decide, case by case.
+
+3
+00:00:12.457 --> 00:00:17.578
+Four questions, each asking whether the
+problem has what deep learning needs to
+
+4
+00:00:17.578 --> 00:00:19.069
+justify its extra cost.
+
+5
+00:00:20.669 --> 00:00:26.159
+Question one is data shape: a rich object,
+like an image, audio or a long text,
+
+6
+00:00:26.159 --> 00:00:28.035
+leans toward deep learning.
+
+7
+00:00:28.485 --> 00:00:32.486
+A tabular row leans toward the
+classical models you already know.
+
+8
+00:00:32.936 --> 00:00:38.562
+Question two is sample size: tens of
+thousands of labeled examples, or only a few
+
+9
+00:00:38.562 --> 00:00:39.534
+thousand rows.
+
+10
+00:00:39.984 --> 00:00:44.822
+Question three is the compute budget: can you
+afford several times the training and
+
+11
+00:00:44.822 --> 00:00:45.755
+prediction cost?
+
+12
+00:00:46.205 --> 00:00:51.568
+Question four is interpretability: does a
+stakeholder, a regulator or a customer
+
+13
+00:00:51.568 --> 00:00:53.646
+need each prediction explained?
+
+14
+00:00:55.246 --> 00:00:59.980
+The decision rule: you need a yes for deep
+learning on at least three of the four
+
+15
+00:00:59.980 --> 00:01:02.026
+before it's the right primary tool.
+
+16
+00:01:02.476 --> 00:01:05.262
+Fall short, and you start
+with a classical model.
+
+17
+00:01:05.712 --> 00:01:10.510
+It's a course rule of thumb, not a
+law: no study fixes that number.
+
+18
+00:01:12.110 --> 00:01:16.732
+So why three, and not two or four?
+That's a judgment call.
+
+19
+00:01:17.182 --> 00:01:21.108
+Each no is a separate cost that deep
+learning has to overcome.
+
+20
+00:01:21.558 --> 00:01:26.767
+One no can be paid for by strengths elsewhere:
+a large photo archive can justify a
+
+21
+00:01:26.767 --> 00:01:28.736
+model that's harder to explain.
+
+22
+00:01:30.336 --> 00:01:32.855
+Two costs together rarely pay off.
+
+23
+00:01:33.305 --> 00:01:38.348
+But demanding all four would turn away good
+uses, like routing a huge archive of
+
+24
+00:01:38.348 --> 00:01:41.500
+support tickets nobody needs
+explained one by one.
+
+25
+00:01:41.950 --> 00:01:46.782
+So the bar is three of four, with the burden
+of proof on deep learning: it's the
+
+26
+00:01:46.782 --> 00:01:49.682
+more expensive option to
+build, run and explain.
+
+27
+00:01:51.282 --> 00:01:55.400
+You might be wondering whether deep
+learning always loses on small tables.
+
+28
+00:01:55.850 --> 00:02:01.267
+Not always: question two is about a network
+trained from scratch on your own rows.
+
+29
+00:02:01.717 --> 00:02:06.661
+A newer family of models, pretrained on
+millions of synthetic tables, has beaten
+
+30
+00:02:06.661 --> 00:02:10.617
+tuned tree ensembles on small tables
+in its authors' benchmarks.
+
+31
+00:02:11.067 --> 00:02:16.392
+They're young, and they face the same test
+as every challenger: one more rung,
+
+32
+00:02:16.392 --> 00:02:18.782
+identical folds, a worthwhile gain.
+
+33
+00:02:20.382 --> 00:02:22.155
+Two things would move this bar.
+
+34
+00:02:22.605 --> 00:02:27.025
+A pretrained model that brings knowledge
+with it removes the sample-size cost.
+
+35
+00:02:27.475 --> 00:02:32.852
+And a regulator who makes an explanation
+mandatory for every decision turns question
+
+36
+00:02:32.852 --> 00:02:33.940
+four into a veto.
+
+37
+00:02:35.540 --> 00:02:40.476
+Three of four, with the burden on the
+expensive option: a rule of thumb you can
+
+38
+00:02:40.476 --> 00:02:41.601
+defend, or adjust.
+
+39
+00:02:42.051 --> 00:02:43.519
+See you in the next video.

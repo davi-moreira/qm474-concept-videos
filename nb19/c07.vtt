@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.165
+Two business cases have run through this whole
+course: MedScreen's tumor scans and
+
+2
+00:00:06.165 --> 00:00:07.740
+HomeValue's house prices.
+
+3
+00:00:08.190 --> 00:00:12.826
+Each already has a champion: a logistic
+regression and a random forest.
+
+4
+00:00:13.276 --> 00:00:17.102
+Now one more challenger steps
+up: a neural network.
+
+5
+00:00:18.702 --> 00:00:20.526
+It gets no special entrance.
+
+6
+00:00:20.976 --> 00:00:25.261
+The first split is the same, and the test
+rows stay locked until the one time
+
+7
+00:00:25.261 --> 00:00:27.208
+they're opened later in the course.
+
+8
+00:00:27.658 --> 00:00:32.586
+Champion and challenger are scored on the
+same five folds, drawn by one splitter.
+
+9
+00:00:33.036 --> 00:00:38.502
+And the margin was declared before any score:
+zero point zero one decides, with a
+
+10
+00:00:38.502 --> 00:00:41.066
+smaller and a larger margin as checks.
+
+11
+00:00:42.666 --> 00:00:47.945
+Start with MedScreen: the logistic
+regression's five fold scores sit tight near the
+
+12
+00:00:47.945 --> 00:00:50.552
+top, a mean of zero point nine nine four.
+
+13
+00:00:51.002 --> 00:00:56.365
+The network's five average zero point nine
+eight three, and one fold drops to zero
+
+14
+00:00:56.365 --> 00:00:59.570
+point nine five one: almost
+three times as jumpy.
+
+15
+00:01:00.020 --> 00:01:04.570
+But these numbers only describe: neither
+model gets an interval of its own.
+
+16
+00:01:06.170 --> 00:01:11.535
+The decision comes from the paired comparison:
+subtract fold by fold, and five gains
+
+17
+00:01:11.535 --> 00:01:12.812
+drop onto the ruler.
+
+18
+00:01:13.262 --> 00:01:16.564
+Their mean is minus zero
+point zero one one.
+
+19
+00:01:17.014 --> 00:01:22.552
+The interval around it, corrected for fold
+overlap, runs from minus zero point zero
+
+20
+00:01:22.552 --> 00:01:25.555
+four eight to plus zero
+point zero two seven.
+
+21
+00:01:27.155 --> 00:01:32.165
+Only one of the four outcomes promotes a
+challenger: the whole interval beyond the
+
+22
+00:01:32.165 --> 00:01:35.037
+right-hand line, better by a
+worthwhile amount.
+
+23
+00:01:35.487 --> 00:01:40.775
+This one reaches past the margin on both
+sides, so the outcome is unresolved, at
+
+24
+00:01:40.775 --> 00:01:42.427
+every margin in the band.
+
+25
+00:01:42.877 --> 00:01:47.793
+Unresolved means you apply the default you
+declared: the logistic regression keeps
+
+26
+00:01:47.793 --> 00:01:48.273
+the job.
+
+27
+00:01:49.873 --> 00:01:54.703
+HomeValue gives the network the most data in
+the course, more than sixteen thousand
+
+28
+00:01:54.703 --> 00:01:55.518
+training rows.
+
+29
+00:01:55.968 --> 00:02:01.384
+It still trails the forest on four of the five
+folds, once by zero point zero seven
+
+30
+00:02:01.384 --> 00:02:01.784
+three.
+
+31
+00:02:02.225 --> 00:02:08.244
+The mean gain is minus zero point zero two
+one; the interval, minus zero point zero
+
+32
+00:02:08.244 --> 00:02:11.507
+seven six to plus zero
+point zero three four.
+
+33
+00:02:13.107 --> 00:02:17.963
+You might be wondering why trailing on four
+folds out of five isn't a clear verdict.
+
+34
+00:02:18.413 --> 00:02:22.813
+The verdict reads the interval of the
+gain, not the count of fold wins.
+
+35
+00:02:23.263 --> 00:02:28.100
+One gain is far larger than the other four,
+and that spread, corrected for fold
+
+36
+00:02:28.100 --> 00:02:30.121
+overlap, makes the interval wide.
+
+37
+00:02:30.571 --> 00:02:35.613
+Unresolved again, and no margin in the band
+promotes the challenger: the forest
+
+38
+00:02:35.613 --> 00:02:36.507
+keeps the job.
+
+39
+00:02:38.107 --> 00:02:42.974
+That's the evidence for TechCorp's VP of
+Strategy: one more challenger, the same
+
+40
+00:02:42.974 --> 00:02:45.773
+rules, and nothing close to
+a worthwhile gain.
+
+41
+00:02:46.223 --> 00:02:47.691
+See you in the next video.

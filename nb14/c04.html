@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ceremony: refit, open the envelope once, read two lines · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 4 of 9</p>
+  <h1>The ceremony: refit, open the envelope once, read two lines</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>MedScreen&#x27;s review board has one question left: how well will this model do on</p><p>patients it has never seen?</p><p>And does that score clear the bar declared in advance?</p><p>During cross-validation, each of the five fold models learned from only four fifths</p><p>of the training patients.</p><p>None of them is the model that ships: they&#x27;re five slightly different models.</p><p>So the frozen champion is refit once, on all four hundred fifty-five training</p><p>patients.</p><p>It learns from a quarter more rows than any fold model, so its test score can land a</p><p>little above the cross-validation mean.</p><p>Now the sealed envelope opens, once: one hundred fourteen locked patients, one</p><p>prediction pass, one number.</p><p>The test ROC AUC is zero point nine nine nine three.</p><p>Read the first line: the score against the deployment bar of zero point nine five.</p><p>It clears the bar, so the model ships; a miss would mean no model approved under</p><p>this protocol.</p><p>The second line only describes.</p><p>Wrap the board&#x27;s margin around the cross-validation mean, and you get a band.</p><p>The test score landed INSIDE it, a little above the mean: close to what</p><p>cross-validation suggested.</p><p>That&#x27;s reassuring, but it is not proof that the model generalizes, and it never</p><p>re-picks the champion.</p><p>HomeValue&#x27;s CFO and the deployment council get the same ceremony.</p><p>The frozen forest is refit on every training block group, and its envelope opens</p><p>once.</p><p>The test R squared is about zero point eight zero, above the bar of zero point seven</p><p>five, so it ships.</p><p>It lands INSIDE the band, a little below the cross-validation mean, with a typical</p><p>miss of about fifty-one thousand eight hundred dollars.</p><p>Where does the bar come from? No statistical rule produces it.</p><p>A real board sets it from what the current process delivers, what the decision can</p><p>tolerate, and any minimum a regulator or client imposes.</p><p>It&#x27;s written before the envelope opens, because a bar chosen after seeing the score</p><p>describes that score instead of testing it.</p><p>And it&#x27;s a floor, not a target: clearing it means good enough to ship, not the best</p><p>model possible.</p><p>Each test set is now closed, and it will not reopen.</p><p>So read the two lines in order: the bar decides, and the band only describes.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

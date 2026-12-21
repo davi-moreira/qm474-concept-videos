@@ -1,0 +1,163 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.931
+Here's a tempting shortcut: skip the ladder,
+run every candidate through the test
+
+2
+00:00:05.931 --> 00:00:07.696
+set, and ship the best score.
+
+3
+00:00:08.146 --> 00:00:12.940
+It sounds thorough, so look at what it does
+to the number HomeValue's CFO would
+
+4
+00:00:12.940 --> 00:00:13.340
+read.
+
+5
+00:00:14.843 --> 00:00:19.958
+Here's an illustration, not the course's
+results: seven candidates of nearly equal
+
+6
+00:00:19.958 --> 00:00:20.358
+skill.
+
+7
+00:00:20.782 --> 00:00:25.214
+Each one's test score is its skill plus
+the luck of this one test sample.
+
+8
+00:00:25.664 --> 00:00:30.793
+Open the envelope for all seven, and one of
+them has to land on top, so it gets the
+
+9
+00:00:30.793 --> 00:00:31.193
+crown.
+
+10
+00:00:32.764 --> 00:00:36.815
+Now score the same seven on a fresh
+sample that none of them has met.
+
+11
+00:00:37.265 --> 00:00:41.344
+The luck is drawn again, and the crowned
+score slides back toward the pack.
+
+12
+00:00:41.794 --> 00:00:46.562
+It was chosen because it looked good on that
+one sample, so its winning score was
+
+13
+00:00:46.562 --> 00:00:47.209
+optimistic.
+
+14
+00:00:47.659 --> 00:00:52.085
+Research on model selection finds that this
+slide back is often substantial.
+
+15
+00:00:53.685 --> 00:00:59.020
+The moment a test score influences which
+model ships, the test set has done two
+
+16
+00:00:59.020 --> 00:01:01.113
+jobs: selection and evaluation.
+
+17
+00:01:01.563 --> 00:01:03.895
+And neither estimate is honest anymore.
+
+18
+00:01:04.345 --> 00:01:09.638
+So the discipline is binary: the ladder picks
+and freezes the champion, and the test
+
+19
+00:01:09.638 --> 00:01:11.969
+set scores that frozen champion once.
+
+20
+00:01:13.569 --> 00:01:18.059
+That's why HomeValue's tuned gradient
+boosting model doesn't enter the ceremony.
+
+21
+00:01:18.509 --> 00:01:23.618
+It had the highest cross-validation mean on the
+roster, but its gain over the forest
+
+22
+00:01:23.618 --> 00:01:26.416
+was unresolved, so the
+forest stayed champion.
+
+23
+00:01:26.866 --> 00:01:31.912
+If the CFO wants to bet on it, that's a
+legitimate business call, made explicitly
+
+24
+00:01:31.912 --> 00:01:33.033
+and on the record.
+
+25
+00:01:33.483 --> 00:01:38.397
+But the test set never settles that bet, and
+the model stays on the record as the
+
+26
+00:01:38.397 --> 00:01:41.430
+candidate for the next
+evaluation, not a fallback.
+
+27
+00:01:43.030 --> 00:01:46.045
+Now suppose a champion misses
+its deployment bar.
+
+28
+00:01:46.495 --> 00:01:52.140
+The answer is no model approved under this
+protocol: the champion keeps its name and
+
+29
+00:01:52.140 --> 00:01:53.350
+its failed status.
+
+30
+00:01:53.800 --> 00:01:58.163
+The runner-up isn't tested or shipped as a
+fallback, because that would be a second
+
+31
+00:01:58.163 --> 00:01:59.845
+selection round on the test set.
+
+32
+00:02:00.295 --> 00:02:03.522
+The package goes back without
+the runner-up stapled on.
+
+33
+00:02:05.122 --> 00:02:10.613
+The ladder picks, the test set scores one
+frozen champion once, and the two never
+
+34
+00:02:10.613 --> 00:02:11.013
+mix.
+
+35
+00:02:11.334 --> 00:02:12.802
+See you in the next video.

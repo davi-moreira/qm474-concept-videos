@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After launch: silent decay and front-door arrivals · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 7 of 9</p>
+  <h1>After launch: silent decay and front-door arrivals</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>After launch, MedScreen&#x27;s review board and HomeValue&#x27;s CFO will eventually ask: how</p><p>do I know the model is still working?</p><p>The model keeps predicting long after launch day, for new patients and new listings,</p><p>while the world keeps changing.</p><p>Think of it as a map drawn on launch day, while the ground beneath it shifts without</p><p>a sound: silent decay.</p><p>First, data drift: the inputs change, with the same column names but different</p><p>values.</p><p>MedScreen buys new microscopes that measure cell size slightly differently, or</p><p>inflation pushes HomeValue&#x27;s income numbers up.</p><p>The map&#x27;s ruler no longer matches the ground, and nobody tells the model.</p><p>Second, concept drift: the relationship between the inputs and the answer changes.</p><p>A neighborhood gentrifies, and a high income no longer means what it meant.</p><p>Or a new staining technique exposes a marker the model never trained on.</p><p>Same numbers, different meaning.</p><p>Third, population shift: the model is used on people or properties it was never</p><p>trained on.</p><p>Screening extends from women fifty and over to women forty and over, or HomeValue is</p><p>asked to price vacation rentals.</p><p>In all three, nothing crashes: predictions keep coming, quality slips, and only</p><p>monitoring catches it.</p><p>Sometimes change knocks at the front door instead: a new feature arrives, and</p><p>somebody tells you about it.</p><p>A new tissue-marker test, say, or a new census variable: a good problem, but the</p><p>response is still disciplined.</p><p>If it&#x27;s one more column on the same kind of row, refit the same model class with it.</p><p>Put it into production only if the paired comparison of new against deployed says</p><p>better by a worthwhile amount.</p><p>If it changes the kind of data, with new preprocessing or a different model family,</p><p>re-open the whole protocol.</p><p>That means a fresh roster, fresh cross-validation, a new champion memo, and a new</p><p>ceremony with a fresh test set.</p><p>Either way, three checks come first.</p><p>Could it be leaking, secretly carrying information about the answer?</p><p>Does it help by a worthwhile margin? If not, the deployed model stays.</p><p>And what happens in production when it&#x27;s missing? Decide before you ship.</p><p>So after launch, watch for the quiet changes, and make every announced one earn its</p><p>place.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

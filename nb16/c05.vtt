@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.828
+The state workforce planner is about to see
+whether exponential smoothing beats her
+
+2
+00:00:05.828 --> 00:00:08.271
+own method, repeating last year's numbers.
+
+3
+00:00:08.721 --> 00:00:13.961
+As always, the rule comes before the contest:
+before any score exists, she writes
+
+4
+00:00:13.961 --> 00:00:16.225
+down exactly when she would switch.
+
+5
+00:00:17.825 --> 00:00:22.885
+First, a margin band in the error's own
+units: twelve thousand five hundred
+
+6
+00:00:22.885 --> 00:00:27.877
+employees is small, twenty-five thousand
+is base, fifty thousand is large.
+
+7
+00:00:28.327 --> 00:00:33.695
+The base margin decides; the other two only
+show whether the decision would change.
+
+8
+00:00:35.295 --> 00:00:39.800
+Then the switching rule: a gate with
+two locks, and both must open.
+
+9
+00:00:40.250 --> 00:00:45.839
+Lock one: the challenger's mean gain, the
+incumbent's error minus its own, averaged
+
+10
+00:00:45.839 --> 00:00:49.273
+over the five origins, must
+exceed the base margin.
+
+11
+00:00:49.723 --> 00:00:54.139
+Lock two: that gain can't be confined
+to one stretch of history.
+
+12
+00:00:54.589 --> 00:00:59.308
+The challenger must lead by more than the
+small margin in most of the five forecast
+
+13
+00:00:59.308 --> 00:01:01.411
+years, including the most recent one.
+
+14
+00:01:03.011 --> 00:01:07.534
+How strict to make the rule is a judgment
+call, resting on who pays for each
+
+15
+00:01:07.534 --> 00:01:08.010
+mistake.
+
+16
+00:01:08.460 --> 00:01:13.524
+Switching is expensive and slow to undo:
+she re-explains the forecast to the
+
+17
+00:01:13.524 --> 00:01:17.189
+legislature, retrains staff, and
+risks her credibility.
+
+18
+00:01:17.639 --> 00:01:22.441
+Next year's forecast will be judged in today's
+economy, so the burden of proof sits
+
+19
+00:01:22.441 --> 00:01:23.483
+on the challenger.
+
+20
+00:01:25.083 --> 00:01:28.059
+Now, and only now, the scores arrive.
+
+21
+00:01:28.509 --> 00:01:33.332
+Lock one opens easily: a mean gain of one
+hundred thirteen point nine thousand
+
+22
+00:01:33.332 --> 00:01:36.856
+employees, against a base margin
+of twenty-five thousand.
+
+23
+00:01:37.306 --> 00:01:42.745
+Lock two stays shut: exponential smoothing led
+in three of the five years, but all
+
+24
+00:01:42.745 --> 00:01:44.536
+three are the growth years.
+
+25
+00:01:44.986 --> 00:01:49.740
+It trailed in the two most recent years, and
+lost the most recent one by eighteen
+
+26
+00:01:49.740 --> 00:01:50.973
+point eight thousand.
+
+27
+00:01:52.573 --> 00:01:58.575
+Turn the margin to small, then to large, and
+nothing changes: lock two never opens.
+
+28
+00:01:59.025 --> 00:02:03.767
+The decision is robust across the band, so
+the planner keeps Seasonal-Naive.
+
+29
+00:02:05.767 --> 00:02:09.124
+Picture a planner who had written
+down only the first lock.
+
+30
+00:02:09.574 --> 00:02:14.295
+That gate swings open, and that planner
+walks into next year's forecast with a
+
+31
+00:02:14.295 --> 00:02:16.474
+method that lost the last two years.
+
+32
+00:02:16.924 --> 00:02:21.942
+That's why the rule, recency condition
+included, is written before the scores are
+
+33
+00:02:21.942 --> 00:02:23.367
+seen, not chosen after.
+
+34
+00:02:24.967 --> 00:02:30.374
+Her champion statement has four parts: the
+champion, Seasonal-Naive; the evidence,
+
+35
+00:02:30.374 --> 00:02:35.385
+described rather than certified; the
+checks; and what would change her mind.
+
+36
+00:02:35.835 --> 00:02:41.040
+That last part is concrete: a lead for
+exponential smoothing in the newest year, on
+
+37
+00:02:41.040 --> 00:02:43.925
+top of its mean gain, would
+switch the method.
+
+38
+00:02:45.525 --> 00:02:49.958
+A big average isn't enough: the challenger
+has to lead where you're about to
+
+39
+00:02:49.958 --> 00:02:50.483
+forecast.
+
+40
+00:02:50.933 --> 00:02:52.402
+See you in the next video.

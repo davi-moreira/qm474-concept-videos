@@ -1,0 +1,180 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.741
+The treasury officer will hold cash against
+your range, and a low score can come
+
+2
+00:00:05.741 --> 00:00:06.926
+from a lucky center.
+
+3
+00:00:07.376 --> 00:00:11.725
+So before you choose a forecaster, check
+that its bands are calibrated.
+
+4
+00:00:13.325 --> 00:00:17.210
+Picture each band as a net hung
+across the stream of outcomes.
+
+5
+00:00:17.660 --> 00:00:22.542
+The wide net, from the tenth percentile to the
+ninetieth, should catch about eight
+
+6
+00:00:22.542 --> 00:00:23.494
+outcomes in ten.
+
+7
+00:00:23.944 --> 00:00:29.144
+The narrow net, from the twenty-fifth to the
+seventy-fifth, should catch about half.
+
+8
+00:00:30.744 --> 00:00:32.971
+Why not shrink the net and look sharper?
+
+9
+00:00:33.421 --> 00:00:37.705
+Because a band that is too narrow loses more
+in the tails than it gains in the
+
+10
+00:00:37.705 --> 00:00:38.105
+middle.
+
+11
+00:00:38.539 --> 00:00:42.349
+It's overconfident: sharp, but
+leaking at both edges.
+
+12
+00:00:43.949 --> 00:00:49.363
+Now the real backtest: one hundred four weekly
+origins, and a pair of nets at each
+
+13
+00:00:49.363 --> 00:00:50.485
+of five horizons.
+
+14
+00:00:50.935 --> 00:00:56.145
+The benchmark's wide net catches eighty-two,
+eighty-nine, eighty-eight, ninety and
+
+15
+00:00:56.145 --> 00:00:57.416
+eighty-nine of them.
+
+16
+00:00:57.866 --> 00:01:02.357
+That's seventy-nine to eighty-seven
+percent, against a target of eighty.
+
+17
+00:01:03.957 --> 00:01:08.947
+If anything, the nets are slightly roomy at
+the longer horizons: moves over several
+
+18
+00:01:08.947 --> 00:01:13.035
+weeks were smaller than the benchmark's
+one-year volatility implied.
+
+19
+00:01:13.485 --> 00:01:18.175
+The few outcomes that escaped the benchmark's
+net there were mostly above it, the
+
+20
+00:01:18.175 --> 00:01:21.417
+mark of a rising market against a
+band centered at zero.
+
+21
+00:01:23.017 --> 00:01:27.566
+The volatility challenger catches eighty-one
+to eighty-eight percent, the drift
+
+22
+00:01:27.566 --> 00:01:32.231
+challenger eighty-one to eighty-nine, and the
+empirical quantiles seventy-nine to
+
+23
+00:01:32.231 --> 00:01:32.864
+eighty-six.
+
+24
+00:01:33.314 --> 00:01:37.600
+All four are close to calibrated, and
+beyond the one-day horizon none is
+
+25
+00:01:37.600 --> 00:01:40.100
+overconfident at the eighty percent level.
+
+26
+00:01:41.700 --> 00:01:44.673
+Now the narrow net, with a
+target of one half.
+
+27
+00:01:45.123 --> 00:01:49.804
+At every horizon, the volatility challenger
+sits closer to that target than the
+
+28
+00:01:49.804 --> 00:01:50.396
+benchmark.
+
+29
+00:01:50.846 --> 00:01:55.218
+The empirical quantiles sit just
+below it at one and five days.
+
+30
+00:01:56.818 --> 00:02:00.106
+You might be wondering how
+close is close enough.
+
+31
+00:02:00.556 --> 00:02:05.340
+Even with independent origins, a coverage
+share would carry a standard error of
+
+32
+00:02:05.340 --> 00:02:08.670
+about four points at eighty
+percent, and five at fifty.
+
+33
+00:02:09.120 --> 00:02:12.770
+The windows overlap, so the real
+uncertainty is larger.
+
+34
+00:02:13.220 --> 00:02:18.040
+A few points of difference are within noise:
+nothing here disqualifies a model, so
+
+35
+00:02:18.040 --> 00:02:21.625
+the decision falls to the rule you
+wrote before the backtest.
+
+36
+00:02:23.225 --> 00:02:28.745
+Calibration first, sharpness second: a net
+has to catch what it promises before
+
+37
+00:02:28.745 --> 00:02:30.282
+narrow counts as good.
+
+38
+00:02:30.732 --> 00:02:32.200
+See you in the next video.

@@ -1,0 +1,197 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.838
+The treasury officer of the state pension fund
+asks where the S and P five hundred
+
+2
+00:00:05.838 --> 00:00:07.313
+will be a month from now.
+
+3
+00:00:07.763 --> 00:00:13.207
+The method to beat is the random walk: the
+best guess is today's level, a forecast
+
+4
+00:00:13.207 --> 00:00:14.203
+of zero return.
+
+5
+00:00:15.803 --> 00:00:21.061
+Three challengers are declared first: Drift,
+an autoregression on returns, and a
+
+6
+00:00:21.061 --> 00:00:23.361
+Ridge regression on lagged returns.
+
+7
+00:00:23.811 --> 00:00:28.926
+Each forecasts from a hundred four weekly
+origins, scored by mean absolute error in
+
+8
+00:00:28.926 --> 00:00:30.035
+percentage points.
+
+9
+00:00:30.485 --> 00:00:33.916
+The officer's rule is the
+familiar gate with two locks.
+
+10
+00:00:34.366 --> 00:00:39.263
+A mean gain above the base margin, and a lead
+in at least three of four half-year
+
+11
+00:00:39.263 --> 00:00:41.318
+blocks, including the most recent.
+
+12
+00:00:42.918 --> 00:00:48.300
+Every challenger beats the random walk on
+average: Drift's mean gain, the largest,
+
+13
+00:00:48.300 --> 00:00:50.269
+is zero point zero nine seven.
+
+14
+00:00:50.719 --> 00:00:55.580
+But each gain's standard deviation is four
+to seven times its mean, and each
+
+15
+00:00:55.580 --> 00:01:00.249
+challenger won only sixty-four or
+sixty-five of the hundred four origins.
+
+16
+00:01:01.849 --> 00:01:07.033
+Those similar win counts are the clue: all
+three lean toward a positive return.
+
+17
+00:01:07.483 --> 00:01:12.726
+The market mostly rose over these two years, so
+anything leaning upward won a little
+
+18
+00:01:12.726 --> 00:01:14.224
+more often than it lost.
+
+19
+00:01:14.674 --> 00:01:18.503
+The running totals climb in bursts
+and fall back in sell-offs.
+
+20
+00:01:18.953 --> 00:01:23.854
+And neighbouring windows overlap, so a
+hundred four origins carry far less
+
+21
+00:01:23.854 --> 00:01:27.033
+independent information than
+the count suggests.
+
+22
+00:01:28.633 --> 00:01:32.878
+So cut the window into four half-year
+blocks, as the rule requires.
+
+23
+00:01:33.328 --> 00:01:38.105
+Drift led by zero point two nine eight in one
+half-year in the middle, and by less
+
+24
+00:01:38.105 --> 00:01:40.493
+than the small margin in the other three.
+
+25
+00:01:40.943 --> 00:01:45.711
+Lock one stays shut: its mean gain sits
+a hair below the base margin.
+
+26
+00:01:46.161 --> 00:01:51.081
+Lock two stays shut: ahead in one block of
+four, and not in the most recent
+
+27
+00:01:51.081 --> 00:01:51.737
+half-year.
+
+28
+00:01:52.187 --> 00:01:55.978
+Small, base or large, no
+margin opens the gate.
+
+29
+00:01:57.578 --> 00:02:02.351
+About three quarters of Drift's total gain was
+earned in a single half-year, and how
+
+30
+00:02:02.351 --> 00:02:04.908
+much weight that deserves
+is a judgment call.
+
+31
+00:02:05.358 --> 00:02:10.689
+The officer sizes a cash buffer against a fall,
+and a drift forecast leans the other
+
+32
+00:02:10.689 --> 00:02:11.895
+way, toward a rise.
+
+33
+00:02:12.345 --> 00:02:17.259
+When it's wrong, it's wrong exactly when the
+buffer matters, and the loss lands on
+
+34
+00:02:17.259 --> 00:02:19.176
+retirees through forced selling.
+
+35
+00:02:19.626 --> 00:02:23.742
+So the officer keeps the random walk, with
+the burden of proof on the bet.
+
+36
+00:02:25.342 --> 00:02:30.903
+Going further, a second opinion, not the
+course's decision rule: the Diebold-Mariano
+
+37
+00:02:30.903 --> 00:02:33.220
+test for comparing two forecasters.
+
+38
+00:02:33.670 --> 00:02:38.688
+It agrees: Drift's gain isn't large next to
+how much the weekly differences bounce
+
+39
+00:02:38.688 --> 00:02:41.992
+around, and the rule written in
+advance still decides.
+
+40
+00:02:43.592 --> 00:02:48.389
+An edge confined to one half-year is a bet
+on a rising market, and nothing here
+
+41
+00:02:48.389 --> 00:02:50.150
+reads the market's direction.
+
+42
+00:02:50.600 --> 00:02:52.069
+See you in the next video.

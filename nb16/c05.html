@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A rule written first: a big average is not enough · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 5 of 9</p>
+  <h1>A rule written first: a big average is not enough</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The state workforce planner is about to see whether exponential smoothing beats her</p><p>own method, repeating last year&#x27;s numbers.</p><p>As always, the rule comes before the contest: before any score exists, she writes</p><p>down exactly when she would switch.</p><p>First, a margin band in the error&#x27;s own units: twelve thousand five hundred</p><p>employees is small, twenty-five thousand is base, fifty thousand is large.</p><p>The base margin decides; the other two only show whether the decision would change.</p><p>Then the switching rule: a gate with two locks, and both must open.</p><p>Lock one: the challenger&#x27;s mean gain, the incumbent&#x27;s error minus its own, averaged</p><p>over the five origins, must exceed the base margin.</p><p>Lock two: that gain can&#x27;t be confined to one stretch of history.</p><p>The challenger must lead by more than the small margin in most of the five forecast</p><p>years, including the most recent one.</p><p>How strict to make the rule is a judgment call, resting on who pays for each</p><p>mistake.</p><p>Switching is expensive and slow to undo: she re-explains the forecast to the</p><p>legislature, retrains staff, and risks her credibility.</p><p>Next year&#x27;s forecast will be judged in today&#x27;s economy, so the burden of proof sits</p><p>on the challenger.</p><p>Now, and only now, the scores arrive.</p><p>Lock one opens easily: a mean gain of one hundred thirteen point nine thousand</p><p>employees, against a base margin of twenty-five thousand.</p><p>Lock two stays shut: exponential smoothing led in three of the five years, but all</p><p>three are the growth years.</p><p>It trailed in the two most recent years, and lost the most recent one by eighteen</p><p>point eight thousand.</p><p>Turn the margin to small, then to large, and nothing changes: lock two never opens.</p><p>The decision is robust across the band, so the planner keeps Seasonal-Naive.</p><p>Picture a planner who had written down only the first lock.</p><p>That gate swings open, and that planner walks into next year&#x27;s forecast with a</p><p>method that lost the last two years.</p><p>That&#x27;s why the rule, recency condition included, is written before the scores are</p><p>seen, not chosen after.</p><p>Her champion statement has four parts: the champion, Seasonal-Naive; the evidence,</p><p>described rather than certified; the checks; and what would change her mind.</p><p>That last part is concrete: a lead for exponential smoothing in the newest year, on</p><p>top of its mean gain, would switch the method.</p><p>A big average isn&#x27;t enough: the challenger has to lead where you&#x27;re about to</p><p>forecast.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INSIDE, ABOVE, BELOW: a playbook for each, and a spent test set · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 6 of 9</p>
+  <h1>INSIDE, ABOVE, BELOW: a playbook for each, and a spent test set</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Every ceremony prints two lines: the deployment bar decides, and one word describes:</p><p>INSIDE, ABOVE or BELOW.</p><p>Each word comes with a short playbook, and none of them ever re-picks the champion.</p><p>Both MedScreen&#x27;s and HomeValue&#x27;s test scores landed INSIDE the band, close to what</p><p>cross-validation suggested.</p><p>INSIDE with a cleared bar means ship, and record four things in the deployment memo.</p><p>The model and its settings, the champion statement with its evidence, the test score</p><p>against the bar, and the retrain triggers.</p><p>Read INSIDE as the absence of a nasty surprise, not as proof that the model will</p><p>generalize.</p><p>Suppose the score had landed ABOVE the band instead.</p><p>A modest gap is unremarkable, since the shipped model learned from a quarter more</p><p>rows: ship if the bar is cleared, and document the gap.</p><p>A large gap, several margins wide, deserves a look before you deploy.</p><p>The suspects: an easy test draw, something holding the cross-validation scores down,</p><p>or a data-quality issue in the training rows.</p><p>Document the investigation, and never fix a large ABOVE by switching models.</p><p>Now suppose it had landed BELOW: that&#x27;s the ceremony&#x27;s warning light.</p><p>If the score also misses the bar, no model is approved under this protocol: no</p><p>deployment, and no runner-up.</p><p>Even with the bar cleared, you diagnose before you ship.</p><p>First, leakage: a step fitted outside the folds; fix the pipeline, re-run the</p><p>protocol, and open a new held-out test set.</p><p>Second, distribution shift: compare training and test rows feature by feature,</p><p>refresh the development data, and never retrain on the test set.</p><p>Third, too little signal in the training data: the fix is more data, not a different</p><p>model.</p><p>Here&#x27;s the hardest rule: opening the test set once spends its credibility, whatever</p><p>the result.</p><p>After a fix, a second score needs a new test set held out from the start; reusing</p><p>the old one makes it a validation set.</p><p>In professional practice, teams keep a gold test set sealed from the start, and a</p><p>monitoring slice sampled fresh from production, never used for selection.</p><p>The bar decides, the word tells you what to record or look into, and the champion</p><p>keeps its chair.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.090
+The HomeValue CFO asks how sure you are, and
+so does every judge at the research
+
+2
+00:00:06.090 --> 00:00:06.790
+conference.
+
+3
+00:00:07.240 --> 00:00:11.635
+A judge who knows predictive analytics
+checks five things on your poster before
+
+4
+00:00:11.635 --> 00:00:12.748
+trusting any number.
+
+5
+00:00:14.348 --> 00:00:20.170
+First, the model is named in plain words, like
+random forest, so nobody has to guess
+
+6
+00:00:20.170 --> 00:00:20.932
+the method.
+
+7
+00:00:21.382 --> 00:00:26.683
+Second, the headline metric comes with its
+fold spread, and third, the top three to
+
+8
+00:00:26.683 --> 00:00:29.493
+five features sit in a
+horizontal bar chart.
+
+9
+00:00:29.943 --> 00:00:34.290
+Fourth, every axis is labeled, with
+the labels right on the chart.
+
+10
+00:00:34.740 --> 00:00:39.817
+And fifth, the train-test split is drawn as a
+picture: judges look for it the way an
+
+11
+00:00:39.817 --> 00:00:42.234
+auditor looks for the independence note.
+
+12
+00:00:43.834 --> 00:00:45.555
+Look closer at the second one.
+
+13
+00:00:46.005 --> 00:00:51.034
+A lone zero point eight seven, with nothing
+beside it, reads as overclaiming.
+
+14
+00:00:51.484 --> 00:00:56.628
+Write it as the mean of five cross-validation
+folds, with a standard deviation of
+
+15
+00:00:56.628 --> 00:00:59.803
+zero point zero one, and it
+reads as careful work.
+
+16
+00:01:01.403 --> 00:01:06.402
+You might be tempted to wrap a ninety-five
+percent interval around that one model's
+
+17
+00:01:06.402 --> 00:01:06.802
+score.
+
+18
+00:01:07.213 --> 00:01:12.074
+Don't: the folds share training rows, so
+that interval comes out too narrow.
+
+19
+00:01:12.524 --> 00:01:15.536
+It also answers a question
+no stakeholder asks.
+
+20
+00:01:15.986 --> 00:01:20.990
+The one interval that belongs on your poster
+goes around a gain, not around a score.
+
+21
+00:01:22.590 --> 00:01:25.771
+So here's the picture for each
+model: a dot strip.
+
+22
+00:01:26.221 --> 00:01:31.309
+One row per model, five dots for its five
+fold scores, and a tick at the mean.
+
+23
+00:01:31.759 --> 00:01:37.115
+This one is HomeValue's: today's linear
+regression averages about zero point six
+
+24
+00:01:37.115 --> 00:01:40.596
+zero, the random forest about
+zero point eight zero.
+
+25
+00:01:41.046 --> 00:01:46.500
+Each model's dots sit in a narrow band, and
+the forest and the boosting model sit
+
+26
+00:01:46.500 --> 00:01:49.126
+far above the regression on every fold.
+
+27
+00:01:49.576 --> 00:01:54.023
+Dots show the spread directly, where
+error bars invite misreadings.
+
+28
+00:01:55.623 --> 00:01:57.902
+But the strip also sets a trap.
+
+29
+00:01:58.352 --> 00:02:03.432
+The tuned boosting model beats the forest on
+all five folds, by about zero point
+
+30
+00:02:03.432 --> 00:02:05.083
+zero one eight on average.
+
+31
+00:02:05.533 --> 00:02:10.924
+Yet against the CFO's margin of zero point zero
+one, the paired comparison, with its
+
+32
+00:02:10.924 --> 00:02:14.583
+interval corrected for fold
+overlap, is still unresolved.
+
+33
+00:02:15.033 --> 00:02:19.008
+Winning every fold isn't a
+verdict, so the forest stays.
+
+34
+00:02:21.208 --> 00:02:26.333
+The strip describes each model, and the
+paired-gain chart decides, so put both on
+
+35
+00:02:26.333 --> 00:02:28.168
+your poster, the strip first.
+
+36
+00:02:28.618 --> 00:02:30.086
+See you in the next video.

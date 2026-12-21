@@ -1,0 +1,180 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.347
+After launch, MedScreen's review board and
+HomeValue's CFO will eventually ask: how
+
+2
+00:00:06.347 --> 00:00:08.730
+do I know the model is still working?
+
+3
+00:00:09.180 --> 00:00:14.181
+The model keeps predicting long after launch
+day, for new patients and new listings,
+
+4
+00:00:14.181 --> 00:00:16.027
+while the world keeps changing.
+
+5
+00:00:16.477 --> 00:00:21.842
+Think of it as a map drawn on launch day, while
+the ground beneath it shifts without
+
+6
+00:00:21.842 --> 00:00:23.247
+a sound: silent decay.
+
+7
+00:00:24.847 --> 00:00:30.272
+First, data drift: the inputs change, with
+the same column names but different
+
+8
+00:00:30.272 --> 00:00:30.759
+values.
+
+9
+00:00:31.209 --> 00:00:36.247
+MedScreen buys new microscopes that measure
+cell size slightly differently, or
+
+10
+00:00:36.247 --> 00:00:39.282
+inflation pushes HomeValue's
+income numbers up.
+
+11
+00:00:39.732 --> 00:00:44.045
+The map's ruler no longer matches the
+ground, and nobody tells the model.
+
+12
+00:00:45.645 --> 00:00:51.268
+Second, concept drift: the relationship
+between the inputs and the answer changes.
+
+13
+00:00:51.718 --> 00:00:56.029
+A neighborhood gentrifies, and a high
+income no longer means what it meant.
+
+14
+00:00:56.479 --> 00:01:01.439
+Or a new staining technique exposes a
+marker the model never trained on.
+
+15
+00:01:01.889 --> 00:01:03.894
+Same numbers, different meaning.
+
+16
+00:01:05.494 --> 00:01:11.182
+Third, population shift: the model is used
+on people or properties it was never
+
+17
+00:01:11.182 --> 00:01:11.974
+trained on.
+
+18
+00:01:12.424 --> 00:01:17.755
+Screening extends from women fifty and over to
+women forty and over, or HomeValue is
+
+19
+00:01:17.755 --> 00:01:19.786
+asked to price vacation rentals.
+
+20
+00:01:20.236 --> 00:01:25.732
+In all three, nothing crashes: predictions
+keep coming, quality slips, and only
+
+21
+00:01:25.732 --> 00:01:27.262
+monitoring catches it.
+
+22
+00:01:28.862 --> 00:01:33.354
+Sometimes change knocks at the front door
+instead: a new feature arrives, and
+
+23
+00:01:33.354 --> 00:01:34.987
+somebody tells you about it.
+
+24
+00:01:35.437 --> 00:01:40.418
+A new tissue-marker test, say, or a new
+census variable: a good problem, but the
+
+25
+00:01:40.418 --> 00:01:42.286
+response is still disciplined.
+
+26
+00:01:43.886 --> 00:01:48.998
+If it's one more column on the same kind of
+row, refit the same model class with it.
+
+27
+00:01:49.448 --> 00:01:54.443
+Put it into production only if the paired
+comparison of new against deployed says
+
+28
+00:01:54.443 --> 00:01:56.293
+better by a worthwhile amount.
+
+29
+00:01:56.743 --> 00:02:01.823
+If it changes the kind of data, with new
+preprocessing or a different model family,
+
+30
+00:02:01.823 --> 00:02:03.476
+re-open the whole protocol.
+
+31
+00:02:03.926 --> 00:02:09.331
+That means a fresh roster, fresh
+cross-validation, a new champion memo, and a new
+
+32
+00:02:09.331 --> 00:02:11.399
+ceremony with a fresh test set.
+
+33
+00:02:12.999 --> 00:02:15.285
+Either way, three checks come first.
+
+34
+00:02:15.735 --> 00:02:19.450
+Could it be leaking, secretly carrying
+information about the answer?
+
+35
+00:02:19.900 --> 00:02:24.677
+Does it help by a worthwhile margin? If
+not, the deployed model stays.
+
+36
+00:02:25.127 --> 00:02:29.729
+And what happens in production when it's
+missing? Decide before you ship.
+
+37
+00:02:31.329 --> 00:02:36.911
+So after launch, watch for the quiet changes,
+and make every announced one earn its
+
+38
+00:02:36.911 --> 00:02:37.314
+place.
+
+39
+00:02:37.764 --> 00:02:39.233
+See you in the next video.

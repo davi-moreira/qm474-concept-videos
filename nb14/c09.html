@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A drift test: alert on the size of the shift, not the p-value · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 9 of 9</p>
+  <h1>A drift test: alert on the size of the shift, not the p-value</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>MedScreen&#x27;s review board and HomeValue&#x27;s CFO share one line on their monitoring</p><p>checklists: run a drift test.</p><p>So what does a drift test look like?</p><p>Here&#x27;s a simple one: the Kolmogorov-Smirnov test, or KS test.</p><p>Take one feature, like a tumor-size reading, and draw a curve: the share of training</p><p>patients below each value.</p><p>Draw the same curve for recent production data, and slide a ruler across to find the</p><p>widest gap.</p><p>That gap is the KS statistic: between zero and one, and bigger means more different.</p><p>First, a sanity check: compare the training data with itself.</p><p>The gap is zero and the test says OK; anything else is a bug in your code, so always</p><p>include this row.</p><p>The alert threshold here is zero point one zero, a starting value you tune after</p><p>observing some real production data.</p><p>Add a small sensor drift to MedScreen&#x27;s readings: zero point zero three one, well</p><p>below the threshold.</p><p>A bigger drift lands at zero point one zero eight, just above it, and the alert</p><p>fires.</p><p>With only four hundred fifty-five patients, you need a real shift to see it.</p><p>HomeValue&#x27;s feature is median income, across sixteen thousand five hundred twelve</p><p>block groups.</p><p>Shift every income up ten percent: zero point zero nine zero, still under the</p><p>threshold.</p><p>Shift it up twenty percent: zero point one six seven, and the alert fires.</p><p>But look at the p-values: fifty-eight zeros after the decimal point for ten percent,</p><p>and two hundred two for twenty.</p><p>The p-value asks a different question: could this shift be pure sampling noise?</p><p>On that many block groups, the answer is always no, whether or not the shift matters</p><p>to the business.</p><p>The KS statistic measures the size of the shift, and that is why the alert threshold</p><p>is set on it, not on the p-value.</p><p>A ten percent income shift is real, but not yet big enough to demand an immediate</p><p>re-train; a twenty percent shift is.</p><p>One caveat: the demo&#x27;s production rows are altered training rows, so its p-values</p><p>are illustrative; a real no-drift month still shows a small gap.</p><p>So alert on the size of the shift, not on the p-value.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

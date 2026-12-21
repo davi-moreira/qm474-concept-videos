@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The switching rule, written before the backtest: margins in score units and half-year blocks · Notebook 18</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 18 · concept video 5 of 8</p>
+  <h1>The switching rule, written before the backtest: margins in score units and half-year blocks</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb18_competition_workflow_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Before a single backtest score exists, the treasury officer writes down what it</p><p>would take to change the fund&#x27;s range.</p><p>She writes it first, because once the scores are in, it&#x27;s too easy to draw the line</p><p>around the winner.</p><p>The rule is written in the score&#x27;s own units: scaled pinball loss, where lower is</p><p>better.</p><p>A gain is the benchmark&#x27;s score minus the challenger&#x27;s, so a positive gain means the</p><p>challenger did better.</p><p>Three margins mark how big a gain has to be: zero point zero zero five, zero point</p><p>zero one, and zero point zero two.</p><p>That&#x27;s roughly two, four and eight percent skill, and the middle one, the base</p><p>margin, decides.</p><p>Think of the rule as a gate with two locks.</p><p>Lock one: the challenger&#x27;s mean gain, over all the weekly origins, must clear the</p><p>base margin.</p><p>Lock two asks where that gain was earned.</p><p>Cut the origins into four half-year blocks.</p><p>The challenger must be ahead, by more than the small margin, in at least three of</p><p>the four, the most recent included.</p><p>So a gain earned in one lucky stretch doesn&#x27;t open the gate.</p><p>The challengers face the gate in a declared order: first the change of width, then</p><p>the two changes of center.</p><p>Each one faces whoever holds the job at that moment, and right now that&#x27;s the</p><p>benchmark.</p><p>Why the base margin? That&#x27;s a judgment call, and it turns on who pays for each</p><p>mistake.</p><p>Too narrow a range leaves the fund short in a sell-off, and retirees pay through</p><p>forced selling at low prices.</p><p>Too wide a range parks cash that could have earned a return.</p><p>And a new method must be explained to the investment committee and monitored, so a</p><p>switch isn&#x27;t free.</p><p>The small margin would suit a fund that re-estimates every week at no cost.</p><p>The large one would suit a fund whose changes need board approval.</p><p>She picks the base margin: the size she&#x27;d defend in a committee memo.</p><p>She adds the recency condition because two years of weekly origins hold only a</p><p>handful of market episodes.</p><p>So the burden of proof sits on the challenger.</p><p>What would change her call? A longer backtest with more half-year blocks, or one</p><p>with a half-year when the market fell.</p><p>The competition fixes the score, and the rule for acting on it is yours to write,</p><p>before your own backtest.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.238
+Every AI chat tool you've used in this
+course is a large language model.
+
+2
+00:00:05.688 --> 00:00:11.047
+Strip away the hype, and it does one
+deceptively simple thing: it predicts the next
+
+3
+00:00:11.047 --> 00:00:11.447
+token.
+
+4
+00:00:13.034 --> 00:00:18.063
+Hand it the text, the customer was very, and
+it returns a probability for every
+
+5
+00:00:18.063 --> 00:00:19.336
+possible next token.
+
+6
+00:00:19.786 --> 00:00:26.085
+As an example, maybe happy at eighteen
+percent, upset at eleven, satisfied at nine,
+
+7
+00:00:26.085 --> 00:00:26.844
+and so on.
+
+8
+00:00:27.294 --> 00:00:29.999
+It picks one, appends it, and repeats.
+
+9
+00:00:30.449 --> 00:00:35.982
+Everything it does, answering a question,
+writing a query, summarizing a contract,
+
+10
+00:00:35.982 --> 00:00:38.343
+is that loop running over and over.
+
+11
+00:00:38.793 --> 00:00:43.951
+There's no lookup table of answers inside,
+just a giant pile of weights that encode
+
+12
+00:00:43.951 --> 00:00:44.510
+patterns.
+
+13
+00:00:46.110 --> 00:00:51.032
+A token is the unit the model reads and
+writes, roughly three quarters of a word.
+
+14
+00:00:51.482 --> 00:00:55.199
+Predictive analytics, two words,
+is about three tokens.
+
+15
+00:00:55.649 --> 00:01:00.901
+Hosted models bill per token, so a token
+is literally the unit of cost.
+
+16
+00:01:02.501 --> 00:01:07.258
+The context window is how much text the
+model can see at once: its short-term
+
+17
+00:01:07.258 --> 00:01:08.926
+memory, measured in tokens.
+
+18
+00:01:09.376 --> 00:01:13.673
+A window of a hundred twenty-eight thousand
+tokens lets a model read about a
+
+19
+00:01:13.673 --> 00:01:15.708
+two-hundred-page document in one go.
+
+20
+00:01:17.908 --> 00:01:22.752
+Temperature is a dial, from zero to about
+one, that controls randomness.
+
+21
+00:01:23.202 --> 00:01:28.729
+Low, from zero to zero point two, gives
+focused, repeatable answers: what you want
+
+22
+00:01:28.729 --> 00:01:30.819
+for pulling fields out of data.
+
+23
+00:01:31.269 --> 00:01:35.695
+Higher gives more varied, creative
+output, useful for brainstorming.
+
+24
+00:01:37.295 --> 00:01:42.458
+Where do those weights come from? The same loop
+you ran on the clothing photos: data
+
+25
+00:01:42.458 --> 00:01:45.593
+in, a loss measuring how
+wrong, and steps downhill.
+
+26
+00:01:46.043 --> 00:01:50.715
+Your network had nearly six hundred seventy
+thousand weights; a language model
+
+27
+00:01:50.715 --> 00:01:55.208
+scales that loop to hundreds of billions
+of weights and trillions of words.
+
+28
+00:01:55.658 --> 00:01:59.490
+Then it's fine-tuned to follow
+instructions and hold a conversation.
+
+29
+00:01:59.940 --> 00:02:05.216
+You'll almost certainly never train one: your
+job is to use them well, through an
+
+30
+00:02:05.216 --> 00:02:07.235
+API, and explain them credibly.
+
+31
+00:02:08.835 --> 00:02:14.151
+So when a manager asks what a language model
+is, you can say it plainly: it predicts
+
+32
+00:02:14.151 --> 00:02:16.049
+the next token, over and over.
+
+33
+00:02:16.499 --> 00:02:17.968
+See you in the next video.

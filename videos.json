@@ -847,6 +847,54 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c03_thumb.jpg"
  },
+ "14_model_selection_protocol_c04": {
+  "nb": "nb14",
+  "title": "The ceremony: refit, open the envelope once, read two lines",
+  "length": "2:40",
+  "anchor": "6. Open the Locked Test Set",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c04_thumb.jpg"
+ },
+ "14_model_selection_protocol_c05": {
+  "nb": "nb14",
+  "title": "Why not score every candidate on the test set?",
+  "length": "2:16",
+  "anchor": "Why NOT score every candidate on the test set",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c05_thumb.jpg"
+ },
+ "14_model_selection_protocol_c06": {
+  "nb": "nb14",
+  "title": "INSIDE, ABOVE, BELOW: a playbook for each, and a spent test set",
+  "length": "2:38",
+  "anchor": "6.3 Reading the Ceremony",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c06_thumb.jpg"
+ },
+ "14_model_selection_protocol_c07": {
+  "nb": "nb14",
+  "title": "After launch: silent decay and front-door arrivals",
+  "length": "2:42",
+  "anchor": "7. Moving Ahead",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c07_thumb.jpg"
+ },
+ "14_model_selection_protocol_c08": {
+  "nb": "nb14",
+  "title": "When to act: business thresholds, two bad periods, the cheapest step first",
+  "length": "2:38",
+  "anchor": "7.1 Three Things You Can Do",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c08_thumb.jpg"
+ },
+ "14_model_selection_protocol_c09": {
+  "nb": "nb14",
+  "title": "A drift test: alert on the size of the shift, not the p-value",
+  "length": "2:36",
+  "anchor": "7.4 Drift Detection in Code",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb14/c09_thumb.jpg"
+ },
  "16_time_series_forecasting_c01": {
   "nb": "nb16",
   "title": "Trend, season and shocks: why \"repeat last year\" is a serious incumbent",
@@ -870,6 +918,54 @@
   "anchor": "Read the table row by row before reading the averages",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c03_thumb.jpg"
+ },
+ "16_time_series_forecasting_c04": {
+  "nb": "nb16",
+  "title": "Paired per-origin gains: described, not certified",
+  "length": "2:48",
+  "anchor": "6. Paired Per-Origin Differences",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c04_thumb.jpg"
+ },
+ "16_time_series_forecasting_c05": {
+  "nb": "nb16",
+  "title": "A rule written first: a big average is not enough",
+  "length": "2:56",
+  "anchor": "The planner's decision.",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c05_thumb.jpg"
+ },
+ "16_time_series_forecasting_c06": {
+  "nb": "nb16",
+  "title": "Forecast bands: calibration first, sharpness second, then the locked year once",
+  "length": "2:55",
+  "anchor": "7. Forecast Bands, Then the One-Time Opening of the Locked Year",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c06_thumb.jpg"
+ },
+ "16_time_series_forecasting_c07": {
+  "nb": "nb16",
+  "title": "Log returns: the market's direction is noise, the size of its moves is not",
+  "length": "2:47",
+  "anchor": "8. A Series That Behaves Differently",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c07_thumb.jpg"
+ },
+ "16_time_series_forecasting_c08": {
+  "nb": "nb16",
+  "title": "Can anything beat the random walk? An edge confined to one half-year",
+  "length": "2:55",
+  "anchor": "10. Walk-Forward on the S&P 500: Can Anything Beat the Random Walk?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c08_thumb.jpg"
+ },
+ "16_time_series_forecasting_c09": {
+  "nb": "nb16",
+  "title": "Forecast the range: uncertainty grows with the square root of the horizon",
+  "length": "2:17",
+  "anchor": "11. Forecasting the Range Instead of the Direction",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c09.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb16/c09_thumb.jpg"
  },
  "17_data_communication_poster_c01": {
   "nb": "nb17",
@@ -903,6 +999,38 @@
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c04_thumb.jpg"
  },
+ "17_data_communication_poster_c05": {
+  "nb": "nb17",
+  "title": "The eye filters before it counts: hierarchy and one accent",
+  "length": "2:08",
+  "anchor": "6. Hierarchy Among Data",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c05_thumb.jpg"
+ },
+ "17_data_communication_poster_c06": {
+  "nb": "nb17",
+  "title": "From a default chart to a story: one headline per step",
+  "length": "2:22",
+  "anchor": "8. Telling Your Story",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c06_thumb.jpg"
+ },
+ "17_data_communication_poster_c07": {
+  "nb": "nb17",
+  "title": "The poster as a floor plan: finding, method, implication, and where the points are",
+  "length": "2:54",
+  "anchor": "9. Why a Poster Presentation?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c07_thumb.jpg"
+ },
+ "17_data_communication_poster_c08": {
+  "nb": "nb17",
+  "title": "What a judge looks for first, and the dot strip that describes each model",
+  "length": "2:33",
+  "anchor": "14. Designing for Predictive Analytics: The Special Case",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb17/c08_thumb.jpg"
+ },
  "18_competition_workflow_c01": {
   "nb": "nb18",
   "title": "A range the treasury officer can plan around: five quantiles at five horizons",
@@ -926,6 +1054,46 @@
   "anchor": "3. The Score: Pinball Loss, Scaled to a Typical Move",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c03.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c03_thumb.jpg"
+ },
+ "18_competition_workflow_c04": {
+  "nb": "nb18",
+  "title": "Four forecasters, four beliefs about the next month: width or center",
+  "length": "2:35",
+  "anchor": "4. Forecasters Are Functions of the Past Only",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c04.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c04_thumb.jpg"
+ },
+ "18_competition_workflow_c05": {
+  "nb": "nb18",
+  "title": "The switching rule, written before the backtest: margins in score units and half-year blocks",
+  "length": "2:42",
+  "anchor": "The decision rule, written now, before any backtest",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c05_thumb.jpg"
+ },
+ "18_competition_workflow_c06": {
+  "nb": "nb18",
+  "title": "The weekly walk-forward backtest: identical origins, paired gains, spread before mean",
+  "length": "2:49",
+  "anchor": "5. The Weekly Walk-Forward Backtest",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c06_thumb.jpg"
+ },
+ "18_competition_workflow_c07": {
+  "nb": "nb18",
+  "title": "How much of one week is luck: single weeks against half-year windows",
+  "length": "2:03",
+  "anchor": "5.1 How much of one week is luck?",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c07_thumb.jpg"
+ },
+ "18_competition_workflow_c08": {
+  "nb": "nb18",
+  "title": "Calibration before sharpness: does the 80% band catch eight outcomes in ten?",
+  "length": "2:35",
+  "anchor": "6. Calibration Before Sharpness",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb18/c08_thumb.jpg"
  },
  "19_deep_learning_c01": {
   "nb": "nb19",
@@ -958,5 +1126,37 @@
   "anchor": "4.3b Swap the optimizer: Adam",
   "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c04.html",
   "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c04_thumb.jpg"
+ },
+ "19_deep_learning_c05": {
+  "nb": "nb19",
+  "title": "Match the network to the shape of the data",
+  "length": "2:25",
+  "anchor": "the three \"shapes\" deep learning was built for",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c05.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c05_thumb.jpg"
+ },
+ "19_deep_learning_c06": {
+  "nb": "nb19",
+  "title": "The four-question rubric: three \"yes\" answers before deep learning leads",
+  "length": "2:47",
+  "anchor": "Before reaching for deep learning on a business problem",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c06.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c06_thumb.jpg"
+ },
+ "19_deep_learning_c07": {
+  "nb": "nb19",
+  "title": "A neural network is one more challenger: no worthwhile gain on the course's tables",
+  "length": "2:51",
+  "anchor": "An honest demo: deep learning vs the nb14 champions",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c07.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c07_thumb.jpg"
+ },
+ "19_deep_learning_c08": {
+  "nb": "nb19",
+  "title": "A language model predicts the next token: tokens, the context window, temperature",
+  "length": "2:21",
+  "anchor": "6.1 What an LLM actually is",
+  "url": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c08.html",
+  "thumb": "https://davi-moreira.github.io/qm474-concept-videos/nb19/c08_thumb.jpg"
  }
 }

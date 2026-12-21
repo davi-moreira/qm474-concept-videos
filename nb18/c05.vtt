@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.755
+Before a single backtest score exists, the
+treasury officer writes down what it
+
+2
+00:00:05.755 --> 00:00:08.042
+would take to change the fund's range.
+
+3
+00:00:08.492 --> 00:00:13.245
+She writes it first, because once the scores
+are in, it's too easy to draw the line
+
+4
+00:00:13.245 --> 00:00:14.276
+around the winner.
+
+5
+00:00:16.276 --> 00:00:21.650
+The rule is written in the score's own units:
+scaled pinball loss, where lower is
+
+6
+00:00:21.650 --> 00:00:22.114
+better.
+
+7
+00:00:22.564 --> 00:00:27.868
+A gain is the benchmark's score minus the
+challenger's, so a positive gain means the
+
+8
+00:00:27.868 --> 00:00:29.257
+challenger did better.
+
+9
+00:00:29.707 --> 00:00:35.871
+Three margins mark how big a gain has to be:
+zero point zero zero five, zero point
+
+10
+00:00:35.871 --> 00:00:38.427
+zero one, and zero point zero two.
+
+11
+00:00:38.877 --> 00:00:43.915
+That's roughly two, four and eight percent
+skill, and the middle one, the base
+
+12
+00:00:43.915 --> 00:00:44.948
+margin, decides.
+
+13
+00:00:46.548 --> 00:00:49.219
+Think of the rule as a
+gate with two locks.
+
+14
+00:00:49.669 --> 00:00:55.102
+Lock one: the challenger's mean gain, over
+all the weekly origins, must clear the
+
+15
+00:00:55.102 --> 00:00:55.907
+base margin.
+
+16
+00:00:57.907 --> 00:01:00.843
+Lock two asks where that gain was earned.
+
+17
+00:01:01.293 --> 00:01:04.120
+Cut the origins into four
+half-year blocks.
+
+18
+00:01:04.570 --> 00:01:09.765
+The challenger must be ahead, by more than
+the small margin, in at least three of
+
+19
+00:01:09.765 --> 00:01:12.010
+the four, the most recent included.
+
+20
+00:01:12.460 --> 00:01:16.077
+So a gain earned in one lucky
+stretch doesn't open the gate.
+
+21
+00:01:17.677 --> 00:01:22.476
+The challengers face the gate in a declared
+order: first the change of width, then
+
+22
+00:01:22.476 --> 00:01:23.997
+the two changes of center.
+
+23
+00:01:24.447 --> 00:01:29.066
+Each one faces whoever holds the job at
+that moment, and right now that's the
+
+24
+00:01:29.066 --> 00:01:29.666
+benchmark.
+
+25
+00:01:31.266 --> 00:01:36.206
+Why the base margin? That's a judgment call,
+and it turns on who pays for each
+
+26
+00:01:36.206 --> 00:01:36.713
+mistake.
+
+27
+00:01:37.163 --> 00:01:42.240
+Too narrow a range leaves the fund short in a
+sell-off, and retirees pay through
+
+28
+00:01:42.240 --> 00:01:44.080
+forced selling at low prices.
+
+29
+00:01:44.530 --> 00:01:48.259
+Too wide a range parks cash that
+could have earned a return.
+
+30
+00:01:48.709 --> 00:01:53.480
+And a new method must be explained to the
+investment committee and monitored, so a
+
+31
+00:01:53.480 --> 00:01:54.527
+switch isn't free.
+
+32
+00:01:56.127 --> 00:02:00.688
+The small margin would suit a fund that
+re-estimates every week at no cost.
+
+33
+00:02:01.138 --> 00:02:04.681
+The large one would suit a fund whose
+changes need board approval.
+
+34
+00:02:05.131 --> 00:02:09.193
+She picks the base margin: the size
+she'd defend in a committee memo.
+
+35
+00:02:10.793 --> 00:02:15.726
+She adds the recency condition because two
+years of weekly origins hold only a
+
+36
+00:02:15.726 --> 00:02:17.433
+handful of market episodes.
+
+37
+00:02:17.883 --> 00:02:20.557
+So the burden of proof sits
+on the challenger.
+
+38
+00:02:21.007 --> 00:02:25.815
+What would change her call? A longer backtest
+with more half-year blocks, or one
+
+39
+00:02:25.815 --> 00:02:28.099
+with a half-year when the market fell.
+
+40
+00:02:30.099 --> 00:02:35.052
+The competition fixes the score, and the rule
+for acting on it is yours to write,
+
+41
+00:02:35.052 --> 00:02:36.581
+before your own backtest.
+
+42
+00:02:37.031 --> 00:02:38.499
+See you in the next video.

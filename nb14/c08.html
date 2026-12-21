@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When to act: business thresholds, two bad periods, the cheapest step first · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 8 of 9</p>
+  <h1>When to act: business thresholds, two bad periods, the cheapest step first</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c09.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Sooner or later, HomeValue&#x27;s CFO will ask: how do we know the model is still</p><p>working, and when do we act?</p><p>The answer starts with a line you draw before the model ships.</p><p>In cross-validation, the forest&#x27;s typical error was about fifty-one thousand</p><p>dollars.</p><p>So the deployment council declares the error it would no longer accept: seventy</p><p>thousand dollars, over a rolling ninety days.</p><p>MedScreen&#x27;s review board draws its line on recall, the share of real malignancies</p><p>caught: zero point nine two, at its operating threshold.</p><p>One bad month can be ordinary noise, so you just re-evaluate.</p><p>Two in a row is a signal, and that puts re-training on the table.</p><p>Why not use the worst of the five fold scores as the alarm?</p><p>Fold scores describe how the development evidence scattered, not what the business</p><p>can tolerate, and the worst of five is itself noisy.</p><p>Your actions form a staircase of three steps, each costlier than the last.</p><p>Step one, re-evaluate: score the exact running model on the latest batch with known</p><p>answers.</p><p>Nothing is refit, and it takes minutes.</p><p>Step two, re-train: the same model and settings, refit on fresh data.</p><p>The refit faces the running model in the paired comparison, on identical folds of</p><p>the fresh data.</p><p>It&#x27;s promoted only when it&#x27;s better by a worthwhile amount; otherwise, the running</p><p>model keeps running.</p><p>Step three, rebuild: the whole protocol again, with a fresh roster, fresh</p><p>cross-validation, and a new ceremony on a fresh test set.</p><p>It&#x27;s for when a refit can&#x27;t restore performance, or something fundamental changed,</p><p>and stakeholders sign off first.</p><p>The escalation rule is mechanical: always start at the bottom, and climb only when</p><p>the cheaper step can&#x27;t fix the problem.</p><p>Each alarm on the card names its step in advance.</p><p>Finally, everything folds onto one page per deployed model, in four sections.</p><p>Which model is running and why; what the test set said and when; what you track,</p><p>with its alert thresholds; and who acts, and how.</p><p>A new analyst can read it in five minutes.</p><p>Draw the line in business terms before you ship, act on two bad periods in a row,</p><p>and take the cheapest step first.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

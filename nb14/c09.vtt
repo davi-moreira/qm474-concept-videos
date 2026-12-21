@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.705
+MedScreen's review board and HomeValue's CFO
+share one line on their monitoring
+
+2
+00:00:06.705 --> 00:00:08.799
+checklists: run a drift test.
+
+3
+00:00:09.249 --> 00:00:11.535
+So what does a drift test look like?
+
+4
+00:00:13.135 --> 00:00:17.845
+Here's a simple one: the
+Kolmogorov-Smirnov test, or KS test.
+
+5
+00:00:18.295 --> 00:00:23.883
+Take one feature, like a tumor-size reading,
+and draw a curve: the share of training
+
+6
+00:00:23.883 --> 00:00:25.612
+patients below each value.
+
+7
+00:00:26.062 --> 00:00:31.140
+Draw the same curve for recent production data,
+and slide a ruler across to find the
+
+8
+00:00:31.140 --> 00:00:31.805
+widest gap.
+
+9
+00:00:32.255 --> 00:00:38.198
+That gap is the KS statistic: between zero and
+one, and bigger means more different.
+
+10
+00:00:39.798 --> 00:00:43.821
+First, a sanity check: compare the
+training data with itself.
+
+11
+00:00:44.271 --> 00:00:50.073
+The gap is zero and the test says OK; anything
+else is a bug in your code, so always
+
+12
+00:00:50.073 --> 00:00:51.247
+include this row.
+
+13
+00:00:51.697 --> 00:00:56.673
+The alert threshold here is zero point one
+zero, a starting value you tune after
+
+14
+00:00:56.673 --> 00:00:58.912
+observing some real production data.
+
+15
+00:01:00.512 --> 00:01:05.791
+Add a small sensor drift to MedScreen's
+readings: zero point zero three one, well
+
+16
+00:01:05.791 --> 00:01:07.094
+below the threshold.
+
+17
+00:01:07.544 --> 00:01:12.696
+A bigger drift lands at zero point one zero
+eight, just above it, and the alert
+
+18
+00:01:12.696 --> 00:01:13.096
+fires.
+
+19
+00:01:13.537 --> 00:01:18.004
+With only four hundred fifty-five patients,
+you need a real shift to see it.
+
+20
+00:01:19.604 --> 00:01:24.538
+HomeValue's feature is median income, across
+sixteen thousand five hundred twelve
+
+21
+00:01:24.538 --> 00:01:25.330
+block groups.
+
+22
+00:01:25.780 --> 00:01:31.127
+Shift every income up ten percent: zero
+point zero nine zero, still under the
+
+23
+00:01:31.127 --> 00:01:31.821
+threshold.
+
+24
+00:01:32.271 --> 00:01:37.438
+Shift it up twenty percent: zero point one
+six seven, and the alert fires.
+
+25
+00:01:39.038 --> 00:01:44.369
+But look at the p-values: fifty-eight zeros
+after the decimal point for ten percent,
+
+26
+00:01:44.369 --> 00:01:46.336
+and two hundred two for twenty.
+
+27
+00:01:46.786 --> 00:01:51.963
+The p-value asks a different question: could
+this shift be pure sampling noise?
+
+28
+00:01:52.413 --> 00:01:57.471
+On that many block groups, the answer is always
+no, whether or not the shift matters
+
+29
+00:01:57.471 --> 00:01:58.435
+to the business.
+
+30
+00:02:00.035 --> 00:02:05.257
+The KS statistic measures the size of the
+shift, and that is why the alert threshold
+
+31
+00:02:05.257 --> 00:02:07.308
+is set on it, not on the p-value.
+
+32
+00:02:07.758 --> 00:02:13.107
+A ten percent income shift is real, but not
+yet big enough to demand an immediate
+
+33
+00:02:13.107 --> 00:02:15.485
+re-train; a twenty percent shift is.
+
+34
+00:02:17.085 --> 00:02:22.776
+One caveat: the demo's production rows are
+altered training rows, so its p-values
+
+35
+00:02:22.776 --> 00:02:27.272
+are illustrative; a real no-drift
+month still shows a small gap.
+
+36
+00:02:27.722 --> 00:02:31.328
+So alert on the size of the
+shift, not on the p-value.
+
+37
+00:02:31.778 --> 00:02:33.247
+See you in the next video.

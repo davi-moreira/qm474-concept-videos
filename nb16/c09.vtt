@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.723
+The treasury officer of the state pension fund
+asked how far the market could move
+
+2
+00:00:05.723 --> 00:00:06.875
+over the next month.
+
+3
+00:00:07.325 --> 00:00:12.047
+If the direction is close to unpredictable,
+the useful forecast is the range.
+
+4
+00:00:13.647 --> 00:00:19.003
+Picture the S and P five hundred as a random
+walk: each trading day adds one more
+
+5
+00:00:19.003 --> 00:00:20.127
+independent step.
+
+6
+00:00:20.577 --> 00:00:24.067
+The typical size of one step is
+the daily volatility.
+
+7
+00:00:24.517 --> 00:00:29.181
+Because the steps partly cancel, uncertainty
+grows with the square root of the
+
+8
+00:00:29.181 --> 00:00:31.872
+number of days ahead, not
+in a straight line.
+
+9
+00:00:32.322 --> 00:00:37.837
+Four days ahead, the range is twice as wide as
+one day's; twenty days ahead, about
+
+10
+00:00:37.837 --> 00:00:39.316
+four and a half times.
+
+11
+00:00:40.916 --> 00:00:45.850
+A central eighty percent band is plus or minus
+one point two eight times the daily
+
+12
+00:00:45.850 --> 00:00:48.918
+volatility times the square
+root of the days ahead.
+
+13
+00:00:49.368 --> 00:00:53.939
+It's centered on a forecast of zero, the
+random walk's best guess for the return.
+
+14
+00:00:54.389 --> 00:00:58.162
+It's the stock-market version of the
+widening band you saw for SARIMA.
+
+15
+00:00:59.762 --> 00:01:04.005
+Now check that band on one hundred four
+weekly origins, walking forward.
+
+16
+00:01:04.455 --> 00:01:09.310
+At each origin, the volatility comes from the
+last year of daily returns, and the
+
+17
+00:01:09.310 --> 00:01:11.767
+band covers the next twenty trading days.
+
+18
+00:01:12.217 --> 00:01:17.460
+Eighty-two point seven percent of the
+realized twenty-day returns landed inside,
+
+19
+00:01:17.460 --> 00:01:21.458
+against a target of eighty: close,
+and slightly conservative.
+
+20
+00:01:21.908 --> 00:01:26.860
+The average width is eleven point three five
+percentage points, roughly plus or
+
+21
+00:01:26.860 --> 00:01:29.555
+minus five point seven
+percent around zero.
+
+22
+00:01:31.155 --> 00:01:35.443
+Now look at where the misses fall: they
+cluster in the turbulent weeks.
+
+23
+00:01:35.893 --> 00:01:40.978
+A volatility averaged over a whole year is
+slow to react when the market turns.
+
+24
+00:01:41.428 --> 00:01:44.780
+Would a faster volatility estimate
+catch those weeks better?
+
+25
+00:01:45.230 --> 00:01:47.189
+That's a question you'll test yourself.
+
+26
+00:01:48.789 --> 00:01:54.025
+However you build a range, judge it the same
+way: calibration first, sharpness
+
+27
+00:01:54.025 --> 00:01:54.495
+second.
+
+28
+00:01:54.945 --> 00:01:59.086
+An honest range is what lets the
+treasury officer size the cash buffer.
+
+29
+00:01:59.536 --> 00:02:03.343
+It's also the skill the course's
+forecasting competition rewards.
+
+30
+00:02:04.943 --> 00:02:09.625
+When the direction is noise, forecast the
+range, and let it widen with the square
+
+31
+00:02:09.625 --> 00:02:10.954
+root of the days ahead.
+
+32
+00:02:11.404 --> 00:02:12.872
+See you in the next video.

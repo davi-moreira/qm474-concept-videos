@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration before sharpness: does the 80% band catch eight outcomes in ten? · Notebook 18</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 18 · concept video 8 of 8</p>
+  <h1>Calibration before sharpness: does the 80% band catch eight outcomes in ten?</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c08.jpg">
+      <source src="c08.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c08.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c07.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb18_competition_workflow_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The treasury officer will hold cash against your range, and a low score can come</p><p>from a lucky center.</p><p>So before you choose a forecaster, check that its bands are calibrated.</p><p>Picture each band as a net hung across the stream of outcomes.</p><p>The wide net, from the tenth percentile to the ninetieth, should catch about eight</p><p>outcomes in ten.</p><p>The narrow net, from the twenty-fifth to the seventy-fifth, should catch about half.</p><p>Why not shrink the net and look sharper?</p><p>Because a band that is too narrow loses more in the tails than it gains in the</p><p>middle.</p><p>It&#x27;s overconfident: sharp, but leaking at both edges.</p><p>Now the real backtest: one hundred four weekly origins, and a pair of nets at each</p><p>of five horizons.</p><p>The benchmark&#x27;s wide net catches eighty-two, eighty-nine, eighty-eight, ninety and</p><p>eighty-nine of them.</p><p>That&#x27;s seventy-nine to eighty-seven percent, against a target of eighty.</p><p>If anything, the nets are slightly roomy at the longer horizons: moves over several</p><p>weeks were smaller than the benchmark&#x27;s one-year volatility implied.</p><p>The few outcomes that escaped the benchmark&#x27;s net there were mostly above it, the</p><p>mark of a rising market against a band centered at zero.</p><p>The volatility challenger catches eighty-one to eighty-eight percent, the drift</p><p>challenger eighty-one to eighty-nine, and the empirical quantiles seventy-nine to</p><p>eighty-six.</p><p>All four are close to calibrated, and beyond the one-day horizon none is</p><p>overconfident at the eighty percent level.</p><p>Now the narrow net, with a target of one half.</p><p>At every horizon, the volatility challenger sits closer to that target than the</p><p>benchmark.</p><p>The empirical quantiles sit just below it at one and five days.</p><p>You might be wondering how close is close enough.</p><p>Even with independent origins, a coverage share would carry a standard error of</p><p>about four points at eighty percent, and five at fifty.</p><p>The windows overlap, so the real uncertainty is larger.</p><p>A few points of difference are within noise: nothing here disqualifies a model, so</p><p>the decision falls to the rule you wrote before the backtest.</p><p>Calibration first, sharpness second: a net has to catch what it promises before</p><p>narrow counts as good.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

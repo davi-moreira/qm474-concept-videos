@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paired per-origin gains: described, not certified · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 4 of 9</p>
+  <h1>Paired per-origin gains: described, not certified</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The state workforce planner has a table of errors, and exponential smoothing looks</p><p>far better on average than her own method.</p><p>But both forecasters faced the same five origins, so the fair comparison subtracts</p><p>origin by origin.</p><p>At each origin, take the incumbent&#x27;s error and subtract the challenger&#x27;s: that&#x27;s the</p><p>gain, and a positive gain means the challenger was better there.</p><p>Pairing removes what both share, because a hard year is hard for everyone, and</p><p>leaves only the difference between them.</p><p>In the three growth years, the gains are two hundred sixty-two point nine, one</p><p>hundred ninety point four and one hundred forty-seven point two thousand.</p><p>In the two most recent years it loses, by twelve and by eighteen point eight</p><p>thousand.</p><p>Now lay the planner&#x27;s declared margins over the picture: grey bands at twelve and a</p><p>half, twenty-five and fifty thousand on either side of zero.</p><p>Three points sit far above every band.</p><p>The last two sit just below zero, inside the base band.</p><p>The notebook then describes the five gains in a few plain numbers.</p><p>The mean gain is one hundred thirteen point nine thousand, and the standard</p><p>deviation is one hundred twenty-five point one, larger than the mean itself.</p><p>Three origins won out of five, and the largest loss is eighteen point eight.</p><p>So the average is driven by the early years, and the most recent years point the</p><p>other way.</p><p>You might be wondering why there&#x27;s no corrected interval around that mean, the one</p><p>you put around a paired gain in cross-validation.</p><p>That correction assumes the shape of k-fold: every fold trains on the same amount of</p><p>data, and the folds are interchangeable.</p><p>Walk-forward origins are neither: each training window contains all the earlier</p><p>ones, and the windows have different lengths.</p><p>And neighbouring forecast years share economic conditions.</p><p>The correction wasn&#x27;t built for nested, time-ordered origins, so it isn&#x27;t applied</p><p>here.</p><p>The honest move is to show every origin, the mean and the spread, and let the</p><p>planner see the pattern.</p><p>That beats printing a verdict the arithmetic can&#x27;t back.</p><p>There is a formal test for comparing forecasts, the Diebold-Mariano test, but with</p><p>only five origins it has very little power.</p><p>It would almost always say not enough evidence, which is what the picture already</p><p>shows you in plain sight.</p><p>So in a walk-forward comparison the gains are described, not certified, and a rule</p><p>written before the scores makes the call.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A neural network is one more challenger: no worthwhile gain on the course&#x27;s tables · Notebook 19</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 19 · concept video 7 of 8</p>
+  <h1>A neural network is one more challenger: no worthwhile gain on the course&#x27;s tables</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c07.jpg">
+      <source src="c07.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c07.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c06.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb19_deep_learning_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c08.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Two business cases have run through this whole course: MedScreen&#x27;s tumor scans and</p><p>HomeValue&#x27;s house prices.</p><p>Each already has a champion: a logistic regression and a random forest.</p><p>Now one more challenger steps up: a neural network.</p><p>It gets no special entrance.</p><p>The first split is the same, and the test rows stay locked until the one time</p><p>they&#x27;re opened later in the course.</p><p>Champion and challenger are scored on the same five folds, drawn by one splitter.</p><p>And the margin was declared before any score: zero point zero one decides, with a</p><p>smaller and a larger margin as checks.</p><p>Start with MedScreen: the logistic regression&#x27;s five fold scores sit tight near the</p><p>top, a mean of zero point nine nine four.</p><p>The network&#x27;s five average zero point nine eight three, and one fold drops to zero</p><p>point nine five one: almost three times as jumpy.</p><p>But these numbers only describe: neither model gets an interval of its own.</p><p>The decision comes from the paired comparison: subtract fold by fold, and five gains</p><p>drop onto the ruler.</p><p>Their mean is minus zero point zero one one.</p><p>The interval around it, corrected for fold overlap, runs from minus zero point zero</p><p>four eight to plus zero point zero two seven.</p><p>Only one of the four outcomes promotes a challenger: the whole interval beyond the</p><p>right-hand line, better by a worthwhile amount.</p><p>This one reaches past the margin on both sides, so the outcome is unresolved, at</p><p>every margin in the band.</p><p>Unresolved means you apply the default you declared: the logistic regression keeps</p><p>the job.</p><p>HomeValue gives the network the most data in the course, more than sixteen thousand</p><p>training rows.</p><p>It still trails the forest on four of the five folds, once by zero point zero seven</p><p>three.</p><p>The mean gain is minus zero point zero two one; the interval, minus zero point zero</p><p>seven six to plus zero point zero three four.</p><p>You might be wondering why trailing on four folds out of five isn&#x27;t a clear verdict.</p><p>The verdict reads the interval of the gain, not the count of fold wins.</p><p>One gain is far larger than the other four, and that spread, corrected for fold</p><p>overlap, makes the interval wide.</p><p>Unresolved again, and no margin in the band promotes the challenger: the forest</p><p>keeps the job.</p><p>That&#x27;s the evidence for TechCorp&#x27;s VP of Strategy: one more challenger, the same</p><p>rules, and nothing close to a worthwhile gain.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:07.596
+Every ceremony prints two lines: the deployment
+bar decides, and one word describes:
+
+2
+00:00:07.596 --> 00:00:09.402
+INSIDE, ABOVE or BELOW.
+
+3
+00:00:09.852 --> 00:00:14.386
+Each word comes with a short playbook, and
+none of them ever re-picks the champion.
+
+4
+00:00:15.986 --> 00:00:20.980
+Both MedScreen's and HomeValue's test scores
+landed INSIDE the band, close to what
+
+5
+00:00:20.980 --> 00:00:22.624
+cross-validation suggested.
+
+6
+00:00:23.074 --> 00:00:28.253
+INSIDE with a cleared bar means ship, and
+record four things in the deployment memo.
+
+7
+00:00:28.703 --> 00:00:33.694
+The model and its settings, the champion
+statement with its evidence, the test score
+
+8
+00:00:33.694 --> 00:00:36.189
+against the bar, and the retrain triggers.
+
+9
+00:00:36.639 --> 00:00:41.747
+Read INSIDE as the absence of a nasty
+surprise, not as proof that the model will
+
+10
+00:00:41.747 --> 00:00:42.449
+generalize.
+
+11
+00:00:44.049 --> 00:00:47.092
+Suppose the score had landed
+ABOVE the band instead.
+
+12
+00:00:47.542 --> 00:00:52.419
+A modest gap is unremarkable, since the
+shipped model learned from a quarter more
+
+13
+00:00:52.419 --> 00:00:55.730
+rows: ship if the bar is
+cleared, and document the gap.
+
+14
+00:00:56.180 --> 00:01:00.853
+A large gap, several margins wide,
+deserves a look before you deploy.
+
+15
+00:01:01.303 --> 00:01:06.797
+The suspects: an easy test draw, something
+holding the cross-validation scores down,
+
+16
+00:01:06.797 --> 00:01:09.740
+or a data-quality issue in
+the training rows.
+
+17
+00:01:10.190 --> 00:01:15.000
+Document the investigation, and never fix a
+large ABOVE by switching models.
+
+18
+00:01:16.600 --> 00:01:20.959
+Now suppose it had landed BELOW: that's
+the ceremony's warning light.
+
+19
+00:01:21.409 --> 00:01:26.378
+If the score also misses the bar, no model
+is approved under this protocol: no
+
+20
+00:01:26.378 --> 00:01:28.226
+deployment, and no runner-up.
+
+21
+00:01:28.676 --> 00:01:32.286
+Even with the bar cleared, you
+diagnose before you ship.
+
+22
+00:01:33.886 --> 00:01:39.307
+First, leakage: a step fitted outside the
+folds; fix the pipeline, re-run the
+
+23
+00:01:39.307 --> 00:01:42.335
+protocol, and open a new
+held-out test set.
+
+24
+00:01:42.785 --> 00:01:47.900
+Second, distribution shift: compare training
+and test rows feature by feature,
+
+25
+00:01:47.900 --> 00:01:52.097
+refresh the development data, and
+never retrain on the test set.
+
+26
+00:01:52.547 --> 00:01:58.431
+Third, too little signal in the training data:
+the fix is more data, not a different
+
+27
+00:01:58.431 --> 00:01:58.851
+model.
+
+28
+00:02:00.451 --> 00:02:05.882
+Here's the hardest rule: opening the test set
+once spends its credibility, whatever
+
+29
+00:02:05.882 --> 00:02:06.602
+the result.
+
+30
+00:02:07.052 --> 00:02:12.362
+After a fix, a second score needs a new test
+set held out from the start; reusing
+
+31
+00:02:12.362 --> 00:02:14.853
+the old one makes it a validation set.
+
+32
+00:02:15.303 --> 00:02:20.218
+In professional practice, teams keep a gold
+test set sealed from the start, and a
+
+33
+00:02:20.218 --> 00:02:24.648
+monitoring slice sampled fresh from
+production, never used for selection.
+
+34
+00:02:26.248 --> 00:02:31.754
+The bar decides, the word tells you what to
+record or look into, and the champion
+
+35
+00:02:31.754 --> 00:02:32.842
+keeps its chair.
+
+36
+00:02:33.292 --> 00:02:34.760
+See you in the next video.

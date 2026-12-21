@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four forecasters, four beliefs about the next month: width or center · Notebook 18</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 18 · concept video 4 of 8</p>
+  <h1>Four forecasters, four beliefs about the next month: width or center</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c04.jpg">
+      <source src="c04.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c04.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c03.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb18_competition_workflow_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c05.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The treasury officer needs a range for the next four weeks, and there&#x27;s more than</p><p>one sensible way to build one.</p><p>So before any backtest, you declare four forecasters.</p><p>Each one takes the same past returns, and each holds a different belief about the</p><p>next month.</p><p>The first is the benchmark, the one that holds the job today: a random walk.</p><p>It believes the middle is zero, and it reads the width from the last year of daily</p><p>moves, every day counting the same.</p><p>At one day, its eighty percent range is about plus or minus one point zero five</p><p>percent.</p><p>It widens with the square root of the horizon, to plus or minus four point six eight</p><p>percent at twenty days.</p><p>The second keeps the middle at zero, and changes only the width.</p><p>It&#x27;s an exponentially weighted average of squared returns: the most recent day</p><p>weighs the most, and each day further back weighs six percent less.</p><p>So it reacts faster to calm and turbulent stretches.</p><p>At this origin the recent weeks were calm, and the range narrows to plus or minus</p><p>three point six two percent.</p><p>The third takes that narrower band and moves its center.</p><p>It adds five years of average daily return, times the horizon: about zero point</p><p>eight six percent over twenty days.</p><p>That&#x27;s a bet that the market keeps rising at its usual pace.</p><p>The fourth drops the bell curve that the first three share.</p><p>It collects every overlapping four-week return of the last three years, and reads</p><p>the percentiles straight off the pile.</p><p>Fat tails and skew, a lopsided shape, come for free, and so does whatever drift</p><p>those three years had.</p><p>Its median sits at plus one point nine six percent, in a range from minus two point</p><p>nine eight to plus five point one seven.</p><p>Those three years were mostly a rising market.</p><p>Put the four side by side, and they disagree mostly about width and center, not</p><p>shape.</p><p>One change is about how wide the range should be, the other about where its middle</p><p>sits.</p><p>You might be wondering which belief is right.</p><p>One origin can&#x27;t tell you: the backtest asks which belief held up, origin after</p><p>origin, against a switching rule written beforehand.</p><p>Every forecaster is a belief about the next month, declared before the evidence</p><p>comes in.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecast bands: calibration first, sharpness second, then the locked year once · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 6 of 9</p>
+  <h1>Forecast bands: calibration first, sharpness second, then the locked year once</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c06.jpg">
+      <source src="c06.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c06.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c05.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c07.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>The legislature asked the state workforce planner for a range, not just a line.</p><p>So every forecast gets a band: here, an eighty percent band for the next twelve</p><p>months.</p><p>Calibration comes first: an eighty percent band should contain the truth about</p><p>eighty percent of the time.</p><p>Sharpness comes second: among calibrated bands, the narrower one is more useful.</p><p>It&#x27;s the check you ran on a probability, now run on a band, at the five walk-forward</p><p>origins.</p><p>The Seasonal-Naive band is a tunnel of constant width, set by the spread of the last</p><p>ten years of year-over-year changes.</p><p>Drop in what really happened: all sixty walk-forward months land inside, one hundred</p><p>percent against a target of eighty.</p><p>Only then read the width: eight hundred three to eight hundred forty-seven thousand</p><p>employees, at every month.</p><p>The SARIMA band flares like a trumpet, because uncertainty compounds month by month.</p><p>It starts about ninety-eight thousand wide and passes five hundred thousand by the</p><p>twelfth month.</p><p>It contains ninety-two percent of the months, falling to sixty-seven percent at the</p><p>fourth origin.</p><p>Both bands are above eighty percent, so neither is overconfident; both are</p><p>conservative.</p><p>The honest summary for the planner: her band is safe but very wide, the price of</p><p>modeling neither trend nor recent shocks.</p><p>You might be wondering why not use conformal prediction, with its guarantee.</p><p>That guarantee assumes any row could have been any other row, and a time series</p><p>breaks that on purpose: next month depends on this month.</p><p>So the walk-forward origins are the time-respecting stand-in for that guarantee.</p><p>Now the ceremony: the planner has committed to Seasonal-Naive and to its band.</p><p>The locked year opens once, for that model only.</p><p>All twelve months fall inside the band, and the error is forty-seven point one</p><p>thousand employees.</p><p>That&#x27;s below the walk-forward mean of one hundred eighty-five, plus or minus</p><p>twenty-five, and the word below only describes: it decides nothing.</p><p>Read this as information, not vindication.</p><p>The locked year was a flat year, when repeating last year works best, just as the</p><p>last origin suggested.</p><p>So she reports it with the walk-forward range: in a growth year, the error would</p><p>look more like two hundred twenty-five to three hundred three.</p><p>And she does not reopen the comparison because the locked year happened to be kind.</p><p>Check a band for calibration first and sharpness second, then open the locked year</p><p>once and report what it says.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

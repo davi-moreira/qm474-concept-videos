@@ -1,0 +1,194 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.633
+The state workforce planner has a table of
+errors, and exponential smoothing looks
+
+2
+00:00:05.633 --> 00:00:08.006
+far better on average than her own method.
+
+3
+00:00:08.456 --> 00:00:13.949
+But both forecasters faced the same five
+origins, so the fair comparison subtracts
+
+4
+00:00:13.949 --> 00:00:15.088
+origin by origin.
+
+5
+00:00:16.688 --> 00:00:21.603
+At each origin, take the incumbent's error and
+subtract the challenger's: that's the
+
+6
+00:00:21.603 --> 00:00:25.347
+gain, and a positive gain means the
+challenger was better there.
+
+7
+00:00:25.797 --> 00:00:30.172
+Pairing removes what both share, because a
+hard year is hard for everyone, and
+
+8
+00:00:30.172 --> 00:00:32.415
+leaves only the difference between them.
+
+9
+00:00:32.865 --> 00:00:37.389
+In the three growth years, the gains are two
+hundred sixty-two point nine, one
+
+10
+00:00:37.389 --> 00:00:41.623
+hundred ninety point four and one hundred
+forty-seven point two thousand.
+
+11
+00:00:42.073 --> 00:00:47.438
+In the two most recent years it loses, by
+twelve and by eighteen point eight
+
+12
+00:00:47.438 --> 00:00:48.073
+thousand.
+
+13
+00:00:49.673 --> 00:00:54.699
+Now lay the planner's declared margins over
+the picture: grey bands at twelve and a
+
+14
+00:00:54.699 --> 00:00:58.332
+half, twenty-five and fifty
+thousand on either side of zero.
+
+15
+00:00:58.782 --> 00:01:01.535
+Three points sit far above every band.
+
+16
+00:01:01.985 --> 00:01:05.831
+The last two sit just below
+zero, inside the base band.
+
+17
+00:01:07.431 --> 00:01:11.356
+The notebook then describes the five
+gains in a few plain numbers.
+
+18
+00:01:11.806 --> 00:01:16.310
+The mean gain is one hundred thirteen
+point nine thousand, and the standard
+
+19
+00:01:16.310 --> 00:01:20.875
+deviation is one hundred twenty-five point
+one, larger than the mean itself.
+
+20
+00:01:21.325 --> 00:01:26.061
+Three origins won out of five, and the
+largest loss is eighteen point eight.
+
+21
+00:01:26.511 --> 00:01:30.982
+So the average is driven by the early years,
+and the most recent years point the
+
+22
+00:01:30.982 --> 00:01:31.541
+other way.
+
+23
+00:01:33.141 --> 00:01:37.446
+You might be wondering why there's no
+corrected interval around that mean, the one
+
+24
+00:01:37.446 --> 00:01:40.019
+you put around a paired gain
+in cross-validation.
+
+25
+00:01:40.469 --> 00:01:45.552
+That correction assumes the shape of k-fold:
+every fold trains on the same amount of
+
+26
+00:01:45.552 --> 00:01:47.972
+data, and the folds are interchangeable.
+
+27
+00:01:48.422 --> 00:01:53.039
+Walk-forward origins are neither: each
+training window contains all the earlier
+
+28
+00:01:53.039 --> 00:01:55.669
+ones, and the windows have
+different lengths.
+
+29
+00:01:56.119 --> 00:01:59.615
+And neighbouring forecast years
+share economic conditions.
+
+30
+00:02:00.065 --> 00:02:05.151
+The correction wasn't built for nested,
+time-ordered origins, so it isn't applied
+
+31
+00:02:05.151 --> 00:02:05.551
+here.
+
+32
+00:02:07.865 --> 00:02:12.586
+The honest move is to show every origin,
+the mean and the spread, and let the
+
+33
+00:02:12.586 --> 00:02:14.057
+planner see the pattern.
+
+34
+00:02:14.507 --> 00:02:17.951
+That beats printing a verdict the
+arithmetic can't back.
+
+35
+00:02:18.401 --> 00:02:23.770
+There is a formal test for comparing
+forecasts, the Diebold-Mariano test, but with
+
+36
+00:02:23.770 --> 00:02:26.586
+only five origins it has
+very little power.
+
+37
+00:02:27.036 --> 00:02:31.668
+It would almost always say not enough
+evidence, which is what the picture already
+
+38
+00:02:31.668 --> 00:02:33.098
+shows you in plain sight.
+
+39
+00:02:34.698 --> 00:02:39.917
+So in a walk-forward comparison the gains are
+described, not certified, and a rule
+
+40
+00:02:39.917 --> 00:02:42.526
+written before the scores makes the call.
+
+41
+00:02:42.976 --> 00:02:44.444
+See you in the next video.

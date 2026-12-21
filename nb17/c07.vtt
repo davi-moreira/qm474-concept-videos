@@ -1,0 +1,206 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.584
+Picture the HomeValue CFO stopping at your
+poster when nobody from your team is
+
+2
+00:00:05.584 --> 00:00:06.744
+standing next to it.
+
+3
+00:00:07.194 --> 00:00:11.904
+She can't scroll back, she can't ask you to
+clarify, and if the opening thirty
+
+4
+00:00:11.904 --> 00:00:13.655
+seconds fail, she won't stay.
+
+5
+00:00:15.255 --> 00:00:20.478
+A poster is a single page, read from three
+feet away, in about ninety seconds, with
+
+6
+00:00:20.478 --> 00:00:21.862
+no presenter required.
+
+7
+00:00:22.312 --> 00:00:25.109
+A slide deck lets you hide
+behind narration.
+
+8
+00:00:25.559 --> 00:00:28.564
+A written report lets you
+hide behind length.
+
+9
+00:00:29.014 --> 00:00:31.239
+A poster forces you to commit.
+
+10
+00:00:32.839 --> 00:00:37.960
+So before you place a single text block,
+lock three things, in this order: the
+
+11
+00:00:37.960 --> 00:00:40.980
+finding, the method, the
+business implication.
+
+12
+00:00:41.430 --> 00:00:46.004
+Open with the model instead, and you lose the
+reader who doesn't yet know why to
+
+13
+00:00:46.004 --> 00:00:46.404
+care.
+
+14
+00:00:46.740 --> 00:00:51.244
+Put the implication ahead of the evidence, and
+the claim has nothing to anchor it.
+
+15
+00:00:51.694 --> 00:00:55.644
+The order matters because readers move
+down each column from the top.
+
+16
+00:00:57.244 --> 00:01:02.358
+The course template turns that order into a
+floor plan: eleven rooms, in four
+
+17
+00:01:02.358 --> 00:01:04.417
+columns, on one landscape page.
+
+18
+00:01:04.867 --> 00:01:10.223
+Your reader walks in at the top left: title
+and authors, the abstract, the business
+
+19
+00:01:10.223 --> 00:01:10.739
+problem.
+
+20
+00:01:11.189 --> 00:01:15.464
+Then the analytics framing, the
+research question, and your data.
+
+21
+00:01:15.914 --> 00:01:19.887
+Then the methodology, and the model
+building and evaluation.
+
+22
+00:01:20.337 --> 00:01:25.056
+And last, the business implication, the
+conclusion, and your acknowledgments and
+
+23
+00:01:25.056 --> 00:01:25.705
+references.
+
+24
+00:01:27.305 --> 00:01:30.787
+That walk follows the way a
+trained reader weighs evidence.
+
+25
+00:01:31.237 --> 00:01:35.991
+Context first, then method, then
+result, and the implication last.
+
+26
+00:01:37.591 --> 00:01:41.887
+Now pour in the course rubric: eight
+criteria, one hundred points.
+
+27
+00:01:42.337 --> 00:01:47.252
+The points settle deepest where you show the
+data, its preparation, the baseline,
+
+28
+00:01:47.252 --> 00:01:48.769
+and the model comparison.
+
+29
+00:01:49.219 --> 00:01:54.350
+The comparison and your champion alone are
+twenty-five points, the largest single
+
+30
+00:01:54.350 --> 00:01:54.750
+block.
+
+31
+00:01:55.180 --> 00:01:58.928
+Those rooms are your load-bearing
+walls, so never starve them.
+
+32
+00:01:59.378 --> 00:02:03.917
+And keep the business implication short
+and specific: one decision, in your
+
+33
+00:02:03.917 --> 00:02:05.128
+stakeholder's terms.
+
+34
+00:02:06.728 --> 00:02:11.342
+The usual research design flow runs from
+collecting and cleaning data, through
+
+35
+00:02:11.342 --> 00:02:14.182
+feature engineering, to
+training and evaluation.
+
+36
+00:02:14.632 --> 00:02:20.341
+It leaves one step implicit, and your poster
+must show it: the eighty, twenty split,
+
+37
+00:02:20.341 --> 00:02:22.040
+made before any modeling.
+
+38
+00:02:22.490 --> 00:02:27.406
+Every comparison then runs by five-fold
+cross-validation on the training set, and
+
+39
+00:02:27.406 --> 00:02:29.106
+the test set is opened once.
+
+40
+00:02:31.306 --> 00:02:36.004
+On your poster's first draft, the
+comparison gets feedback, not a deduction.
+
+41
+00:02:36.454 --> 00:02:41.770
+And a baseline champion, or an honest no-winner
+verdict, can still earn full credit.
+
+42
+00:02:42.220 --> 00:02:47.531
+So plan your poster like a floor plan:
+finding, method, implication, with the most
+
+43
+00:02:47.531 --> 00:02:49.215
+room where the points are.
+
+44
+00:02:49.665 --> 00:02:51.134
+See you in the next video.

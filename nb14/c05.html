@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why not score every candidate on the test set? · Notebook 14</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 14 · concept video 5 of 9</p>
+  <h1>Why not score every candidate on the test set?</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c05.jpg">
+      <source src="c05.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c05.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c04.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb14_model_selection_protocol_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a><a href="c06.html">Next →</a></nav>
+  <details><summary>Transcript</summary><p>Here&#x27;s a tempting shortcut: skip the ladder, run every candidate through the test</p><p>set, and ship the best score.</p><p>It sounds thorough, so look at what it does to the number HomeValue&#x27;s CFO would</p><p>read.</p><p>Here&#x27;s an illustration, not the course&#x27;s results: seven candidates of nearly equal</p><p>skill.</p><p>Each one&#x27;s test score is its skill plus the luck of this one test sample.</p><p>Open the envelope for all seven, and one of them has to land on top, so it gets the</p><p>crown.</p><p>Now score the same seven on a fresh sample that none of them has met.</p><p>The luck is drawn again, and the crowned score slides back toward the pack.</p><p>It was chosen because it looked good on that one sample, so its winning score was</p><p>optimistic.</p><p>Research on model selection finds that this slide back is often substantial.</p><p>The moment a test score influences which model ships, the test set has done two</p><p>jobs: selection and evaluation.</p><p>And neither estimate is honest anymore.</p><p>So the discipline is binary: the ladder picks and freezes the champion, and the test</p><p>set scores that frozen champion once.</p><p>That&#x27;s why HomeValue&#x27;s tuned gradient boosting model doesn&#x27;t enter the ceremony.</p><p>It had the highest cross-validation mean on the roster, but its gain over the forest</p><p>was unresolved, so the forest stayed champion.</p><p>If the CFO wants to bet on it, that&#x27;s a legitimate business call, made explicitly</p><p>and on the record.</p><p>But the test set never settles that bet, and the model stays on the record as the</p><p>candidate for the next evaluation, not a fallback.</p><p>Now suppose a champion misses its deployment bar.</p><p>The answer is no model approved under this protocol: the champion keeps its name and</p><p>its failed status.</p><p>The runner-up isn&#x27;t tested or shipped as a fallback, because that would be a second</p><p>selection round on the test set.</p><p>The package goes back without the runner-up stapled on.</p><p>The ladder picks, the test set scores one frozen champion once, and the two never</p><p>mix.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

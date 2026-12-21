@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecast the range: uncertainty grows with the square root of the horizon · Notebook 16</title>
+<link rel="stylesheet" href="../player.css"></head>
+<body>
+<main>
+  <p class="crumb">QM47400 Predictive Analytics · Notebook 16 · concept video 9 of 9</p>
+  <h1>Forecast the range: uncertainty grows with the square root of the horizon</h1>
+  <div class="frame">
+    <video id="v" controls preload="metadata" playsinline poster="c09.jpg">
+      <source src="c09.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="c09.mp4">Download it</a>.
+    </video>
+  </div>
+  <div class="bar">
+    <span class="lab">Speed</span>
+    <span class="speeds"><button data-r="0.75">0.75×</button><button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button><button data-r="1.75">1.75×</button><button data-r="2">2×</button></span>
+  </div>
+  <nav class="pn"><a href="c08.html">← Previous</a><a class="colab" href="https://colab.research.google.com/github/davi-moreira/2027S_predictive_analytics_QM474/blob/main/notebooks/nb16_time_series_forecasting_student.ipynb" target="_blank" rel="noopener">Open the notebook in Colab</a></nav>
+  <details><summary>Transcript</summary><p>The treasury officer of the state pension fund asked how far the market could move</p><p>over the next month.</p><p>If the direction is close to unpredictable, the useful forecast is the range.</p><p>Picture the S and P five hundred as a random walk: each trading day adds one more</p><p>independent step.</p><p>The typical size of one step is the daily volatility.</p><p>Because the steps partly cancel, uncertainty grows with the square root of the</p><p>number of days ahead, not in a straight line.</p><p>Four days ahead, the range is twice as wide as one day&#x27;s; twenty days ahead, about</p><p>four and a half times.</p><p>A central eighty percent band is plus or minus one point two eight times the daily</p><p>volatility times the square root of the days ahead.</p><p>It&#x27;s centered on a forecast of zero, the random walk&#x27;s best guess for the return.</p><p>It&#x27;s the stock-market version of the widening band you saw for SARIMA.</p><p>Now check that band on one hundred four weekly origins, walking forward.</p><p>At each origin, the volatility comes from the last year of daily returns, and the</p><p>band covers the next twenty trading days.</p><p>Eighty-two point seven percent of the realized twenty-day returns landed inside,</p><p>against a target of eighty: close, and slightly conservative.</p><p>The average width is eleven point three five percentage points, roughly plus or</p><p>minus five point seven percent around zero.</p><p>Now look at where the misses fall: they cluster in the turbulent weeks.</p><p>A volatility averaged over a whole year is slow to react when the market turns.</p><p>Would a faster volatility estimate catch those weeks better?</p><p>That&#x27;s a question you&#x27;ll test yourself.</p><p>However you build a range, judge it the same way: calibration first, sharpness</p><p>second.</p><p>An honest range is what lets the treasury officer size the cash buffer.</p><p>It&#x27;s also the skill the course&#x27;s forecasting competition rewards.</p><p>When the direction is noise, forecast the range, and let it widen with the square</p><p>root of the days ahead.</p><p>See you in the next video.</p></details>
+  <p class="note">Narration and presenter: Professor Moreira’s recording was generated and/or improved with AI.
+  Keys: space play/pause, ← → five seconds, &lt; &gt; speed.</p>
+</main>
+<script src="../player.js"></script>
+</body></html>

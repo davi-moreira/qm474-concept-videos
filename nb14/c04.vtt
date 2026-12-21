@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.864
+MedScreen's review board has one question
+left: how well will this model do on
+
+2
+00:00:05.864 --> 00:00:07.548
+patients it has never seen?
+
+3
+00:00:07.998 --> 00:00:11.070
+And does that score clear the
+bar declared in advance?
+
+4
+00:00:12.670 --> 00:00:17.386
+During cross-validation, each of the five fold
+models learned from only four fifths
+
+5
+00:00:17.386 --> 00:00:18.807
+of the training patients.
+
+6
+00:00:19.257 --> 00:00:24.057
+None of them is the model that ships:
+they're five slightly different models.
+
+7
+00:00:24.507 --> 00:00:29.428
+So the frozen champion is refit once, on
+all four hundred fifty-five training
+
+8
+00:00:29.428 --> 00:00:30.003
+patients.
+
+9
+00:00:30.453 --> 00:00:35.303
+It learns from a quarter more rows than any
+fold model, so its test score can land a
+
+10
+00:00:35.303 --> 00:00:37.555
+little above the cross-validation mean.
+
+11
+00:00:39.155 --> 00:00:45.297
+Now the sealed envelope opens, once: one
+hundred fourteen locked patients, one
+
+12
+00:00:45.297 --> 00:00:47.502
+prediction pass, one number.
+
+13
+00:00:47.952 --> 00:00:52.838
+The test ROC AUC is zero point
+nine nine nine three.
+
+14
+00:00:53.288 --> 00:00:58.579
+Read the first line: the score against the
+deployment bar of zero point nine five.
+
+15
+00:00:59.029 --> 00:01:04.192
+It clears the bar, so the model ships; a miss
+would mean no model approved under
+
+16
+00:01:04.192 --> 00:01:05.096
+this protocol.
+
+17
+00:01:06.696 --> 00:01:08.828
+The second line only describes.
+
+18
+00:01:09.278 --> 00:01:13.685
+Wrap the board's margin around the
+cross-validation mean, and you get a band.
+
+19
+00:01:14.135 --> 00:01:18.434
+The test score landed INSIDE it, a
+little above the mean: close to what
+
+20
+00:01:18.434 --> 00:01:20.069
+cross-validation suggested.
+
+21
+00:01:20.519 --> 00:01:25.462
+That's reassuring, but it is not proof that
+the model generalizes, and it never
+
+22
+00:01:25.462 --> 00:01:26.838
+re-picks the champion.
+
+23
+00:01:28.438 --> 00:01:32.621
+HomeValue's CFO and the deployment
+council get the same ceremony.
+
+24
+00:01:33.071 --> 00:01:38.264
+The frozen forest is refit on every training
+block group, and its envelope opens
+
+25
+00:01:38.264 --> 00:01:38.664
+once.
+
+26
+00:01:39.039 --> 00:01:44.748
+The test R squared is about zero point eight
+zero, above the bar of zero point seven
+
+27
+00:01:44.748 --> 00:01:45.971
+five, so it ships.
+
+28
+00:01:46.421 --> 00:01:51.070
+It lands INSIDE the band, a little below the
+cross-validation mean, with a typical
+
+29
+00:01:51.070 --> 00:01:54.188
+miss of about fifty-one thousand
+eight hundred dollars.
+
+30
+00:01:55.788 --> 00:01:59.665
+Where does the bar come from? No
+statistical rule produces it.
+
+31
+00:02:00.115 --> 00:02:05.137
+A real board sets it from what the current
+process delivers, what the decision can
+
+32
+00:02:05.137 --> 00:02:08.567
+tolerate, and any minimum a
+regulator or client imposes.
+
+33
+00:02:09.017 --> 00:02:14.084
+It's written before the envelope opens,
+because a bar chosen after seeing the score
+
+34
+00:02:14.084 --> 00:02:16.709
+describes that score
+instead of testing it.
+
+35
+00:02:17.159 --> 00:02:22.650
+And it's a floor, not a target: clearing it
+means good enough to ship, not the best
+
+36
+00:02:22.650 --> 00:02:23.642
+model possible.
+
+37
+00:02:25.242 --> 00:02:28.629
+Each test set is now closed,
+and it will not reopen.
+
+38
+00:02:29.079 --> 00:02:34.670
+So read the two lines in order: the bar
+decides, and the band only describes.
+
+39
+00:02:35.120 --> 00:02:36.589
+See you in the next video.

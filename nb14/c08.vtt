@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.109
+Sooner or later, HomeValue's CFO will ask:
+how do we know the model is still
+
+2
+00:00:06.109 --> 00:00:07.991
+working, and when do we act?
+
+3
+00:00:08.441 --> 00:00:11.984
+The answer starts with a line you
+draw before the model ships.
+
+4
+00:00:13.584 --> 00:00:18.327
+In cross-validation, the forest's typical
+error was about fifty-one thousand
+
+5
+00:00:18.327 --> 00:00:18.826
+dollars.
+
+6
+00:00:19.276 --> 00:00:24.050
+So the deployment council declares the error
+it would no longer accept: seventy
+
+7
+00:00:24.050 --> 00:00:26.769
+thousand dollars, over a
+rolling ninety days.
+
+8
+00:00:27.219 --> 00:00:32.520
+MedScreen's review board draws its line on
+recall, the share of real malignancies
+
+9
+00:00:32.520 --> 00:00:36.185
+caught: zero point nine two, at
+its operating threshold.
+
+10
+00:00:37.785 --> 00:00:41.892
+One bad month can be ordinary
+noise, so you just re-evaluate.
+
+11
+00:00:42.342 --> 00:00:46.265
+Two in a row is a signal, and that
+puts re-training on the table.
+
+12
+00:00:46.715 --> 00:00:49.842
+Why not use the worst of the five
+fold scores as the alarm?
+
+13
+00:00:50.292 --> 00:00:55.370
+Fold scores describe how the development
+evidence scattered, not what the business
+
+14
+00:00:55.370 --> 00:00:58.590
+can tolerate, and the worst of
+five is itself noisy.
+
+15
+00:01:00.190 --> 00:01:04.994
+Your actions form a staircase of three
+steps, each costlier than the last.
+
+16
+00:01:05.444 --> 00:01:11.500
+Step one, re-evaluate: score the exact running
+model on the latest batch with known
+
+17
+00:01:11.500 --> 00:01:12.084
+answers.
+
+18
+00:01:12.534 --> 00:01:15.061
+Nothing is refit, and it takes minutes.
+
+19
+00:01:16.661 --> 00:01:22.175
+Step two, re-train: the same model and
+settings, refit on fresh data.
+
+20
+00:01:22.625 --> 00:01:27.957
+The refit faces the running model in the
+paired comparison, on identical folds of
+
+21
+00:01:27.957 --> 00:01:28.945
+the fresh data.
+
+22
+00:01:29.395 --> 00:01:34.161
+It's promoted only when it's better by a
+worthwhile amount; otherwise, the running
+
+23
+00:01:34.161 --> 00:01:35.324
+model keeps running.
+
+24
+00:01:36.924 --> 00:01:42.047
+Step three, rebuild: the whole protocol
+again, with a fresh roster, fresh
+
+25
+00:01:42.047 --> 00:01:46.048
+cross-validation, and a new
+ceremony on a fresh test set.
+
+26
+00:01:46.498 --> 00:01:51.300
+It's for when a refit can't restore
+performance, or something fundamental changed,
+
+27
+00:01:51.300 --> 00:01:53.174
+and stakeholders sign off first.
+
+28
+00:01:53.624 --> 00:01:58.433
+The escalation rule is mechanical: always
+start at the bottom, and climb only when
+
+29
+00:01:58.433 --> 00:02:00.720
+the cheaper step can't fix the problem.
+
+30
+00:02:01.170 --> 00:02:04.338
+Each alarm on the card names
+its step in advance.
+
+31
+00:02:05.938 --> 00:02:11.154
+Finally, everything folds onto one page per
+deployed model, in four sections.
+
+32
+00:02:11.604 --> 00:02:17.226
+Which model is running and why; what the test
+set said and when; what you track,
+
+33
+00:02:17.226 --> 00:02:20.669
+with its alert thresholds;
+and who acts, and how.
+
+34
+00:02:21.119 --> 00:02:23.800
+A new analyst can read it in five minutes.
+
+35
+00:02:25.400 --> 00:02:30.594
+Draw the line in business terms before you
+ship, act on two bad periods in a row,
+
+36
+00:02:30.594 --> 00:02:32.710
+and take the cheapest step first.
+
+37
+00:02:33.160 --> 00:02:34.629
+See you in the next video.
